@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"/>
+<title>The Unread Pile &mdash; Edition 67 &mdash; The Browser Is the New OS</title>
+<style>
+  :root { --ink:#1a1a1a; --paper:#faf8f2; --red:#a31621; --rule:#d8d2c4; --muted:#6b675c; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family: Georgia, 'Times New Roman', serif; background:var(--paper); color:var(--ink); line-height:1.62; }
+  .page { max-width:1080px; margin:0 auto; padding:0 28px 60px; }
+  .masthead { text-align:center; border-bottom:4px double var(--ink); padding:34px 0 18px; }
+  .masthead .kicker { font-family:Arial,Helvetica,sans-serif; font-size:12px; letter-spacing:5px; text-transform:uppercase; color:var(--muted); }
+  .masthead h1 { font-size:64px; font-weight:900; letter-spacing:-1px; margin:8px 0 4px; }
+  .masthead .tagline { font-style:italic; color:var(--muted); font-size:17px; }
+  .dateline { display:flex; justify-content:space-between; font-family:Arial,Helvetica,sans-serif; font-size:12.5px; color:var(--muted); border-bottom:1px solid var(--ink); padding:9px 2px; text-transform:uppercase; letter-spacing:1px; }
+  .sec-label { font-family:Arial,Helvetica,sans-serif; font-size:11px; letter-spacing:3px; text-transform:uppercase; color:var(--red); border-bottom:2px solid var(--red); padding-bottom:6px; margin-bottom:14px; font-weight:bold; }
+  h2.headline { font-size:34px; line-height:1.15; font-weight:800; margin:6px 0 8px; }
+  h2.headline a, h3.headline a { color:inherit; text-decoration:none; }
+  h2.headline a:hover, h3.headline a:hover { color:var(--red); }
+  h3.headline { font-size:24px; line-height:1.25; font-weight:800; margin:4px 0 6px; }
+  .byline { font-family:Arial,Helvetica,sans-serif; font-size:12px; color:var(--muted); text-transform:uppercase; letter-spacing:1px; margin-bottom:10px; }
+  .byline a { color:var(--red); text-decoration:none; font-weight:bold; }
+  p { margin-bottom:13px; font-size:16.5px; }
+  .lede { font-size:18.5px; }
+  .lede::first-letter { font-size:52px; float:left; line-height:0.85; padding:4px 8px 0 0; font-weight:900; color:var(--red); }
+  .pullquote { border-top:3px solid var(--red); border-bottom:3px solid var(--red); margin:20px 0; padding:14px 6px; font-size:23px; line-height:1.35; font-style:italic; font-weight:bold; text-align:center; color:#2b2b2b; }
+  .pullquote .attr { display:block; margin-top:8px; font-size:12px; font-style:normal; font-family:Arial,Helvetica,sans-serif; letter-spacing:2px; text-transform:uppercase; color:var(--muted); font-weight:normal; }
+  .stat-strip { display:grid; grid-template-columns:repeat(4,1fr); border:2px solid var(--ink); margin:20px 0 6px; background:#fff; }
+  .stat { padding:14px 10px; text-align:center; border-right:1px solid var(--rule); }
+  .stat:last-child { border-right:none; }
+  .stat .num { font-size:30px; font-weight:900; color:var(--red); font-family:Arial,Helvetica,sans-serif; }
+  .stat .lbl { font-size:11px; font-family:Arial,Helvetica,sans-serif; text-transform:uppercase; letter-spacing:1px; color:var(--muted); }
+  .chart-box { border:1px solid var(--rule); background:#fff; padding:16px; margin:18px 0; }
+  .chart-box h4 { font-family:Arial,Helvetica,sans-serif; font-size:12px; letter-spacing:2px; text-transform:uppercase; color:var(--muted); margin-bottom:10px; }
+  .chart-box figcaption { font-size:12.5px; color:var(--muted); margin-top:8px; font-family:Arial,Helvetica,sans-serif; }
+  .flow { display:flex; align-items:stretch; gap:0; margin:16px 0; font-family:Arial,Helvetica,sans-serif; }
+  .flow .step { flex:1; background:#fff; border:1.5px solid var(--ink); padding:12px 10px; font-size:13.5px; line-height:1.45; }
+  .flow .step b { display:block; font-size:12px; letter-spacing:1px; text-transform:uppercase; color:var(--red); margin-bottom:4px; }
+  .flow .arrow { align-self:center; font-size:22px; padding:0 6px; color:var(--red); font-weight:900; }
+  .takeaway { background:#fdf3e3; border-left:5px solid var(--red); padding:14px 18px; margin:18px 0; font-size:16px; }
+  .takeaway b { font-family:Arial,Helvetica,sans-serif; font-size:12px; letter-spacing:2px; text-transform:uppercase; color:var(--red); display:block; margin-bottom:4px; }
+  hr.sep { border:none; border-top:1px solid var(--ink); margin:34px 0; }
+  .colophon { margin-top:40px; border-top:4px double var(--ink); padding-top:14px; font-size:13px; color:var(--muted); font-family:Arial,Helvetica,sans-serif; }
+  a { color:var(--red); }
+  ul.tight { margin:0 0 13px 20px; font-size:16.5px; }
+  ul.tight li { margin-bottom:6px; }
+  ol.tight { margin:0 0 13px 22px; font-size:16.5px; }
+  ol.tight li { margin-bottom:8px; }
+  .honest { background:#f2f0ea; border-left:4px solid var(--muted); padding:10px 14px; margin:14px 0; font-size:14.5px; color:#55524a; font-family:Arial,Helvetica,sans-serif; }
+  .fig { margin:18px 0 6px; }
+  .fig img { width:100%; display:block; border:1px solid var(--rule); }
+  .figcap { font-family:Arial,Helvetica,sans-serif; font-size:12px; color:var(--muted); padding:7px 2px 0; line-height:1.5; }
+  .twocol { display:grid; grid-template-columns:1fr 1fr; gap:22px; }
+  .twocol .story { border-top:1px solid var(--rule); padding-top:12px; }
+  table.data { width:100%; border-collapse:collapse; font-family:Arial,Helvetica,sans-serif; font-size:13.5px; margin:12px 0; }
+  table.data th { text-align:left; border-bottom:2px solid var(--ink); padding:7px 8px 7px 0; font-size:12px; text-transform:uppercase; letter-spacing:1px; }
+  table.data td { border-bottom:1px solid var(--rule); padding:8px 8px 8px 0; vertical-align:top; line-height:1.5; }
+  .small { font-size:14.5px; }
+</style>
+</head>
+<body>
+<div class="page">
+
+<div class="masthead">
+<div class="kicker">The Daily Reading &middot; From the Saves</div>
+<h1>The Unread Pile</h1>
+<div class="tagline">What Rakshit saved, read in full, and worth your morning.</div>
+</div>
+<div class="dateline"><span>Monday, 30 November 2026</span><span>Edition 67</span><span>New Delhi &middot; Mumbai &middot; The Internet</span></div>
+
+<div class="sec-label">Lead Story &middot; The Ask Is Shrinking</div>
+
+<h2 class="headline"><a href="https://x.com/AravSrinivas/status/2126900633471246499">The Browser Is the New OS</a></h2>
+<div class="byline">Aravind Srinivas, Perplexity &middot; X, 29 November 2026</div>
+
+<p class="lede">Perplexity&rsquo;s users have already voted with their tokens, and the vote is not close. Looking at the last full week, about 70% of external token consumption on Perplexity is now Computer and Teammates &mdash; agents doing work in the browser, in the terminal, in Cursor and VS Code &mdash; and only about 30% is Ask, the question-and-answer box the company was built on. The search box is still there, and Aravind Srinivas says the company wants it to stay the best way to get fast, accurate answers. But the centre of gravity has moved, and Perplexity&rsquo;s roadmap is moving with it.</p>
+
+<div class="chart-box">
+<h4>Perplexity external token consumption, last full week &mdash; as reported by Aravind Srinivas</h4>
+<svg viewBox="0 0 960 260" width="100%" role="img" aria-label="Donut chart of Perplexity token consumption: 70 percent Computer and Teammates, 30 percent Ask">
+  <circle cx="180" cy="130" r="90" fill="none" stroke="#d8d2c4" stroke-width="44"/>
+  <circle cx="180" cy="130" r="90" fill="none" stroke="#a31621" stroke-width="44" stroke-dasharray="395.8 565.5" transform="rotate(-90 180 130)"/>
+  <text x="180" y="122" text-anchor="middle" font-family="Arial" font-size="34" font-weight="bold" fill="#a31621">70%</text>
+  <text x="180" y="148" text-anchor="middle" font-family="Arial" font-size="13" fill="#1a1a1a">agents at work</text>
+  <rect x="360" y="70" width="22" height="22" fill="#a31621"/>
+  <text x="394" y="87" font-family="Arial" font-size="16" font-weight="bold" fill="#1a1a1a">Computer + Teammates &mdash; 70%</text>
+  <text x="394" y="110" font-family="Arial" font-size="14" fill="#6b675c">Agents working in the browser, the terminal, Cursor, VS Code,</text>
+  <text x="394" y="130" font-family="Arial" font-size="14" fill="#6b675c">over long horizons, with memory and context.</text>
+  <rect x="360" y="160" width="22" height="22" fill="#d8d2c4"/>
+  <text x="394" y="177" font-family="Arial" font-size="16" font-weight="bold" fill="#1a1a1a">Ask &mdash; 30%</text>
+  <text x="394" y="200" font-family="Arial" font-size="14" fill="#6b675c">The question-and-answer box. Still big, still the fastest</text>
+  <text x="394" y="220" font-family="Arial" font-size="14" fill="#6b675c">way to an answer &mdash; but no longer where the work is.</text>
+</svg>
+<figcaption>Source: Aravind Srinivas on X, 29 November 2026. &ldquo;Most of the real work is being done in the browser, in the terminal, in Cursor, VS Code, and increasingly, agents doing work over long horizons with memory and context.&rdquo;</figcaption>
+</div>
+
+<p>The two sentences that matter most in the post are the two that reframe what the product is. &ldquo;In Computer&rsquo;s world, the browser is the new OS. In Teammates&rsquo; world, work doesn&rsquo;t start from a prompt &mdash; it starts from your projects, your meetings, and your goals.&rdquo; That is a deliberate break from the chatbot era, where everything began with a blank box and a cleverly worded question. The new starting point is the work itself: the project you are already in, the meeting you just had, the goal you are already chasing. The prompt is demoted from the interface to a detail.</p>
+
+<p>It is worth pausing on what the 70/30 split actually measures. Token consumption is not revenue and it is not users; it is where the compute goes, which is where the effort goes. Ask is cheap per interaction &mdash; one question, one answer, done. Agent work is expensive per interaction &mdash; long horizons, tool calls, memory, retries. So a 70% token share for agents does not mean 70% of users have abandoned search. It means the heavy lifting, the work that consumes the machine, has moved to the agentic side. That is exactly the shift a builder should watch, because it is the shift that decides where the next product gets built: not a better answer box, but a better colleague.</p>
+
+<div class="pullquote">&ldquo;In Computer&rsquo;s world, the browser is the new OS. In Teammates&rsquo; world, work doesn&rsquo;t start from a prompt &mdash; it starts from your projects, your meetings, and your goals.&rdquo;<span class="attr">Aravind Srinivas, Perplexity</span></div>
+
+<p>Srinivas closes with a tease rather than a roadmap: &ldquo;We&rsquo;re taking those ideas a lot further in the coming weeks &mdash; including a significant leap that expands what Perplexity can do for professionals everywhere.&rdquo; No details, no date. But the direction of travel is already visible in the numbers. The company that taught the internet to ask better questions is now betting that the next decade belongs to software that does the work without being asked the question in the first place.</p>
+
+<div class="takeaway"><b>The takeaway</b>Watch where the tokens go, not where the headlines go. Perplexity&rsquo;s own usage says the answer box is now the minority of the work. The product that wins the next round is the one that starts from your projects, your meetings and your goals &mdash; and treats the browser as the operating system it runs on.</div>
+
+<hr class="sep"/>
+<div class="sec-label">From the Saves &middot; India &middot; The Vibe-Coding Reckoning</div>
+
+<h2 class="headline"><a href="https://x.com/chandrarsrikant/status/2126951540309307528">Rocket New&rsquo;s Sixty-Million-Dollar Mirage</a></h2>
+<div class="byline">Chandra R. Srikanth, Moneycontrol &middot; X, 29 November 2026 &middot; Linked article read in full</div>
+
+<p class="lede">India&rsquo;s breakout vibe-coding startup is shutting down on the last day of the year, and the numbers behind the collapse are the story. Rocket New &mdash; formerly DhiWise, backed by Accel, Salesforce Ventures, Together Fund and India Quotient &mdash; told users on 28 November that it will wind down its platform on 31 December 2026. The shutdown follows the collapse of a proposed $40&ndash;50 million fundraise at a valuation of around $500 million, after financial due diligence by EY reportedly found that the revenue the company showed investors bore little resemblance to the revenue it actually had.</p>
+
+<div class="stat-strip">
+<div class="stat"><div class="num">~$60M</div><div class="lbl">annual recurring revenue claimed to investors</div></div>
+<div class="stat"><div class="num">Single-digit $M</div><div class="lbl">actual ARR found in EY&rsquo;s review</div></div>
+<div class="stat"><div class="num">~$500M</div><div class="lbl">valuation of the collapsed $40&ndash;50M round</div></div>
+<div class="stat"><div class="num">31 Dec 2026</div><div class="lbl">platform goes dark; build stops 5 Dec</div></div>
+</div>
+
+<p>The gap is the whole story, so it is worth stating plainly. The Surat-based startup had told prospective investors it was clocking around $60 million in annual recurring revenue. The EY review, according to Moneycontrol&rsquo;s 18 November report, put the actual figure in the single-digit millions. EY also flagged inconsistencies involving marketing spending, invoices and vendor payments. The funding talks, which had involved investors 360 One and Avataar, fell through. Moneycontrol had reported at the time that a complete shutdown was among the options being considered by the company and its existing investors; eleven days later, it is the option that was chosen.</p>
+
+<p>Rocket disputes the allegations, and its version of events is a different story entirely. A spokesperson told TechCrunch that the round fell apart after co-founder and chief executive Vishal Virani suffered a &ldquo;nearly fatal medical event&rdquo; in late September and was diagnosed with a critical heart ailment. With Virani focused on his health and family and unable to say when he would return, investors cancelled the round and decided to revisit funding on his return &mdash; leaving the financial due diligence incomplete and the company, by the spokesperson&rsquo;s account, with only a couple of months of runway. The spokesperson added that EY had been appointed for financial due diligence while a law firm completed legal due diligence with no adverse findings, and that the company reports monthly recurring revenue &ldquo;in line with industry definition and standards&rdquo;. The two accounts cannot both be the full story; the shutdown is the one fact nobody disputes.</p>
+
+<div class="flow">
+<div class="step"><b>18 Nov</b>Moneycontrol reports the raise has collapsed after EY&rsquo;s review finds the revenue gap.</div>
+<div class="arrow">&rarr;</div>
+<div class="step"><b>28 Nov</b>Rocket emails users: the platform will wind down, with a phased shutdown.</div>
+<div class="arrow">&rarr;</div>
+<div class="step"><b>5 Dec</b>Building stops. No new sign-ups, renewals or top-ups; refunds for unused periods begin.</div>
+<div class="arrow">&rarr;</div>
+<div class="step"><b>31 Dec</b>Everything goes dark: accounts, projects, hosted sites, custom domains.</div>
+</div>
+
+<p>The wind-down itself is orderly, which is more than users of a dead startup usually get. Users can keep building with remaining tokens until 5 December; from 6 December, building and other credit-consuming features switch off, while project downloads, website publishing, custom domains, GitHub synchronisation and APK downloads stay live until the end of the year. Refunds cover subscription periods extending beyond 5 December and are to be credited to the original payment method before 31 December. Support stays available through the transition. The company&rsquo;s advice is blunt: download your projects and data well ahead of the deadline, because after 31 December all accounts, projects and data become inaccessible, and websites hosted on the platform &mdash; including on custom domains &mdash; go offline.</p>
+
+<p>One voice in the saves makes the human cost of the numbers concrete. Sanket Shah, who says he was an angel investor in the company, quote-posted the news with a single line: &ldquo;I was an angel, and if this is true &mdash; it is unacceptable.&rdquo; That is the sentence the whole vibe-coding boom has to sit with. Rocket was, a little over a year ago, promoted as one of India&rsquo;s first vibe-coding startups, an Indian rival to Lovable and Replit, founded in 2021 as DhiWise and pivoted to AI-powered development in June. The tools genuinely got better this year; the market genuinely grew. What did not grow at the claimed rate was the revenue. The lesson is not that vibe coding is a mirage. It is that a hot category is the easiest place in the world to hide a cold number &mdash; and that due diligence, unfashionable as it is, still works.</p>
+
+<div class="takeaway"><b>The takeaway</b>When a category is hot, the numbers get the benefit of the doubt &mdash; until someone actually reads them. Rocket New&rsquo;s shutdown is a reminder that the AI gold rush has a second ledger, and that the companies which survive it will be the ones whose revenue survives a look from EY. If you built anything on Rocket, export it before 5 December.</div>
+
+<hr class="sep"/>
+<div class="sec-label">From the Saves &middot; The Sequel</div>
+
+<h2 class="headline"><a href="https://x.com/shikhars_/status/2127066961490375022">Travel Is Overrated. Depth Beats Surface.</a></h2>
+<div class="byline">Shikhar Shah (@shikhars_) &middot; X, 29 November 2026 &middot; Follow-up to yesterday&rsquo;s post, covered in Edition 66</div>
+
+<p class="lede">Yesterday&rsquo;s paper carried Shikhar&rsquo;s argument that travel is &ldquo;perhaps one of the most expensive drugs of our generation&rdquo; &mdash; 10% of salary, bad for sleep, food and routines, largely driven by FOMO and Instagram. The post blew up, as he puts it, and the replies taught him something. He came back with a five-point follow-up, and it is better than the original, because it is no longer an argument about travel. It is an argument about what exploration actually is.</p>
+
+<ol class="tight">
+<li><b>Exploration has a depth axis, not just a surface.</b> &ldquo;If the world is an ocean, one can explore it at the surface (visiting new places) or at the depth (exploring new ideas, people, cultures, feelings and thoughts). I believe there&rsquo;s a lot more to explore in the depth, than at the surface.&rdquo; The map is not the territory; the passport stamp is not the exploration.</li>
+<li><b>You can&rsquo;t buy memories &mdash; but you can buy &ldquo;new&rdquo;.</b> He agrees with the reply that money can&rsquo;t buy memories, and adds the distinction that matters: &ldquo;you can&rsquo;t buy a lot of things with money, but you can definitely buy a lot of &lsquo;new&rsquo; things with it. People are confusing new experiences with meaningful ones.&rdquo; Novelty is a purchase; meaning is not.</li>
+<li><b>Travel is often just escape, and escape is cheap.</b> A lot of people travel to escape &mdash; a job, a city, a relationship, life itself &mdash; and the reason it feels great is exactly that: escape. &ldquo;The escape could be from anything &mdash; a long drive, a trek, a book, a conversation. It doesn&rsquo;t have to be a flight to a new country.&rdquo;</li>
+<li><b>Travel is not the only way to grow.</b> &ldquo;Reading, writing, building, teaching, parenting, etc. are also ways to grow. Travel is just the most instagrammable one.&rdquo; The growth claim is doing a lot of quiet work in the pro-travel case, and it does not survive contact with the alternatives.</li>
+<li><b>The thought experiment.</b> If you had to choose between (a) travelling to 10 new countries every year, or (b) never travelling again but having a deep, meaningful life with the people you love &mdash; which would you choose? &ldquo;I think most people would choose (b). So, why are we spending so much time, money and energy on (a)?&rdquo;</li>
+</ol>
+
+<div class="chart-box">
+<h4>Surface vs depth &mdash; two ways to explore the same ocean</h4>
+<svg viewBox="0 0 960 200" width="100%" role="img" aria-label="Diagram contrasting surface exploration with depth exploration">
+  <rect x="40" y="20" width="420" height="160" fill="#d8d2c4"/>
+  <text x="250" y="52" text-anchor="middle" font-family="Arial" font-size="15" font-weight="bold" fill="#1a1a1a">SURFACE</text>
+  <text x="250" y="82" text-anchor="middle" font-family="Arial" font-size="13" fill="#1a1a1a">New countries, new cities,</text>
+  <text x="250" y="102" text-anchor="middle" font-family="Arial" font-size="13" fill="#1a1a1a">new stamps, new photos</text>
+  <text x="250" y="132" text-anchor="middle" font-family="Arial" font-size="13" fill="#1a1a1a">Costs ~10% of salary &middot; driven by FOMO</text>
+  <text x="250" y="152" text-anchor="middle" font-family="Arial" font-size="13" fill="#1a1a1a">Most instagrammable &middot; least durable</text>
+  <rect x="500" y="20" width="420" height="160" fill="#1a1a1a"/>
+  <text x="710" y="52" text-anchor="middle" font-family="Arial" font-size="15" font-weight="bold" fill="#ffffff">DEPTH</text>
+  <text x="710" y="82" text-anchor="middle" font-family="Arial" font-size="13" fill="#ffffff">New ideas, people, cultures,</text>
+  <text x="710" y="102" text-anchor="middle" font-family="Arial" font-size="13" fill="#ffffff">feelings, thoughts</text>
+  <text x="710" y="132" text-anchor="middle" font-family="Arial" font-size="13" fill="#ffffff">Reading, writing, building, teaching</text>
+  <text x="710" y="152" text-anchor="middle" font-family="Arial" font-size="13" fill="#ffffff">Where Shikhar says the exploration is</text>
+</svg>
+<figcaption>Shikhar&rsquo;s distinction, from his follow-up post of 29 November: &ldquo;There&rsquo;s a lot more to explore in the depth, than at the surface.&rdquo;</figcaption>
+</div>
+
+<p>His summary line is the one to keep: &ldquo;Travel is great, but it&rsquo;s overrated. There are better ways to explore the world, and better ways to grow as a person. Don&rsquo;t let Instagram convince you otherwise.&rdquo; It is a useful corrective precisely because it does not say travel is bad &mdash; it says the price is real, the growth claim is overstated, and the thing people are actually buying is often escape, which is available much closer to home and much cheaper. For a reader planning a trip &mdash; and this paper&rsquo;s reader has one on the calendar for May &mdash; the honest version of the argument is not &ldquo;don&rsquo;t go&rdquo;. It is: go for the depth, not the surface, and check whether the Tuesday you come back to is the thing that actually needs fixing.</p>
+
+<div class="takeaway"><b>The takeaway</b>New is not the same as meaningful, and escape is not the same as exploration. Before spending 10% of a salary on the surface, ask what the depth version of the same trip would look like &mdash; and whether a book, a conversation or a long drive would buy the same escape for free.</div>
+
+<hr class="sep"/>
+<div class="sec-label">From the Saves &middot; Agents &middot; What Actually Limits You</div>
+
+<h2 class="headline"><a href="https://x.com/somi_ai/status/2126837757381415364">The Bottleneck Is Ambition</a></h2>
+<div class="byline">Thariq Shihipar, via @somi_ai &middot; X, 29 November 2026 &middot; 43-second video, transcribed in full from the audio</div>
+
+<p class="lede">Thariq Shihipar pays for two $200-a-month AI plans &mdash; Codex and Claude &mdash; and he has not hit a limit on either. He is not short on tokens, he says. Not really short on smarter models. &ldquo;Maybe I&rsquo;m bottlenecked by ambition,&rdquo; he says in a 43-second clip from the Latent Space podcast, recorded at the AI Engineer Code Summit. &ldquo;Maybe I have a larger thing. But I do think one of the things I&rsquo;m bottlenecked on is ways of working with the model.&rdquo; It is the most honest sentence about AI tooling this week, because it moves the constraint from the machine to the person holding it.</p>
+
+<div class="flow">
+<div class="step"><b>Tokens</b>Two $200 plans. No limit hit. Not the bottleneck.</div>
+<div class="arrow">&rarr;</div>
+<div class="step"><b>Intelligence</b>&ldquo;Both models are good at different things.&rdquo; Not the bottleneck either.</div>
+<div class="arrow">&rarr;</div>
+<div class="step"><b>Ambition</b>&ldquo;Maybe I&rsquo;m bottlenecked by ambition.&rdquo; The size of the thing you attempt.</div>
+<div class="arrow">&rarr;</div>
+<div class="step"><b>Ways of working</b>How you work with the model. The bottleneck Thariq names.</div>
+</div>
+
+<p>The post around the clip, from somi, draws the conclusion Thariq leaves hanging: &ldquo;Same for most of us, honestly. A bigger plan won&rsquo;t help if the project is still a to-do app.&rdquo; That is the sting. The industry spent the year selling bigger context windows, bigger plans, smarter models &mdash; and the people deepest inside the tooling are saying the constraint moved. The model is not the limit. The project is. A $200 plan does not turn a to-do app into an ambitious product; it turns a to-do app into a faster to-do app. The upgrade that matters is not the subscription tier. It is the size of the thing you point the model at, and the working method you bring to the session.</p>
+
+<p>The same morning&rsquo;s saves contain a useful companion piece: Vatsal Sanghvi&rsquo;s field notes from trying Instinct, Claude Code, Hermes, Dots and Grok Bot. His verdicts are per-job, not per-model &mdash; Hermes for the collaborative Slack experience, Grok Bot for personal stuff across multiple accounts with a good mobile and Mac app (&ldquo;the multiple bots idea is just beautiful&rdquo;), Claude Code for coding and development. It is the practical version of Thariq&rsquo;s point: the question is no longer which model is smartest, but which tool fits which job, and whether the job itself is big enough to be worth the tool. Read together, the two posts describe the new skill stack for working with agents: pick the right tool per job, and then &mdash; the hard part &mdash; pick a bigger job.</p>
+
+<table class="data">
+<tr><th>Job</th><th>Vatsal&rsquo;s pick</th><th>Why</th></tr>
+<tr><td>Collaborative Slack work</td><td>Hermes</td><td>Built for the shared, multi-person experience</td></tr>
+<tr><td>Personal, multi-account</td><td>Grok Bot</td><td>Great mobile and Mac apps; the multiple-bots idea</td></tr>
+<tr><td>Coding / development</td><td>Claude Code</td><td>The strongest coding agent in his test</td></tr>
+<tr><td>Everything else tried</td><td>Instinct, Dots</td><td>Tested; no winning job found yet</td></tr>
+</table>
+
+<div class="pullquote">&ldquo;I&rsquo;m not bottlenecked by tokens. I don&rsquo;t even really feel like I&rsquo;m bottlenecked by intelligence. Maybe I&rsquo;m bottlenecked by ambition.&rdquo;<span class="attr">Thariq Shihipar, on the Latent Space podcast</span></div>
+
+<div class="takeaway"><b>The takeaway</b>Before upgrading the plan, upgrade the project. Two $200 subscriptions will not fix a small ambition, and the smartest model in the world will happily build you a slightly better to-do app. The bottleneck moved this year: it is now the size of what you attempt, and how you work with the machine while attempting it.</div>
+
+<hr class="sep"/>
+<div class="sec-label">From the Saves &middot; Explainers &middot; The Video Thariq Wants for Code</div>
+
+<h2 class="headline"><a href="https://x.com/trq212/status/2127117052590891357">The Dam That Throws the River Into the Air</a></h2>
+<div class="byline">Thariq Shihipar, quoting @Helena_Usa1 &middot; X, 30 November 2026 &middot; 2-minute-20-second video, transcribed in full from the audio</div>
+
+<p class="lede">Thariq&rsquo;s post is six words long: &ldquo;videos like this but for explaining a legacy codebase.&rdquo; The video he is quoting is a two-minute explainer about why giant dams have ramps that shoot water into the air &mdash; and it is worth transcribing in full, because it is a masterclass in the exact thing Thariq is asking for: take a system that looks like magic, break it into the four ways it can fail, and show the fix for each failure as a physical object you can picture.</p>
+
+<p>The explainer&rsquo;s method is a chain of failures, each one producing the next engineering feature. A thick, straight concrete wall across a river is already a dam &mdash; but water does not push evenly. Near the surface it barely nudges the concrete; at the bottom, the weight of the whole lake shoves with massive force, and that bottom pressure tips the straight wall over like a domino. So you slope the backside outward, making the bottom huge and thick while the top stays narrow: the dam&rsquo;s own massive weight pins it down. That is the triangle base. Then water sneaks underneath &mdash; high pressure forces it through the muddy riverbed under the concrete, carving hidden tunnels until the ground washes out and the dam collapses. So you dig a deep trench through the mud into solid bedrock and fill it with a vertical wall of concrete: the cut-off wall. Then a week of heavy storms raises the lake until it pours over the top, flooding the valley and tearing the sides loose. So you carve a smooth concrete slide down the face of the dam, with heavy steel gates at the top: the spillway. And then the final failure, the one that gives the video its image: open those gates wide and millions of gallons rocket down the slide at 60 miles an hour, slamming into the river below like a pressure washer, blasting a crater into the riverbed that eats backward toward the dam until the whole wall slides into the hole. That is scour. Boulders and thicker concrete will not stop it &mdash; water moving that fast chews straight through solid rock. So instead of letting the slide point into the river, engineers curve the very bottom upward like a giant ski jump. The rushing water launches high into the air, breaks apart into a cloud of spray, and air resistance steals its power before it splashes down safely far from the wall. That is the flip bucket.</p>
+
+<div class="flow">
+<div class="step"><b>1 &middot; Pressure</b>Water pushes hardest at the bottom. Fix: slope the back into a triangle base.</div>
+<div class="arrow">&rarr;</div>
+<div class="step"><b>2 &middot; Seepage</b>Water tunnels under the wall. Fix: a cut-off wall down to bedrock.</div>
+<div class="arrow">&rarr;</div>
+<div class="step"><b>3 &middot; Overtopping</b>Storms raise the lake over the top. Fix: a spillway with steel gates.</div>
+<div class="arrow">&rarr;</div>
+<div class="step"><b>4 &middot; Scour</b>60-mph water craters the riverbed. Fix: the flip bucket &mdash; a ski jump.</div>
+</div>
+
+<div class="pullquote">&ldquo;So next time you see a giant dam shooting a roaring arc of water high into the sky, it isn&rsquo;t putting on a show for tourists. It&rsquo;s throwing the river into mid-air so the water can&rsquo;t chew the dam&rsquo;s legs out from under it.&rdquo;<span class="attr">The dam explainer, via @Helena_Usa1</span></div>
+
+<p>Thariq&rsquo;s wish is the real story here. A legacy codebase is a dam: a structure holding back pressure, with failure modes you cannot see from the surface &mdash; the hidden tunnels underneath, the storm that overtops it, the scour that eats backward toward the foundations. Nobody has made the two-minute video that walks a new engineer through the four ways the system can fail and the four fixes that hold it together, with each fix visible as a shape. The dam video works because it never explains the dam in the abstract; it explains the dam by its failure modes. That is a template worth stealing for the next onboarding doc, the next architecture review, and the next time someone asks you to explain a system you inherited: start with how it breaks.</p>
+
+<div class="takeaway"><b>The takeaway</b>Explain a system by its failure modes, not its features. The dam video&rsquo;s four fixes &mdash; triangle base, cut-off wall, spillway, flip bucket &mdash; are memorable because each one answers a specific way the dam dies. The legacy codebase explainer Thariq wants would do the same: four ways the system breaks, four shapes that hold it up.</div>
+
+<hr class="sep"/>
+<div class="sec-label">From the Saves &middot; Craft &middot; Taste Over Templates</div>
+
+<h2 class="headline"><a href="https://x.com/manasjsaloi/status/2126987155511869890">It&rsquo;s Over for Framework Gurus</a></h2>
+<div class="byline">mjs (@manasjsaloi) &middot; X, 29 November 2026 &middot; Text of three images transcribed in full</div>
+
+<p class="lede">&ldquo;I&rsquo;m done with high-level tech content.&rdquo; That is the first line of the essay mjs shared as three screenshots, and the rest is a resignation letter from the genre that built half of product Twitter: product frameworks, org design, management principles, 1-on-1s, standup notes. He binged hours of founder interviews and product podcasts before realising almost none of it actually sticks &mdash; and he includes himself in the charge, having written hundreds of blog posts giving &ldquo;gyan on strategy and running product teams&rdquo;. The reason for quitting now is structural, not personal: &ldquo;In the AI era, the stack is collapsing and teams are shrinking. Most of that top-down playbook is now irrelevant. What even is &lsquo;management&rsquo; when teams are tiny?&rdquo;</p>
+
+<p>The second image is the sharper one, because it accuses the genre of being something worse than useless: inauthentic. Most of it, he argues, is just PR. Founders on Invest Like the Best are usually fundraising. VCs on 20VC are also fundraising. VPs on podcasts are polishing their personal brand to switch jobs. People writing &ldquo;how we cracked GTM&rdquo; playbooks on Twitter announce they have left the company a week later. The framework is not a description of how the work was done; it is a costume worn for an audience with a different agenda. That is why none of it sticks: you cannot learn a real decision from a performance of one.</p>
+
+<p>What he wants instead is stated in the third image, and it is a useful editorial policy for this paper too. Real strategic decisions, not generic frameworks &mdash; &ldquo;the reasoning behind a specific bet. Like why Anthropic built Claude Code instead of pasting AI onto an IDE like Cursor.&rdquo; And the lowest possible abstraction: practitioner deep-dives, watching the best people actually build and walking through their process &mdash; the details behind designing a composer window, a brand designer explaining why they chose a specific font, creators and artists finding inspiration. Strategy still matters, he says. Velocity matters over speed. But the unit of useful content is no longer the model. It is the decision, with its reasons attached, at the lowest level of detail the practitioner can show you.</p>
+
+<div class="pullquote">&ldquo;I don&rsquo;t want another abstract model. I want the reasoning behind a specific bet.&rdquo;<span class="attr">The framework-guru essay, via @manasjsaloi</span></div>
+
+<div class="takeaway"><b>The takeaway</b>When teams shrink and the stack collapses, the playbook written for a hundred-person org is not just dated &mdash; it is a different job. Judge content by whether it shows you a real decision at the lowest abstraction, with the reasoning attached. If it is a framework with no bet behind it, it is probably a fundraise in disguise.</div>
+
+<hr class="sep"/>
+
+<h2 class="headline"><a href="https://x.com/manasjsaloi/status/2126997094896656448">Half an Hour on One Menu</a></h2>
+<div class="byline">mjs (@manasjsaloi) &middot; X, 29 November 2026 &middot; 29-second video clip, transcribed in full &middot; Source: Enrico Tartarotti&rsquo;s &ldquo;Behind The Scenes Of Linear&rsquo;s INSANE Design&rdquo;</div>
+
+<p class="lede">The companion piece to the essay above, in video form: 29 seconds of the Linear design team talking about a single dropdown menu, and why they spent half an hour to an hour perfecting its animation. &ldquo;Basically want more of this,&rdquo; mjs writes. &ldquo;Feel free to share recommendations.&rdquo; The clip is the framework-guru essay&rsquo;s thesis made visible: the lowest possible abstraction, a practitioner walking through the process, is the content worth saving.</p>
+
+<p>The details are small enough to miss and precise enough to steal. Hover over a menu item and the submenu appears after about a second. The menu opens down and to the right, so the animation follows the same direction. And when you move the mouse from the parent item down into the submenu, you naturally drift diagonally &mdash; so the team built a triangle, an invisible wedge between the two, that lets your cursor travel across without the menu closing. &ldquo;That&rsquo;s just a tiny thing,&rdquo; the designer says. &ldquo;We spent half hour an hour perfecting that animation.&rdquo; Designers do many iterations in Figma and decide which one to go with; for this one menu, they built five different versions.</p>
+
+<div class="chart-box">
+<h4>The invisible triangle &mdash; why Linear&rsquo;s menu doesn&rsquo;t close when your mouse drifts</h4>
+<svg viewBox="0 0 960 240" width="100%" role="img" aria-label="Diagram of a menu, a diagonal mouse path and the invisible triangle that keeps the submenu open">
+  <rect x="60" y="30" width="200" height="150" fill="#fff" stroke="#1a1a1a" stroke-width="1.5"/>
+  <text x="160" y="60" text-anchor="middle" font-family="Arial" font-size="14" font-weight="bold" fill="#1a1a1a">MENU</text>
+  <rect x="80" y="80" width="160" height="26" fill="#a31621"/>
+  <text x="160" y="98" text-anchor="middle" font-family="Arial" font-size="13" fill="#ffffff">Hovered item</text>
+  <text x="160" y="135" text-anchor="middle" font-family="Arial" font-size="13" fill="#1a1a1a">Other items</text>
+  <text x="160" y="160" text-anchor="middle" font-family="Arial" font-size="13" fill="#1a1a1a">Other items</text>
+  <polygon points="260,93 620,93 620,180" fill="#fdf3e3" stroke="#a31621" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <text x="440" y="140" text-anchor="middle" font-family="Arial" font-size="13" font-style="italic" fill="#a31621">the invisible triangle</text>
+  <text x="440" y="160" text-anchor="middle" font-family="Arial" font-size="12" fill="#6b675c">your mouse can drift diagonally here</text>
+  <text x="440" y="176" text-anchor="middle" font-family="Arial" font-size="12" fill="#6b675c">without the menu closing</text>
+  <line x1="270" y1="93" x2="610" y2="175" stroke="#1a1a1a" stroke-width="2" stroke-dasharray="2,0"/>
+  <circle cx="270" cy="93" r="5" fill="#1a1a1a"/>
+  <circle cx="610" cy="175" r="5" fill="#1a1a1a"/>
+  <rect x="620" y="60" width="280" height="140" fill="#fff" stroke="#1a1a1a" stroke-width="1.5"/>
+  <text x="760" y="90" text-anchor="middle" font-family="Arial" font-size="14" font-weight="bold" fill="#1a1a1a">SUBMENU</text>
+  <text x="760" y="125" text-anchor="middle" font-family="Arial" font-size="13" fill="#1a1a1a">Opens down and to the right,</text>
+  <text x="760" y="145" text-anchor="middle" font-family="Arial" font-size="13" fill="#1a1a1a">animation follows the same way</text>
+  <text x="760" y="170" text-anchor="middle" font-family="Arial" font-size="13" fill="#6b675c">Five versions built in Figma</text>
+</svg>
+<figcaption>From the Linear design team, via Enrico Tartarotti&rsquo;s video: a menu that opens down-right, an animation that follows, and an invisible triangle that forgives the diagonal drift of a human hand. Half an hour to an hour of work, for a detail most users will never notice &mdash; and will feel every time.</figcaption>
+</div>
+
+<p>This is the same argument as the CleanShot story in Edition 66, from the other side of the counter. There, the point was that a $30 purchase buys you the polish and edge cases you would never maintain yourself. Here, the point is what that polish actually consists of: not a feature list, but an hour spent on the direction a menu animates and a triangle nobody can see. Taste, in software, is a thousand invisible triangles. The reason to save a 29-second clip of a menu is that it shows you where the hour went &mdash; and once you have seen it, you cannot unsee the menus that did not get the hour.</p>
+
+<div class="takeaway"><b>The takeaway</b>Craft is invisible by design. The difference between a tool that feels great and one that feels fine is usually an hour spent on something no user will ever name &mdash; the direction of an animation, a triangle that keeps a menu open. That is what the $30 buys, and what the vibe-coded clone skips.</div>
+
+<hr class="sep"/>
+<div class="sec-label">From the Saves &middot; The List Nobody Wanted to Make</div>
+
+<h2 class="headline"><a href="https://x.com/stephmui/status/2127088711389401309">Forbes Prints Its Own Hall of Shame</a></h2>
+<div class="byline">Stephanie Mui (@stephmui) &middot; X, 29 November 2026 &middot; Four screenshots of a Forbes Instagram carousel, transcribed in full</div>
+
+<p class="lede">&ldquo;Lmao they finally did it,&rdquo; writes Stephanie Mui, sharing Forbes&rsquo; own Instagram carousel: &ldquo;Forbes 30 Under 30: The Hall of Shame&rdquo; &mdash; the unofficial list of 30 Under 30 honorees whose stories took a turn from success to scandal. The post shares four of the seven slides, and the four it chooses are a rogues&rsquo; gallery of the last decade&rsquo;s startup mythology: a fintech founder who sold a company on invented customers, a crypto exchange founder now serving 25 years, a stablecoin architect serving 15, and a 2025 honoree already sentenced this year. The joke lands because the list that was supposed to predict the future now reads like a rap sheet.</p>
+
+<table class="data">
+<tr><th>Honoree</th><th>List</th><th>The turn</th><th>The sentence</th></tr>
+<tr><td><b>Charlie Javice</b>, founder, Frank</td><td>Finance, Class of 2019</td><td>Sold Frank to JPMorgan for $175M, claiming 4M+ customers; closer to 300,000</td><td>More than 7 years in prison for fraud</td></tr>
+<tr><td><b>Sam Bankman-Fried</b>, founder, FTX</td><td>Finance, Class of 2021</td><td>Once worth $24B; convicted on seven counts of fraud and conspiracy tied to his crypto exchange</td><td>25 years in prison</td></tr>
+<tr><td><b>Do Kwon</b>, co-founder, Terraform Labs</td><td>Asia Finance &amp; VC, Class of 2019</td><td>TerraUSD collapsed, wiping out $40B in value</td><td>15 years for market manipulation and wire fraud</td></tr>
+<tr><td><b>Gokce Guven</b>, founder, Kalder</td><td>Marketing &amp; Advertising, Class of 2025</td><td>Raised $11M, including $7M through fabricated financial and customer figures</td><td>25 months in 2026; ~$14M in forfeiture and restitution</td></tr>
+</table>
+
+<p>The pattern across the four slides is the same pattern as the Rocket New story leading this paper&rsquo;s India section: the numbers were the fraud. Javice invented customers; Guven fabricated financial and customer figures; Kwon&rsquo;s stablecoin was the number. The 30 Under 30 list is a prediction market in prestige, and like all prediction markets it is only as good as its verification &mdash; which, for a list built on founders&rsquo; own claims about their companies, was not very good at all. Forbes publishing the hall of shame itself is the interesting move: the institution that minted the prestige is now minting the correction, and the correction is getting more engagement than the list ever did. There is a lesson in that for anyone who has ever been impressed by a list, a valuation, or a revenue number. Check the number. Then check who checked it.</p>
+
+<div class="honest">Slides 3, 4 and 7 of the Forbes carousel were not included in the shared post, so this paper covers only the four honorees shown: Javice, Bankman-Fried, Kwon and Guven.</div>
+
+<div class="takeaway"><b>The takeaway</b>A list is only as good as its verification, and a prestige list built on founders&rsquo; self-reported numbers is a fraud waiting for a date. The hall of shame is not a scandal about four people. It is a scandal about what the list was measuring all along.</div>
+
+<hr class="sep"/>
+<div class="sec-label">From the Saves &middot; Briefs</div>
+
+<div class="twocol">
+<div class="story">
+<h3 class="headline"><a href="https://x.com/kunalb11/status/2127207686131618106">Beauty Is Simplicity That Keeps Its Depth</a></h3>
+<div class="byline">Kunal Shah &middot; X, 30 November 2026</div>
+<p>&ldquo;Beauty is when complexity achieves simplicity without losing its depth.&rdquo; One line, and it is the design brief for everything else in this edition: the menu triangle you cannot see, the dam video that explains four failure modes in two minutes, the agent that starts from your projects instead of a blank prompt. Simplicity that loses the depth is a slogan. Simplicity that keeps it is the product.</p>
+</div>
+<div class="story">
+<h3 class="headline"><a href="https://x.com/ujjawalasthana/status/2126938244298473578">Obsessively Bothered, Fourteen Years On</a></h3>
+<div class="byline">ujjawal (@ujjawalasthana) &middot; X, 29 November 2026</div>
+<p>&ldquo;Stands true for all companies,&rdquo; ujjawal writes, quoting Kunal Shah&rsquo;s line from 28 November: &ldquo;Yet to meet a great consumer founder who isn&rsquo;t obsessively bothered by things most people don&rsquo;t even notice.&rdquo; The attached screenshot is a DM exchange with Kunal from 8 April 2012 about FreeCharge &mdash; ujjawal gave honest feedback on the new company back then, and now, fourteen years later, he is asking for the favour back on his own new venture, and noting that Kunal&rsquo;s X DMs are closed now. The post is a small story about how the Indian startup ecosystem actually works: feedback as a currency, repaid across a decade and a half, if you can find the door.</p>
+</div>
+<div class="story">
+<h3 class="headline"><a href="https://x.com/rpnickson/status/2126770077144055991">The MUSE CHARM Has Landed</a></h3>
+<div class="byline">Roberto Nickson &middot; X, 29 November 2026 &middot; 25-second video, transcribed in full</div>
+<p>&ldquo;The MUSE CHARM has landed in the studio&hellip; So many thoughts here. Can&rsquo;t wait to share more.&rdquo; The 25-second clip is a first look at a small hardware device &mdash; a charm, worn or carried &mdash; with a voice called Perry: &ldquo;This is Perry&hellip; Press the button on the top right&hellip; Let&rsquo;s get some clear guidance on&hellip;&rdquo; Little else is shown, and that is the point of a teaser: a button, a voice, a promise of more to come. Filed under: the race to put an AI in your pocket is now a race to put one on your keyring.</p>
+</div>
+<div class="story">
+<h3 class="headline"><a href="https://x.com/charmiekapoor/status/2126933930414948716">Should the Neighbourhood Maps Go Public?</a></h3>
+<div class="byline">Charmie Kapoor &middot; X, 29 November 2026 &middot; 9-second screen recording, no spoken audio</div>
+<p>&ldquo;Whenever I&rsquo;m in a new city, I make these detailed neighborhood maps to explore design stores, cafes, local craft shops, books, stationery and home stuff. Thinking if I should make them public. Would it be useful?&rdquo; The clip is a silent screen recording of one such map &mdash; the substance is the map itself, a personal atlas of the shops that make a neighbourhood worth walking. The question is a good one, and the answer is almost certainly yes: the best travel content was never the itinerary, it was the annotated map made by someone who actually walked the streets.</p>
+</div>
+<div class="story">
+<h3 class="headline"><a href="https://x.com/duttasomrattwt/status/2126781466092917118">An Original Thumbnail, At Last</a></h3>
+<div class="byline">Somrat Dutta &middot; X, 29 November 2026</div>
+<p>&ldquo;Saw an original thumbnail after very long!&rdquo; The image is the thumbnail for Dylan John&rsquo;s video &ldquo;Harvard Just Discovered AI Isn&rsquo;t Actually Working&rdquo; (14:28), on a Harvard study of the effects of AI on workplace productivity. In a feed where every thumbnail is the same open mouth and the same red arrow, an original one is newsworthy in itself &mdash; and the video it points to asks the question this whole paper keeps circling: what happens to productivity when the tools get smarter faster than the work does?</p>
+</div>
+<div class="story">
+<h3 class="headline"><a href="https://x.com/vijayshekhar/status/2126949007121633328">At the Cars24 Event</a></h3>
+<div class="byline">Vijay Shekhar Sharma &middot; X, 29 November 2026</div>
+<p>&ldquo;Here with ever smiling and quintessential entrepreneur @Swats26 and @robhargava at our friends at Cars24 event.&rdquo; A photo, a handshake, a Saturday in the ecosystem. The post is light, and the paper files it as such: the Indian startup circuit, in one frame, still doing its work in rooms rather than in threads.</p>
+</div>
+</div>
+
+<hr class="sep"/>
+<div class="sec-label">From the Substacks</div>
+
+<h2 class="headline"><a href="https://leverageloops.substack.com/p/how-ai-turns-your-past-career-into">Your Past Career Is Not Dead Weight</a></h2>
+<div class="byline">Leverage Loops &middot; Brandon Galang &middot; 29 November 2026 &middot; Read in full</div>
+
+<p class="lede">When you are trying to move into applied AI from another field, it is easy to look at your past career as dead weight. Resumes and job descriptions train us to think of capability as a list of independent, siloed skills, and if your background is in operations, support, sales, finance or product management, crossing into technical or AI-heavy work can feel like stepping onto a blank board where none of your previous reps count. Brandon Galang, who has made exactly this move &mdash; from operations product management at the food tech company Wonder, to go-to-market engineering in AI cloud infrastructure at Vercel, to Member of Technical Staff at Anthropic &mdash; thinks the mental model is backwards. &ldquo;There is no chance in hell I would have been able to make those moves without Claude,&rdquo; he writes. But the moves were not made by the model. They were made by a map he already carried, translated.</p>
+
+<p>The argument turns on a phrase worth keeping: the <i>translation tax</i>. What used to trap your experience inside one industry was not a lack of ability but the cost of translation &mdash; unfamiliar vocabulary, syntax and local tooling. Crossing into a new domain meant spending years memorising local syntax and conventions before your judgement could do any real work. If you understood how to spot a broken workflow, you still could not touch the software running it without learning a programming language first. With frontier models, Galang argues, that translation layer is collapsing. The more practised you get at applying AI to unfamiliar problems, the further the mental map from your last career can travel.</p>
+
+<p>He borrows an idea from Andrej Karpathy to explain why: the &ldquo;cognitive core&rdquo; of a model, separating fluid reasoning and problem-solving from memorised trivia, with a sharp reasoning engine at the centre and external memory and tools pulled in when needed. Something similar, he says, is happening on the human side. Deep expertise still gives you a major edge on your home turf &mdash; you skip most of the translation, catch edge cases early, spot shortcuts that blow up later. But outside your home turf, your past expertise still does real work: it gives you a tested map and toolkit that AI can translate into a new domain through metaphor. Galang&rsquo;s own map comes from industrial engineering, steeped in the Toyota Production System: once that lens sinks in, you start seeing queues, bottlenecks, handoffs and factories everywhere, and he has carried it across tech, blockchain, culinary work, go-to-market engineering and applied AI while the surface vocabulary changed completely.</p>
+
+<div class="flow">
+<div class="step"><b>Support</b>Edge cases, escalation paths, why a correct answer still fails a frustrated user &rarr; evaluating agent outputs.</div>
+<div class="arrow">&rarr;</div>
+<div class="step"><b>Sales</b>Unspoken objections, incentives, what blocks a decision &rarr; why a working prototype stalls inside an org.</div>
+<div class="arrow">&rarr;</div>
+<div class="step"><b>Finance / legal</b>Invariants, audit trails, failure modes that can never happen silently &rarr; agent guardrails.</div>
+<div class="arrow">&rarr;</div>
+<div class="step"><b>Teaching</b>Spotting where a mental model broke &rarr; clear context and rubrics for agents.</div>
+</div>
+
+<p>The practical advice is a reversal of the usual instinct. Most people open Claude in an unfamiliar domain and immediately try to speak the new domain&rsquo;s language &mdash; copying jargon from a tutorial, accepting technical explanations they cannot actually evaluate. Galang recommends flipping it: hand the model your map first, and make it do the translation. Ask it to walk you through a technical layer as if you are the product manager and it is the tech lead. Point it at an unfamiliar codebase, workflow or industry problem and ask it to explain the moving parts using a system you know well, lay out two or three options, spell out what breaks under each one, and show the tradeoffs in plain terms. Once the problem is back in a language your instincts can judge, your old reps wake up: you start spotting missing edge cases, awkward handoffs and hidden assumptions that someone staring purely at syntax might walk right past.</p>
+
+<p>He is honest about where metaphors break, and the honesty is part of the argument. Every metaphor breaks at the edges; local specifics, security boundaries and subtle production failure modes matter in ways a high-level analogy can hide; working through a translator is slower than knowing a domain cold, and in complex or high-stakes systems you must verify hard and pair with someone who knows the local traps. Treating your past map as a starting point is smart; treating it as a substitute for checking reality is how you ship broken work. But even with those limits, you are starting from a completely different place than a blank page. His closing assignment is the one to do this week: write down the map you carry today &mdash; the bottlenecks, failure modes and human dynamics you spot faster than most people &mdash; pick one unfamiliar problem, and hand Claude the lens you have spent years earning.</p>
+
+<div class="takeaway"><b>The takeaway</b>You are not starting over; you are translating. The translation tax that used to lock a career inside one industry is collapsing, and the map you already carry &mdash; queues, edge cases, invariants, broken mental models &mdash; is the asset. Hand the model your map first, and let it translate the terrain.</div>
+
+<hr class="sep"/>
+
+<h2 class="headline"><a href="https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/">The Image You Can Edit Beats the Image You Can&rsquo;t</a></h2>
+<div class="byline">Simon Willison &middot; 28 November 2026 &middot; Read in full</div>
+
+<p class="lede">An interesting trend in the frontier models released in the second half of 2026, Simon Willison writes, is that they are much better at visual reasoning and creative design than their predecessors. Ask a text-output model to create a 2D image &mdash; or a 3D model &mdash; and you are very likely to get a useful result, possibly an aesthetically impressive one. But the important part is not the quality. It is the format: because these images are defined using code, you &mdash; or the model &mdash; can make further edits to them without any of the weirdness that comes from iterating with a text-input, image-output model. For explanatory diagrams, editable poster designs, UI components, visualisations and game assets, Willison argues, code-driven images are now the better bet. This paper, which is built out of hand-drawn SVG diagrams every morning, could not agree more.</p>
+
+<p>His test case is a poster. Gemini 4 Neon is getting buzz for its 2D design skills, so Willison tried it in AI Studio with a single prompt: create an SVG poster promoting the Kakapo recovery project, research the details first, make it look really cool, give it a 1970s graphic design. It took iteration, partly because AI Studio does not render SVGs, so the model cannot spot its own visual mistakes without help. The conversation reads like a design review conducted in plain English: make the kakapo a bit more realistic, especially the face; the text here doesn&rsquo;t fit the pill, fix it. The full transcript, exported from AI Studio as Markdown, is in the post. The end result is, in his words, pretty solid &mdash; and AI Studio ran Google searches to find the numbers, which he checked and found correct. He likes that it included red rimu tree fruit on the branch, since those are essential for the breeding season. Whether or not you like the poster, the key thing about it is that everything is editable: you can edit the text directly in the SVG, or open it in Inkscape, Adobe Illustrator or Boxy SVG and edit it visually.</p>
+
+<div class="chart-box">
+<h4>Code-driven vs bitmap images &mdash; what changes when the image is a file of code</h4>
+<svg viewBox="0 0 960 210" width="100%" role="img" aria-label="Comparison of code-driven images and bitmap image models">
+  <rect x="40" y="20" width="420" height="170" fill="#fff" stroke="#1a1a1a" stroke-width="1.5"/>
+  <text x="250" y="50" text-anchor="middle" font-family="Arial" font-size="15" font-weight="bold" fill="#1a1a1a">CODE-DRIVEN (SVG, Canvas, 3D)</text>
+  <text x="250" y="82" text-anchor="middle" font-family="Arial" font-size="13" fill="#1a1a1a">Every element editable &mdash; text, layers,</text>
+  <text x="250" y="102" text-anchor="middle" font-family="Arial" font-size="13" fill="#1a1a1a">shapes, fonts stay consistent</text>
+  <text x="250" y="132" text-anchor="middle" font-family="Arial" font-size="13" fill="#1a1a1a">Iterate by editing code, not by</text>
+  <text x="250" y="152" text-anchor="middle" font-family="Arial" font-size="13" fill="#1a1a1a">re-rolling the whole image</text>
+  <text x="250" y="178" text-anchor="middle" font-family="Arial" font-size="13" fill="#a31621">Diagrams, posters, UI, game assets</text>
+  <rect x="500" y="20" width="420" height="170" fill="#d8d2c4" stroke="#1a1a1a" stroke-width="1.5"/>
+  <text x="710" y="50" text-anchor="middle" font-family="Arial" font-size="15" font-weight="bold" fill="#1a1a1a">BITMAP IMAGE MODELS</text>
+  <text x="710" y="82" text-anchor="middle" font-family="Arial" font-size="13" fill="#1a1a1a">Flat pixels &mdash; no layers to grab,</text>
+  <text x="710" y="102" text-anchor="middle" font-family="Arial" font-size="13" fill="#1a1a1a">no element to move directly</text>
+  <text x="710" y="132" text-anchor="middle" font-family="Arial" font-size="13" fill="#1a1a1a">Text rendered as shapes &mdash; glitches</text>
+  <text x="710" y="152" text-anchor="middle" font-family="Arial" font-size="13" fill="#1a1a1a">on zoom; typography not guaranteed</text>
+  <text x="710" y="178" text-anchor="middle" font-family="Arial" font-size="13" fill="#1a1a1a">Still the right tool for photorealism</text>
+</svg>
+<figcaption>Willison&rsquo;s comparison: dedicated image models (Stable Diffusion, DALL-E, Midjourney, Nano Banana, ChatGPT Images) output flat bitmaps; code-driven images (SVG, Canvas, Blender scripts, WebGPU shaders, PDF) are editable files. Ideogram 4.0&rsquo;s bounding-box layout control is noted as a recent innovation on the bitmap side.</figcaption>
+</div>
+
+<p>It is not just SVG. Any image mechanism that can be represented by a file on disk or the output of a script can be targeted by a model with a coding agent &mdash; Canvas elements, Blender scripts, WebGPU shaders, PDF. One reason vibe game development has exploded recently, he notes, is that models like Claude Opus 5.5, GPT-6 Astra and Gemini 4 Neon can create good-enough game assets &mdash; 3D models, textures, sprites &mdash; entirely through writing code, and building them with code means tweaking, reusing and remixing them is a case of the model writing even more code. Against the image models, the comparison is specific: bitmap tools output flat graphics, produce weird glitches visible on zoom, render text as shapes so typography consistency is not guaranteed, and cannot let you take control of an individual element and manipulate it directly. They have improved &mdash; Nano Banana and ChatGPT Images can iterate over multiple turns without devolving into a mess, and Ideogram 4.0 claims bounding-box layout control &mdash; but for most of what Willison cares about, code-driven images solve the problems that matter.</p>
+
+<p>The coda is the most interesting part, because it is a confession. After Nano Banana and ChatGPT Images, Willison thought Anthropic had a serious product gap: OpenAI and Google both had excellent image generation models, and the business world still runs on PowerPoint, so a great image model looked like an expected feature for enterprise contracts. These days, he writes, Claude can happily churn out visually compelling presentations and website designs, and Claude Design provides a full design system platform &mdash; all built around code-driven images. &ldquo;This feels like another variant of the bitter lesson: I was convinced a specialist image model was necessary to serve customers with design problems. It turns out the text-output LLMs just kept getting more capable until they could handle visual design by writing code.&rdquo; The specialist tool lost to the generalist that got good enough &mdash; and the generalist&rsquo;s output, being code, is editable in a way the specialist&rsquo;s never was.</p>
+
+<div class="takeaway"><b>The takeaway</b>For anything you will need to edit &mdash; a diagram, a poster, a UI, a game asset &mdash; ask the model to write code, not pixels. The image you can open, change and re-render beats the prettier one you cannot touch. It is the bitter lesson, applied to design: the generalist model, writing SVG, ate the specialist&rsquo;s lunch.</div>
+
+<hr class="sep"/>
+
+<div class="colophon">
+<p><b>The Unread Pile &mdash; Edition 67</b> &middot; Monday, 30 November 2026 &middot; Built from Rakshit&rsquo;s X likes and bookmarks, and two Substacks read in full. 16 new posts since the watermark; no new bookmark-only posts. Videos transcribed from their audio (Thariq&rsquo;s ambition clip, the Linear design clip, the dam explainer, the MUSE CHARM first look); the Moneycontrol Rocket New article and both Substacks read in full; the Forbes Hall of Shame slides and the framework-guru essay transcribed from their images. The neighbourhood-map clip carries no spoken audio &mdash; its substance is the map itself. Carried over for retry: the standing list of music-only and silent clips (Lumos videos, the Thariq swimmer animation, the Social Capital Anthropic deep dive still members-only). Audio briefing: Arjun &amp; Priya, ~15 minutes.</p>
+<p>Sources: x.com &middot; moneycontrol.com &middot; techcrunch.com &middot; leverageloops.substack.com &middot; simonwillison.net &middot; All links in the headlines.</p>
+</div>
+
+</div>
+</body>
+</html>
