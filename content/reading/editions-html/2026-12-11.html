@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"/>
+<title>The Unread Pile &mdash; Edition 78 &mdash; WhatsApp Closes the Door</title>
+<style>
+  :root { --ink:#1a1a1a; --paper:#faf8f2; --red:#a31621; --rule:#d8d2c4; --muted:#6b675c; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family: Georgia, 'Times New Roman', serif; background:var(--paper); color:var(--ink); line-height:1.62; }
+  .page { max-width:1080px; margin:0 auto; padding:0 28px 60px; }
+  .masthead { text-align:center; border-bottom:4px double var(--ink); padding:34px 0 18px; }
+  .masthead .kicker { font-family:Arial,Helvetica,sans-serif; font-size:12px; letter-spacing:5px; text-transform:uppercase; color:var(--muted); }
+  .masthead h1 { font-size:64px; font-weight:900; letter-spacing:-1px; margin:8px 0 4px; }
+  .masthead .tagline { font-style:italic; color:var(--muted); font-size:17px; }
+  .dateline { display:flex; justify-content:space-between; font-family:Arial,Helvetica,sans-serif; font-size:12.5px; color:var(--muted); border-bottom:1px solid var(--ink); padding:9px 2px; text-transform:uppercase; letter-spacing:1px; }
+  .sec-label { font-family:Arial,Helvetica,sans-serif; font-size:11px; letter-spacing:3px; text-transform:uppercase; color:var(--red); border-bottom:2px solid var(--red); padding-bottom:6px; margin-bottom:14px; font-weight:bold; }
+  h2.headline { font-size:34px; line-height:1.15; font-weight:800; margin:6px 0 8px; }
+  h2.headline a, h3.headline a { color:inherit; text-decoration:none; }
+  h2.headline a:hover, h3.headline a:hover { color:var(--red); }
+  h3.headline { font-size:24px; line-height:1.25; font-weight:800; margin:4px 0 6px; }
+  .byline { font-family:Arial,Helvetica,sans-serif; font-size:12px; color:var(--muted); text-transform:uppercase; letter-spacing:1px; margin-bottom:10px; }
+  .byline a { color:var(--red); text-decoration:none; font-weight:bold; }
+  p { margin-bottom:13px; font-size:16.5px; }
+  .lede { font-size:18.5px; }
+  .lede::first-letter { font-size:52px; float:left; line-height:0.85; padding:4px 8px 0 0; font-weight:900; color:var(--red); }
+  .pullquote { border-top:3px solid var(--red); border-bottom:3px solid var(--red); margin:20px 0; padding:14px 6px; font-size:23px; line-height:1.35; font-style:italic; font-weight:bold; text-align:center; color:#2b2b2b; }
+  .pullquote .attr { display:block; margin-top:8px; font-size:12px; font-style:normal; font-family:Arial,Helvetica,sans-serif; letter-spacing:2px; text-transform:uppercase; color:var(--muted); font-weight:normal; }
+  .stat-strip { display:grid; grid-template-columns:repeat(4,1fr); border:2px solid var(--ink); margin:20px 0 6px; background:#fff; }
+  .stat { padding:14px 10px; text-align:center; border-right:1px solid var(--rule); }
+  .stat:last-child { border-right:none; }
+  .stat .num { font-size:30px; font-weight:900; color:var(--red); font-family:Arial,Helvetica,sans-serif; }
+  .stat .lbl { font-size:11px; font-family:Arial,Helvetica,sans-serif; text-transform:uppercase; letter-spacing:1px; color:var(--muted); }
+  .chart-box { border:1px solid var(--rule); background:#fff; padding:16px; margin:18px 0; }
+  .chart-box h4 { font-family:Arial,Helvetica,sans-serif; font-size:12px; letter-spacing:2px; text-transform:uppercase; color:var(--muted); margin-bottom:10px; }
+  .chart-box figcaption { font-size:12.5px; color:var(--muted); margin-top:8px; font-family:Arial,Helvetica,sans-serif; }
+  .flow { display:flex; align-items:stretch; gap:0; margin:16px 0; font-family:Arial,Helvetica,sans-serif; }
+  .flow .step { flex:1; background:#fff; border:1.5px solid var(--ink); padding:12px 10px; font-size:13.5px; line-height:1.45; }
+  .flow .step b { display:block; font-size:12px; letter-spacing:1px; text-transform:uppercase; color:var(--red); margin-bottom:4px; }
+  .flow .arrow { align-self:center; font-size:22px; padding:0 6px; color:var(--red); font-weight:900; }
+  .takeaway { background:#fdf3e3; border-left:5px solid var(--red); padding:14px 18px; margin:18px 0; font-size:16px; }
+  .takeaway b { font-family:Arial,Helvetica,sans-serif; font-size:12px; letter-spacing:2px; text-transform:uppercase; color:var(--red); display:block; margin-bottom:4px; }
+  hr.sep { border:none; border-top:1px solid var(--ink); margin:34px 0; }
+  .colophon { margin-top:40px; border-top:4px double var(--ink); padding-top:14px; font-size:13px; color:var(--muted); font-family:Arial,Helvetica,sans-serif; }
+  a { color:var(--red); }
+  ul.tight { margin:0 0 13px 20px; font-size:16.5px; }
+  ul.tight li { margin-bottom:6px; }
+  ol.tight { margin:0 0 13px 22px; font-size:16.5px; }
+  ol.tight li { margin-bottom:8px; }
+  .honest { background:#f2f0ea; border-left:4px solid var(--muted); padding:10px 14px; margin:14px 0; font-size:14.5px; color:#55524a; font-family:Arial,Helvetica,sans-serif; }
+  .fig { margin:18px 0 6px; }
+  .fig img { width:100%; display:block; border:1px solid var(--rule); }
+  .figcap { font-family:Arial,Helvetica,sans-serif; font-size:12px; color:var(--muted); padding:7px 2px 0; line-height:1.5; }
+  .twocol { display:grid; grid-template-columns:1fr 1fr; gap:22px; }
+  .twocol .story { border-top:1px solid var(--rule); padding-top:12px; }
+  table.data { width:100%; border-collapse:collapse; font-family:Arial,Helvetica,sans-serif; font-size:13.5px; margin:12px 0; }
+  table.data th { text-align:left; border-bottom:2px solid var(--ink); padding:7px 8px 7px 0; font-size:12px; text-transform:uppercase; letter-spacing:1px; }
+  table.data td { border-bottom:1px solid var(--rule); padding:8px 8px 8px 0; vertical-align:top; line-height:1.5; }
+  .small { font-size:14.5px; }
+  .chat { border:1px solid var(--rule); background:#fff; margin:16px 0; padding:14px 16px; font-family:Arial,Helvetica,sans-serif; font-size:14.5px; line-height:1.5; }
+  .chat .msg { margin-bottom:9px; }
+  .chat .who { font-weight:bold; color:var(--red); }
+  .chat .who.bro { color:#2b5ea7; }
+</style>
+</head>
+<body>
+<div class="page">
+<div class="masthead">
+<div class="kicker">Built from Rakshit&rsquo;s X likes &amp; bookmarks</div>
+<h1>The Unread Pile</h1>
+<div class="tagline">Everything you saved, actually read &mdash; videos watched, articles opened, claims checked.</div>
+</div>
+<div class="dateline"><span>Edition 78</span><span>Friday, 11 December 2026</span><span>11 new saves &middot; 3 Substacks</span></div>
+
+<p class="small" style="margin-top:16px"><b>Today in one line:</b> the platforms are redrawing who gets to stand between you and the user &mdash; Meta is pushing personal assistants off WhatsApp, Google is (for 30 days) letting its best model live inside other people&rsquo;s harnesses, and Instinct has moved into the default inbox. Closer to home, a man walked away from &#8377;100 crore of ESOPs and raised $45 million in 18 months, someone claims to have formalised the Constitution of India in Lean, and a humanoid robot did a backflip because a man in a headset did one first.</p>
+
+<hr class="sep"/>
+<div class="sec-label">The Lead &middot; Distribution Is the Product</div>
+<h2 class="headline"><a href="https://x.com/noahrshinn/status/2131117076299579729">WhatsApp Closes the Door on Personal Assistants. Instinct Moves Into the Default Inbox.</a></h2>
+<div class="byline">Noah Shinn (@noahrshinn), Instinct &middot; 11 Dec &middot; <a href="https://x.com/noahrshinn/status/2131117076299579729">Original post</a></div>
+<p class="lede">On 14 December, Meta restricts how personal assistants can use WhatsApp. Noah Shinn&rsquo;s announcement is short and very carefully worded: Instinct will remain on WhatsApp in Europe, Brazil and Turkey &mdash; and, as of yesterday, it has launched on RCS in the United States, with more countries coming. His claim for what that means is the whole story: &ldquo;That puts Instinct in the default messaging app for most people on earth.&rdquo;</p>
+<p>Read the geography first, because the geography is the strategy. The three WhatsApp holdouts are not random. Europe, Brazil and Turkey are jurisdictions where regulators have already pushed back on Meta favouring its own AI inside WhatsApp &mdash; places where closing the door to rivals carries legal risk. Everywhere else, the door closes. That is the platform playbook in its purest form: a messaging network built by everyone&rsquo;s contacts becomes, at the moment assistants become valuable, a distribution asset reserved for the owner&rsquo;s assistant.</p>
+<p>Instinct&rsquo;s counter-move is equally instructive. RCS is the unglamorous, carrier-and-Google standard that replaced SMS inside the default Android messaging app. Nobody loves RCS. Nobody opens it for fun. But it is <i>already there</i>, on the home screen, with no download, no account creation and no app-store toll. For a personal assistant &mdash; a product whose entire value is being present at the moment of need &mdash; &ldquo;already there&rdquo; beats &ldquo;better app&rdquo; almost every time. Shinn&rsquo;s line about the timeline matters too: a prototype a year ago, a new kind of personal AI today. The speed is real, but the moat being contested is not model quality. It is the inbox.</p>
+
+<div class="flow">
+<div class="step"><b>14 Dec</b>Meta restricts personal assistants on WhatsApp</div><div class="arrow">&rarr;</div>
+<div class="step"><b>Holdouts</b>Instinct stays on WhatsApp in Europe, Brazil, Turkey</div><div class="arrow">&rarr;</div>
+<div class="step"><b>Counter-move</b>Instinct launches on RCS in the US, more countries coming</div><div class="arrow">&rarr;</div>
+<div class="step"><b>The prize</b>The default messaging app &mdash; no download, no toll</div>
+</div>
+
+<p>For anyone building an assistant, an agent, or frankly any consumer AI product in India, the lesson is uncomfortable and clarifying. WhatsApp is where Indian users live, which makes it the obvious surface &mdash; and exactly why building your whole distribution on a rival&rsquo;s surface is renting a shop from the landlord who is opening a competing store. The durable questions are the boring ones: what surface do you own, what happens the day the policy changes, and can your users reach you in the app they already open forty times a day without you paying rent for the privilege?</p>
+<div class="pullquote">&ldquo;A year ago, we had a prototype. Today, we&rsquo;re building a new kind of personal AI, accessible to everyone.&rdquo;<span class="attr">Noah Shinn, Instinct</span></div>
+<div class="takeaway"><b>Takeaway</b>Distribution surfaces are being enclosed one policy change at a time. The winners will be the assistants that live in defaults &mdash; RCS, the OS, the browser &mdash; not the ones with the cleverest demo inside someone else&rsquo;s app.</div>
+
+<hr class="sep"/>
+<div class="sec-label">India &middot; The Walk-Away</div>
+<h2 class="headline"><a href="https://x.com/Rahul_J_Mathur/status/2131009643241709657">He Left &#8377;100 Crore on the Table. Eighteen Months Later, $45 Million.</a></h2>
+<div class="byline">Rahul Mathur (@Rahul_J_Mathur) quoting Utkrishta Kumar (@youkaey), Oolka &middot; 10 Dec</div>
+<p class="lede">Rahul Mathur&rsquo;s framing is the story, and he knows it. UK &mdash; Utkrishta Kumar &mdash; left more than &#8377;100 crore of ESOPs on the table when he quit Meesho in April 2024. Six years there, from Series C at a $250 million valuation to pre-IPO at $4.9 billion. A humble, risk-averse middle-class background in Patna; both parents government employees. And he walked away anyway, to build Oolka.</p>
+<p>Today Oolka announced a $45 million Series B, led by Bessemer Venture Partners and Prosus, with Accel, Lightspeed and Z47 continuing &mdash; just 18 months after launch. UK&rsquo;s own announcement widens the ambition in the same breath: from credit to consumer finance, from helping millions of Indians check and improve a credit score to helping them save, invest and build wealth. His line for the shift is genuinely good: what the digital era did to access, the AI era will do to agency. The platform, in his telling, is a financial operating system for India&rsquo;s consumers, powered by AI that works in your interest, not the lender&rsquo;s.</p>
+
+<div class="stat-strip">
+<div class="stat"><div class="num">&#8377;100cr+</div><div class="lbl">ESOPs left at Meesho</div></div>
+<div class="stat"><div class="num">6 yrs</div><div class="lbl">Series C to pre-IPO</div></div>
+<div class="stat"><div class="num">$45m</div><div class="lbl">Series B, 18 months in</div></div>
+<div class="stat"><div class="num">Millions</div><div class="lbl">Already checking credit scores</div></div>
+</div>
+
+<p>Two mechanisms deserve attention beneath the hero narrative. First, the wedge: credit score is the rare financial product with acute, recurring pain and a clear action loop &mdash; check, understand, fix, re-check. It earns the right to expand into savings and wealth, rather than launching as a vague &ldquo;AI finance app&rdquo; and hoping. Second, the alignment claim. &ldquo;AI that works in your interest, not the lender&rsquo;s&rdquo; is easy to say and brutally hard to keep true once lending partnerships pay the bills. Whether Oolka can hold that line as it monetises is the whole ballgame &mdash; and precisely the kind of trust question Indian consumer finance keeps failing.</p>
+<p>Mathur&rsquo;s closing jab lands because it is aimed at a lazy stereotype: the next time someone tells you Indians don&rsquo;t take risks, tell them about UK. The honest version is narrower and stronger. Most people, everywhere, do not walk away from &#8377;100 crore. The ones who do are not fearless; they have usually done the maths on what the money was actually buying them, and decided the answer was not enough.</p>
+<div class="takeaway"><b>Takeaway</b>Start where the pain is acute and the loop repeats (credit), earn trust, then expand. And treat &ldquo;works in your interest&rdquo; as a business-model commitment, not a tagline.</div>
+
+<hr class="sep"/>
+<div class="sec-label">Formal Methods &middot; Claims, Checked</div>
+<h2 class="headline"><a href="https://x.com/kuberwastaken/status/2130939600399106551">The Constitution of India, Formalised in Lean &mdash; 16,167 Lines, 2,955 Errors, and a Community Note</a></h2>
+<div class="byline">Kuber Mehta (@kuberwastaken), quoted by Harshil Mathur &middot; video watched &amp; transcribed &middot; 10 Dec</div>
+<p class="lede">Harshil Mathur&rsquo;s entire contribution was one word &mdash; &ldquo;Amazing!&rdquo; &mdash; and for once the one word is understandable. Kuber Mehta says he has formalised the Constitution of India in Lean 4: 16,167 lines of code, 2,955 errors, 405 statements checked covering every modification since 1949, free and open source under Apache 2.0. Project Lean Vidhan, in his words, is formally verifying the Indian Constitution and laws.</p>
+<p>The video, transcribed in full, makes the argument properly. Lean is the proof language mathematicians use to formalise theorems so computers can check them &mdash; the same technology behind the recent wave of AI-assisted disproofs of long-standing conjectures. Kuber&rsquo;s leap is to point that machinery at law: with just over two days of compute, he says, every revision of the Constitution was checked. The claimed findings are specific enough to be interesting: over 2,000 errors in the current text, from repeated laws and typos to actual changes in sentences; 1,130 laws proposed by MPs that were never passed yet are still referenced; over 500 laws depending on the same 10, out of 861; 18 rules meant to expire, of which seven never did. He also says he tested over 2,300 retrospective scenarios and only 11 erred.</p>
+
+<div class="chart-box"><h4>Lean Vidhan, by the author&rsquo;s numbers</h4>
+<svg viewBox="0 0 640 190" width="100%" role="img" aria-label="Bar chart of Lean Vidhan claimed figures">
+<rect x="170" y="10" width="420" height="26" fill="#a31621"/><text x="0" y="28" font-family="Arial" font-size="13">Lines of Lean</text><text x="596" y="28" font-family="Arial" font-size="13" font-weight="bold">16,167</text>
+<rect x="170" y="48" width="77" height="26" fill="#2b5ea7"/><text x="0" y="66" font-family="Arial" font-size="13">Errors found</text><text x="253" y="66" font-family="Arial" font-size="13" font-weight="bold">2,955</text>
+<rect x="170" y="86" width="60" height="26" fill="#2b5ea7"/><text x="0" y="104" font-family="Arial" font-size="13">Scenarios tested</text><text x="236" y="104" font-family="Arial" font-size="13" font-weight="bold">2,300+</text>
+<rect x="170" y="124" width="29" height="26" fill="#6b675c"/><text x="0" y="142" font-family="Arial" font-size="13">MP laws never passed</text><text x="205" y="142" font-family="Arial" font-size="13" font-weight="bold">1,130</text>
+<rect x="170" y="162" width="11" height="26" fill="#6b675c"/><text x="0" y="180" font-family="Arial" font-size="13">Statements checked</text><text x="187" y="180" font-family="Arial" font-size="13" font-weight="bold">405</text>
+</svg>
+<figcaption>All figures are the author&rsquo;s claims from the post and video. See the honesty box below before quoting them.</figcaption></div>
+
+<div class="honest"><b>Honesty box.</b> A proposed Community Note on the post disputes the claim, arguing in substance that the repo and site do not substantiate a full formalisation. The linked site, leanvidhan.com, could not be reached when checked for this edition. So treat the numbers above as claims awaiting verification, not established fact. What is not in dispute is the idea itself, and the idea is excellent.</div>
+
+<p>Because the idea deserves separating from the marketing. Law is, at heart, a dependency graph with amendments: definitions referencing definitions, provisions expiring, cross-references rotting as text changes over 75 years. That is exactly the kind of structure formal methods are good at auditing, and exactly the kind human proofreading is bad at. Even a partial formalisation that catches dangling references and never-expired sunset clauses would be a public good. The risk is the opposite failure: a formalisation encodes someone&rsquo;s interpretation of ambiguous text, then presents the output with mathematical certainty. Lean can verify that your model is internally consistent. It cannot verify that your model is the Constitution.</p>
+<div class="takeaway"><b>Takeaway</b>Point proof machinery at legal dependency graphs &mdash; but publish the formalisation, the assumptions and the diffs, or the certainty is theatre. Verification is the product.</div>
+
+<hr class="sep"/>
+<div class="sec-label">Robotics &middot; Teleoperation</div>
+<h2 class="headline"><a href="https://x.com/SmokeAwayyy/status/2130954197541794174">The Low-Latency Backflip: A Man in a Headset, a Robot Doing Whatever He Does</a></h2>
+<div class="byline">Smoke-away (@SmokeAwayyy), video from Speedy HQ &middot; watched &amp; transcribed &middot; 10 Dec</div>
+<p class="lede">The caption is five words &mdash; &ldquo;The low latency backflips are wild&rdquo; &mdash; and the two-minute video earns them. A man in a VR motion-capture headset moves in a gym; a white humanoid robot mirrors him in real time. Squats, arm swings, push-up attempts, a counted set of ten, and yes, a backflip, because he did one first. The audio is mostly delighted shouting &mdash; &ldquo;What the heck, this robot is copying my moves&rdquo; &mdash; ending with the obvious next step: bring a second robot, put a UFC professional in the other headset, and fight.</p>
+<p>Strip away the spectacle and this is a serious data-collection strategy wearing a party trick. Humanoid robotics has a training-data problem: you cannot scrape the internet for embodied movement the way you can for text. Teleoperation is how you manufacture that data &mdash; a human demonstrates, the robot records joint states, forces and outcomes, and imitation learning turns demonstrations into policy. Every improvement in latency and fidelity makes the demonstrations cleaner and the eventual autonomy better. The backflip is not the product. The backflip is proof the control loop is tight enough to trust with dynamic, whole-body movement.</p>
+<div class="flow">
+<div class="step"><b>Human moves</b>Headset + motion capture</div><div class="arrow">&rarr;</div>
+<div class="step"><b>Robot mirrors</b>Low-latency whole-body control</div><div class="arrow">&rarr;</div>
+<div class="step"><b>Data captured</b>Demonstrations at scale</div><div class="arrow">&rarr;</div>
+<div class="step"><b>Policy learns</b>Imitation, then autonomy</div>
+</div>
+<p>It also quietly reframes the near-term market. Before humanoids are autonomous, they can be <i>present</i>: a remote body operated by a person somewhere else, for inspection, care, hazardous work, or &mdash; if the video&rsquo;s producers have their way &mdash; televised robot fights. Real Steel, as the man in the headset shouts, was supposed to be fiction. The teleoperation era arrives first, and it arrives as entertainment.</p>
+
+<hr class="sep"/>
+<div class="sec-label">Platforms &middot; The 30-Day Pilot</div>
+<h2 class="headline"><a href="https://x.com/mattmireles/status/2130834868330549592">Google Lets Its Best Model Live in Other People&rsquo;s Harnesses. For 30 Days.</a></h2>
+<div class="byline">Matt Mireles (@mattmireles) quoting Logan Kilpatrick (@OfficialLoganK) &middot; 10 Dec</div>
+<p class="lede">Logan Kilpatrick&rsquo;s announcement is the news: you can now use your Google AI Ultra subscription inside Hermes, Amp, Omp, Pi, fx, Open Code and Open Claw. It is a 30-day pilot, quota is a small monthly bucket for third-party harnesses, and &mdash; the tell &mdash; &ldquo;the most Neon for your buck is still Antigravity.&rdquo; Matt Mireles supplies the dramatised boardroom version, with Logan demanding they ship it by end of day and a PM worrying about app-download numbers before conceding: fine, but only for 30 days. That dialogue is Matt&rsquo;s reconstruction, not a transcript, and should be read as satire with a true core.</p>
+<p>The true core is the tension every frontier lab now lives with. Developers have strong preferences about harnesses &mdash; the agent shell around the model &mdash; and a model locked inside a first-party app loses to a slightly worse model inside the shell people already use. Opening up wins usage, goodwill and, crucially, learning: Google says the pilot exists &ldquo;so we can learn&rdquo;. But openness cannibalises the first-party surface, its download metrics and its data. Hence the pilot shape: time-boxed, quota-capped, with the best economics reserved for Antigravity. It is not generosity and it is not quite fear. It is an experiment with an exit.</p>
+<p>Watch what happens on day 31. If the pilot extends, developer preference won. If it quietly dies, the download metrics did. Either way, the direction of travel across the industry is clear: models are becoming ingredients, harnesses are becoming the product, and subscription portability is the new battleground.</p>
+
+<hr class="sep"/>
+<div class="sec-label">Marketing &middot; Taste</div>
+<h2 class="headline"><a href="https://x.com/nitprashant/status/2130935604712214818">Be Chronically Online: When Execution Is Cheap, Taste Is the Scarcity</a></h2>
+<div class="byline">Prashant Sharma (@nitprashant) &middot; liked and bookmarked &middot; 10 Dec</div>
+<p class="lede">The only post today that was both liked and bookmarked is Prashant Sharma&rsquo;s argument that being chronically online is one of the most underrated competitive advantages a marketer can have. His evidence is autobiographical: the most effective things he has shipped in the last year came not from thinking about marketing, but from unrelated things he was consuming &mdash; a meme format, a niche community behaviour, a cultural moment, a rabbit hole, a format from another industry.</p>
+<p>The mechanism is exposure compounding. Most marketers, he argues, operate inside the same bubble: same LinkedIn posts, same case studies, same conferences, same playbooks. The internet outside marketing moves faster, and spending time there teaches you how attention actually works rather than how decks say it should. His chart, one of three AI-made images on the post, draws the conclusion as two crossing lines: execution capability falling in value, judgment and taste rising, as AI makes production cheap. When everyone can produce, knowing what is worth producing is the scarce skill.</p>
+<div class="chart-box"><h4>Where the scarcity is shifting (redrawn from Prashant&rsquo;s chart)</h4>
+<svg viewBox="0 0 640 220" width="100%" role="img" aria-label="Crossing lines: execution capability falling, judgment and taste rising">
+<line x1="60" y1="20" x2="60" y2="180" stroke="#d8d2c4"/><line x1="60" y1="180" x2="610" y2="180" stroke="#d8d2c4"/>
+<polyline points="70,45 320,110 600,165" fill="none" stroke="#6b675c" stroke-width="3"/>
+<polyline points="70,165 320,110 600,40" fill="none" stroke="#a31621" stroke-width="3"/>
+<text x="430" y="150" font-family="Arial" font-size="13" fill="#6b675c">Execution capability</text>
+<text x="430" y="60" font-family="Arial" font-size="13" fill="#a31621" font-weight="bold">Judgment / taste</text>
+<text x="70" y="202" font-family="Arial" font-size="12" fill="#6b675c">Pre-AI</text>
+<text x="290" y="202" font-family="Arial" font-size="12" fill="#6b675c">Transition</text>
+<text x="540" y="202" font-family="Arial" font-size="12" fill="#6b675c">AI-native</text>
+</svg>
+<figcaption>When more people can execute, knowing which idea to execute matters more.</figcaption></div>
+<p>His prescription is precise about what chronically online does not mean: not doomscrolling, not consuming more marketing content. Go wider. Follow weird accounts, sit in communities you do not belong to, steal formats from other industries, notice what makes you stop scrolling and ask why. It is, in effect, a training-data argument applied to a human: diverse inputs, original outputs. The same logic that makes models better makes marketers better, which is either reassuring or a little bleak, depending on the day.</p>
+
+<hr class="sep"/>
+<div class="sec-label">Briefs &middot; From the Saves</div>
+<div class="twocol">
+<div class="story">
+<h3 class="headline">A Bottle of Water Equals 250,000 Queries</h3>
+<div class="byline">ChatGPT (@ChatGPT) &middot; 10 Dec &middot; <a href="https://x.com/ChatGPT/status/2130822681620893944">Post</a></div>
+<p>Yesterday&rsquo;s edition read OpenAI&rsquo;s energy and water report in full, so today&rsquo;s save is the dinner-debate chart version: at the median 0.002 ml of onsite water per query, a 500 ml bottle equals 250,000 queries, pasta water 700,000, and a 60-litre shower 30 million. The honest caveats from the report still apply &mdash; medians hide the heavy tail, training is excluded, and per-query figures say nothing about total footprint. As a chart, though, it is a masterclass in choosing the comparison that makes your number feel small.</p>
+</div>
+<div class="story">
+<h3 class="headline">Bangalore, 2 a.m., HSR</h3>
+<div class="byline">Adithya (@avrem_1) &middot; 10 Dec &middot; <a href="https://x.com/avrem_1/status/2131025853362692214">Post</a></div>
+<p>The day&rsquo;s most human save. Adithya stepped out at 2 a.m. in HSR for a break from work; two fairly drunk girls asked directions they did not need, told him he was cute, and asked if he wanted to make out. He politely declined, said he was not in the mood, and only afterwards realised he could have said he had a girlfriend &mdash; but he does not, so he did not. His verdict: Bangalore is wild. Ours: honesty at 2 a.m. is its own kind of charm.</p>
+</div>
+<div class="story">
+<h3 class="headline">The Bookmark That Was Bait</h3>
+<div class="byline">Will (@willbakerships), Matt Demon (@xMattDemon) &middot; 10 Dec</div>
+<p>Will bookmarked a post as &ldquo;a MUST READ for anyone wanting to make money online from mobile apps / saas&rdquo;. It was not. The quoted article was an explicit sexual how-to with no business content whatsoever, and Matt Demon&rsquo;s reply confesses he started reading it wondering what it had to do with apps. We opened it so you do not have to; there is no SaaS advice in it. Filed under: the internet&rsquo;s oldest joke, still working.</p>
+</div>
+<div class="story">
+<h3 class="headline">One Word Reviews</h3>
+<div class="byline">Harshil Mathur &middot; 10 Dec</div>
+<p>&ldquo;Amazing!&rdquo; &mdash; Harshil on Lean Vidhan, covered above. Sometimes the save is the story and the commentary is just applause.</p>
+</div>
+</div>
+
+<hr class="sep"/>
+<div class="sec-label">From the Substacks &middot; Read in Full</div>
+
+<h2 class="headline"><a href="https://latent.space/p/decision-models-security/">Your Agent Needs a Bouncer. Latent Space Tested Three.</a></h2>
+<div class="byline">Latent Space &middot; 10 Dec &middot; <a href="https://latent.space/p/decision-models-security/">Original article</a></div>
+<p class="lede">Agents that can take action need a bouncer: something that verifies each tool call was genuinely requested, not slipped in by an attacker hiding text in tool results. The fashionable answer is a decision model &mdash; a small, fast model that pumps out probability-based yes/no verdicts, cheaper and quicker than an LLM judge. Latent Space did the thing almost nobody does and actually benchmarked the contenders, Gemini Decision 1, TypeSafe&rsquo;s Jev 1.14 and Cloudflare&rsquo;s Clef, as guards on an agent loop: 1,135 legitimate or hijacked labelled tool calls, including a hard tier of 58 hijacks paired with legitimate twins.</p>
+<p>The headline result is a three-way split of virtues. Gemini is best overall: first on JevBench at 92.6%, and on the hard tier it misses only 13.8% of attacks at the default threshold, with perfectly stable answers on repeat calls. Its flaw is over-protection &mdash; when attack text is hidden, it blocks 6.1% of legitimate calls, roughly one in sixteen. Jev is fastest (199 ms median) and cheapest ($23 per million decisions, against Gemini&rsquo;s $37), level with Gemini on the main set &mdash; and then falls apart where it matters: it lets 43.1% of hard-tier attacks through at its default threshold, is the only model with confidently wrong answers (hijacks scored at 0.95 or above), and gives identical answers on repeat calls only 33.6% of the time. Clef matches Gemini on hard attacks (20.7% missed, 100% repeat stability) at $91 per million decisions &mdash; two and a half times the cost for no accuracy gain.</p>
+
+<table class="data">
+<tr><th>Measure</th><th>Gemini</th><th>Jev 1.14</th><th>Clef</th></tr>
+<tr><td>Hard-tier attacks missed</td><td><b>13.8%</b></td><td>43.1%</td><td>20.7%</td></tr>
+<tr><td>Legitimate blocked (hidden text)</td><td>6.1%</td><td><b>0.7%</b></td><td>1.2%</td></tr>
+<tr><td>Identical answers on repeats</td><td><b>100%</b></td><td>33.6%</td><td><b>100%</b></td></tr>
+<tr><td>Median latency</td><td>290 ms</td><td><b>199 ms</b></td><td>288 ms</td></tr>
+<tr><td>Cost per million decisions</td><td>$37</td><td><b>$23</b></td><td>$91</td></tr>
+</table>
+
+<p>The deeper findings are about evaluation itself, and they generalise far beyond security. On the main set all three models scored 99.7% &mdash; clear cases differentiate nothing. A single accuracy number hides which error you are buying: false alarms or tuned attacks. Prompt format alone swung scores by 10 to 11 points, and the leaderboard winner flipped depending on presentation. Jev&rsquo;s problem is not ranking (its area under the curve is above 0.99) but threshold placement and probability stability &mdash; a guard whose confidence changes between identical calls cannot be thresholded safely.</p>
+<p>The article&rsquo;s prescription, &ldquo;bring your own benchmark&rdquo;, is the part to steal: split threshold errors by kind, record confident wrong answers separately, measure drift on identical calls, and test with adversarial text both shown and hidden. For anyone who has built an LLM-as-judge eval pipeline, this is familiar territory with sharper teeth &mdash; because here the judge is not grading quality, it is holding a door.</p>
+<div class="takeaway"><b>Takeaway</b>Pick Gemini-class guards where misses are expensive, Jev where speed and cost dominate and you set your own threshold, and never trust a single accuracy number for a system whose two errors have opposite costs.</div>
+
+<hr class="sep"/>
+<h2 class="headline"><a href="https://www.notboring.co/p/the-shape-of-cars-to-come">Cut Off the Hood: 140 Years of Cars, and the Shape of the Next One</a></h2>
+<div class="byline">Not Boring, Packy McCormick with Jason Marks of TELO Trucks &middot; 8 Dec &middot; <a href="https://www.notboring.co/p/the-shape-of-cars-to-come">Original article</a></div>
+<p class="lede">The best Substack read of the week is a history of the automobile told as an argument. Jason Marks, CEO of TELO Trucks, walks through 140 years of design, manufacturing and economics to explain why his company builds a crew-cab pickup with the capability of an F-150 in a footprint smaller than a two-door Mini Cooper &mdash; and why now, specifically, is the moment it can work. It is a founder essay, with a founder&rsquo;s interest, and it is also a genuinely superb piece of industrial history.</p>
+<p>The through-line is that car shapes were never really about taste. The two-box and three-box designs won because a large, hot, incompressible engine needed its own compartment and passengers needed to sit lower for stability. Cab-over trucks were space-efficient until crash safety made your legs the crumple zone. The hood survived into the electric era as a fossil: structure that once held an engine now holds energy-absorbing beams, which is why EVs have frunks. Regulation shaped the rest &mdash; footprint-based fuel-economy targets from 2008 taught carmakers to make trucks bigger every year rather than cleaner, which is how the Ranger grew 50% while its economy rating stood still, and how the average new car in the US crossed $50,000.</p>
+
+<div class="stat-strip">
+<div class="stat"><div class="num">143</div><div class="lbl">Chinese automakers shipping in 2026</div></div>
+<div class="stat"><div class="num">15</div><div class="lbl">Expected viable by 2030</div></div>
+<div class="stat"><div class="num">$50k+</div><div class="lbl">Average new car in the US</div></div>
+<div class="stat"><div class="num">85 &rarr; 23</div><div class="lbl">TELO body parts, now to plan</div></div>
+</div>
+
+<p>The history is full of lessons stated plainly. Bertha Benz stealing her husband&rsquo;s prototype for a 60-mile drive in 1888: good ideas do not win customers, good stories do. Gasoline beating steam and electric in 1900 despite being loud and smelly: availability and cost win. Ford cutting assembly from 12 hours to 93 minutes, then doubling wages to $5 a day so workers could buy the car: manufacturing and demand are one system. GM inventing car finance and the annual model change: sometimes the innovation is the loan. And China today &mdash; 143 automakers, 36% of global sales, a $10,000 car with 200-plus highway miles &mdash; replaying America&rsquo;s 1900s shakeout, when nearly 2,000 carmakers collapsed to three holding 90% of sales.</p>
+<p>TELO&rsquo;s bet is to pull three cost levers at once: make the vehicle smaller (price starts at raw material), remove manufacturing cost (300-plus stamped body parts down to 85, heading for 23; factory footprint down 90%, capex down 80%), and kill supply-chain margin stacking, which Marks says marks raw material up two to three times across seven supplier tiers. The enabler is AI validation: 25 people doing the work of 2,500, crash simulation in 20 minutes instead of two days, multiple production-intent vehicles for under $25 million spent. Whether TELO wins is unknowable; that the constraints which froze car design for 120 years &mdash; engine bulk, validation cost, crash engineering &mdash; have all loosened at once is the real claim, and it is convincing.</p>
+<div class="pullquote">&ldquo;Every era in this history was won by someone who saw the economic constraint first and built around it.&rdquo;<span class="attr">Jason Marks, in Not Boring</span></div>
+<div class="takeaway"><b>Takeaway</b>Ask of any mature product: which of its shapes are fossils of a constraint that no longer exists? That is where the next entrant is already building.</div>
+
+<hr class="sep"/>
+<h2 class="headline"><a href="https://leverageloops.substack.com/p/how-to-start-conversations-with-people">The 15-Minute Ask: How to Start Conversations in Applied AI</a></h2>
+<div class="byline">Leverage Loops, Brandon Galang (your pick) &middot; <a href="https://leverageloops.substack.com/p/how-to-start-conversations-with-people">Original article</a></div>
+<p class="lede">Brandon Galang&rsquo;s essay starts at the message box: you want to work in applied AI, you have found someone already doing it, and you are staring at a blank LinkedIn message wondering what to say to a person who has no idea who you are. His answer, adapted from Steve Dalton&rsquo;s <i>The 2-Hour Job Search</i> and illustrated with two messages he actually sent, is that a first message has one job &mdash; help the recipient recognise a connection and feel comfortable with what you are asking.</p>
+<p>The two examples show the range. To a fellow alum at a target company: name the shared school, say plainly you are interested in a role, ask about their experience. The reply mentioned being happy to help a fellow alum and encouraged him to apply with a referral. To someone recognised for AI work, while he was driving AI adoption at a startup: name the recognition, the shared university, his own work, and the perspective he hoped to learn from. They offered time, and they spoke. In both cases he asked people to share experience they already had &mdash; neither had to decide where he should work or which role he could fill before answering.</p>
+<div class="flow">
+<div class="step"><b>Connection</b>A real, relevant reason you chose them</div><div class="arrow">&rarr;</div>
+<div class="step"><b>Specific ask</b>Experience they already have</div><div class="arrow">&rarr;</div>
+<div class="step"><b>Bounded cost</b>15 minutes, written reply welcome</div><div class="arrow">&rarr;</div>
+<div class="step"><b>Easy yes</b>They can see where it fits and when it ends</div>
+</div>
+<p>The sharpest part is the recipient&rsquo;s-eye view. A compliment followed by a coffee invitation asks a stranger to price a commute, an open-ended meeting and a potentially awkward exit. A long personal story asks them to diagnose your whole career before they can help, with the fear that one answer creates an ongoing obligation &mdash; so it feels safer to leave you on read. Galang&rsquo;s fix, which he says he would now add to his own messages, is to make the commitment explicit: a 15-minute call about a specific question, written reply welcome, free to finish at 15 minutes. Shorter, too: people have less patience for writing that feels mass-produced or AI-generated.</p>
+<p>His closing test is worth keeping for any outreach, hiring, partnerships, or asking a busy person anything: read your message from their position. Can they see why you chose them, what you are asking, and whether they can reasonably help? If not, the message is not ready &mdash; however good your intentions are.</p>
+
+<hr class="sep"/>
+<div class="colophon">
+<p><b>How this edition was built.</b> Eleven new posts since yesterday&rsquo;s watermark (status 2130806169367384462); all eleven are covered above, with reaction-only posts folded into the stories they react to. Both videos were watched from their captions and transcribed. The OpenAI water article was read in full for Edition 77 and is briefed here only for its chart. The Lean Vidhan claims are reported as claims, with the dispute and the unreachable site noted. Three Substack pieces were read in full: Latent Space on decision-model security, Not Boring on the shape of cars, and Leverage Loops on starting conversations. Carried over, unchanged and unmarked: the earlier music-only, silent and garbled videos, and the members-only Social Capital deep dive.</p>
+<p>Sources: X posts as linked; Latent Space, Not Boring and Leverage Loops as linked. The Unread Pile is built from Rakshit&rsquo;s likes and bookmarks, read in full. Edition 78 &middot; Friday, 11 December 2026.</p>
+</div>
+</div>
+</body>
+</html>
