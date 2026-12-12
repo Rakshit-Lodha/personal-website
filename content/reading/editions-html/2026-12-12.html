@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"/>
+<title>The Unread Pile &mdash; Edition 79 &mdash; They Should Have Called It GPT-7</title>
+<style>
+  :root { --ink:#1a1a1a; --paper:#faf8f2; --red:#a31621; --rule:#d8d2c4; --muted:#6b675c; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family: Georgia, 'Times New Roman', serif; background:var(--paper); color:var(--ink); line-height:1.62; }
+  .page { max-width:1080px; margin:0 auto; padding:0 28px 60px; }
+  .masthead { text-align:center; border-bottom:4px double var(--ink); padding:34px 0 18px; }
+  .masthead .kicker { font-family:Arial,Helvetica,sans-serif; font-size:12px; letter-spacing:5px; text-transform:uppercase; color:var(--muted); }
+  .masthead h1 { font-size:64px; font-weight:900; letter-spacing:-1px; margin:8px 0 4px; }
+  .masthead .tagline { font-style:italic; color:var(--muted); font-size:17px; }
+  .dateline { display:flex; justify-content:space-between; font-family:Arial,Helvetica,sans-serif; font-size:12.5px; color:var(--muted); border-bottom:1px solid var(--ink); padding:9px 2px; text-transform:uppercase; letter-spacing:1px; }
+  .sec-label { font-family:Arial,Helvetica,sans-serif; font-size:11px; letter-spacing:3px; text-transform:uppercase; color:var(--red); border-bottom:2px solid var(--red); padding-bottom:6px; margin-bottom:14px; font-weight:bold; }
+  h2.headline { font-size:34px; line-height:1.15; font-weight:800; margin:6px 0 8px; }
+  h2.headline a, h3.headline a { color:inherit; text-decoration:none; }
+  h2.headline a:hover, h3.headline a:hover { color:var(--red); }
+  h3.headline { font-size:24px; line-height:1.25; font-weight:800; margin:4px 0 6px; }
+  .byline { font-family:Arial,Helvetica,sans-serif; font-size:12px; color:var(--muted); text-transform:uppercase; letter-spacing:1px; margin-bottom:10px; }
+  .byline a { color:var(--red); text-decoration:none; font-weight:bold; }
+  p { margin-bottom:13px; font-size:16.5px; }
+  .lede { font-size:18.5px; }
+  .lede::first-letter { font-size:52px; float:left; line-height:0.85; padding:4px 8px 0 0; font-weight:900; color:var(--red); }
+  .pullquote { border-top:3px solid var(--red); border-bottom:3px solid var(--red); margin:20px 0; padding:14px 6px; font-size:23px; line-height:1.35; font-style:italic; font-weight:bold; text-align:center; color:#2b2b2b; }
+  .pullquote .attr { display:block; margin-top:8px; font-size:12px; font-style:normal; font-family:Arial,Helvetica,sans-serif; letter-spacing:2px; text-transform:uppercase; color:var(--muted); font-weight:normal; }
+  .stat-strip { display:grid; grid-template-columns:repeat(4,1fr); border:2px solid var(--ink); margin:20px 0 6px; background:#fff; }
+  .stat { padding:14px 10px; text-align:center; border-right:1px solid var(--rule); }
+  .stat:last-child { border-right:none; }
+  .stat .num { font-size:30px; font-weight:900; color:var(--red); font-family:Arial,Helvetica,sans-serif; }
+  .stat .lbl { font-size:11px; font-family:Arial,Helvetica,sans-serif; text-transform:uppercase; letter-spacing:1px; color:var(--muted); }
+  .chart-box { border:1px solid var(--rule); background:#fff; padding:16px; margin:18px 0; }
+  .chart-box h4 { font-family:Arial,Helvetica,sans-serif; font-size:12px; letter-spacing:2px; text-transform:uppercase; color:var(--muted); margin-bottom:10px; }
+  .chart-box figcaption { font-size:12.5px; color:var(--muted); margin-top:8px; font-family:Arial,Helvetica,sans-serif; }
+  .flow { display:flex; align-items:stretch; gap:0; margin:16px 0; font-family:Arial,Helvetica,sans-serif; }
+  .flow .step { flex:1; background:#fff; border:1.5px solid var(--ink); padding:12px 10px; font-size:13.5px; line-height:1.45; }
+  .flow .step b { display:block; font-size:12px; letter-spacing:1px; text-transform:uppercase; color:var(--red); margin-bottom:4px; }
+  .flow .arrow { align-self:center; font-size:22px; padding:0 6px; color:var(--red); font-weight:900; }
+  .takeaway { background:#fdf3e3; border-left:5px solid var(--red); padding:14px 18px; margin:18px 0; font-size:16px; }
+  .takeaway b { font-family:Arial,Helvetica,sans-serif; font-size:12px; letter-spacing:2px; text-transform:uppercase; color:var(--red); display:block; margin-bottom:4px; }
+  hr.sep { border:none; border-top:1px solid var(--ink); margin:34px 0; }
+  .colophon { margin-top:40px; border-top:4px double var(--ink); padding-top:14px; font-size:13px; color:var(--muted); font-family:Arial,Helvetica,sans-serif; }
+  a { color:var(--red); }
+  ul.tight { margin:0 0 13px 20px; font-size:16.5px; }
+  ul.tight li { margin-bottom:6px; }
+  ol.tight { margin:0 0 13px 22px; font-size:16.5px; }
+  ol.tight li { margin-bottom:8px; }
+  .honest { background:#f2f0ea; border-left:4px solid var(--muted); padding:10px 14px; margin:14px 0; font-size:14.5px; color:#55524a; font-family:Arial,Helvetica,sans-serif; }
+  .fig { margin:18px 0 6px; }
+  .fig img { width:100%; display:block; border:1px solid var(--rule); }
+  .figcap { font-family:Arial,Helvetica,sans-serif; font-size:12px; color:var(--muted); padding:7px 2px 0; line-height:1.5; }
+  .twocol { display:grid; grid-template-columns:1fr 1fr; gap:22px; }
+  .twocol .story { border-top:1px solid var(--rule); padding-top:12px; }
+  table.data { width:100%; border-collapse:collapse; font-family:Arial,Helvetica,sans-serif; font-size:13.5px; margin:12px 0; }
+  table.data th { text-align:left; border-bottom:2px solid var(--ink); padding:7px 8px 7px 0; font-size:12px; text-transform:uppercase; letter-spacing:1px; }
+  table.data td { border-bottom:1px solid var(--rule); padding:8px 8px 8px 0; vertical-align:top; line-height:1.5; }
+  .small { font-size:14.5px; }
+  .chat { border:1px solid var(--rule); background:#fff; margin:16px 0; padding:14px 16px; font-family:Arial,Helvetica,sans-serif; font-size:14.5px; line-height:1.5; }
+  .chat .msg { margin-bottom:9px; }
+  .chat .who { font-weight:bold; color:var(--red); }
+  .chat .who.bro { color:#2b5ea7; }
+</style>
+</head>
+<body>
+<div class="page">
+<div class="masthead">
+<div class="kicker">Built from Rakshit&rsquo;s X likes &amp; bookmarks</div>
+<h1>The Unread Pile</h1>
+<div class="tagline">Everything you saved, actually read &mdash; videos watched, articles opened, claims checked.</div>
+</div>
+<div class="dateline"><span>Edition 79</span><span>Saturday, 12 December 2026</span><span>20 new saves &middot; 3 Substacks</span></div>
+
+<p class="small" style="margin-top:16px"><b>Today in one line:</b> OpenAI shipped GPT-6.3 Astra overnight and your saves turned into a launch-day wire &mdash; Theo says it should have been called GPT-7, a whiteboard sketch became a working mockup, a one-shot game picked up 300 players in minutes, and the model reconstructed a tennis rally in 3D by listening to the racket. Meanwhile Anthropic&rsquo;s internal &ldquo;Model 7&rdquo; is claimed to run tasks four times longer than anything public, Dario Amodei is musing about merging the labs, and back home the argument is about SMS alerts, Swiggy&rsquo;s upper circuit, and whether managers are allowed to be hands-off any more.</p>
+
+<hr class="sep"/>
+<div class="sec-label">The Lead &middot; Model Launch</div>
+<h2 class="headline"><a href="https://x.com/OpenAI/status/2131466959531442389">They Should Have Called It GPT-7. GPT-6.3 Astra Hears, Watches, and Costs a Tenth as Much.</a></h2>
+<div class="byline">OpenAI, Theo, Thariq, Matt Shumer, Sad Albert, Sam Altman &middot; 11&ndash;12 Dec &middot; launch article read in full</div>
+<p class="lede">Six of your twenty saves last night are the same event viewed from six angles, which tells you the size of it. OpenAI released GPT-6.3 Astra &mdash; its new flagship for coding, professional work and design &mdash; and the reaction was not the usual polite benchmark applause. Theo, who tests every model for a living, called it by far the best he has ever used and said the only mistake was the name: this should have been GPT-7, and OpenAI has leapt from third place back to first. Sam Altman quote-posted him with a grin: think how happy you&rsquo;ll be for actual GPT-7.</p>
+<p>Start with what is actually new, because it is not just a smarter text model. Astra natively understands audio and video &mdash; sound as tokens, not a transcript bolted on afterwards. Thariq&rsquo;s example is the one to remember: he recorded a video of himself drawing mockups on a whiteboard while talking through the user flow, and Astra turned it into a fully interactive mockup. That is a new input modality for product work. The spec you used to write, screenshot and annotate can now be a two-minute video of you thinking out loud at a whiteboard. Sad Albert&rsquo;s clip pushes the same point to absurdity: given a single-camera tennis clip, Astra reconstructed the entire rally in 3D with a Hawk-Eye-style bounce map, using the sound of racket hits alongside the picture. On hour-long video understanding (LVBench), the claim is about 90.6% accuracy at roughly $0.26 a task, down from about $5.11 &mdash; nearly twenty times cheaper.</p>
+<p>Then the economics, which for anyone running agents at volume matter more than the demos. On Terminal-Bench 4.1, OpenAI reports Astra ahead of both Gemini 4 Neon and Claude Fable 5.2 at one-tenth of Fable&rsquo;s cost per task. Simon Willison&rsquo;s read (in today&rsquo;s Substacks) adds the honest counterpoint: Artificial Analysis still rates Fable 5.2 Max one point ahead &mdash; but Fable spends roughly 230,000 more output tokens per task for that point, while Astra&rsquo;s two-point gain over its predecessor costs about 4,000 extra tokens. The frontier race has quietly become a tokens-per-point race. Add 3&times; usage for Plus, Pro and Business versus GPT-6.2, API serving 25% faster in both modes, unchanged API pricing ($8 input / $40 output per million tokens), and a new &ldquo;persistent mode&rdquo; that lets one prompt work towards a goal across many tool calls for up to 24 hours &mdash; 78.5% on hard maths research with a day to think, versus 67.3% at max effort.</p>
+
+<div class="stat-strip">
+<div class="stat"><div class="num">1/10</div><div class="lbl">Cost per task vs Fable 5.2 (Terminal-Bench 4.1)</div></div>
+<div class="stat"><div class="num">3&times;</div><div class="lbl">Usage vs GPT-6.2 for Plus / Pro / Business</div></div>
+<div class="stat"><div class="num">+25%</div><div class="lbl">API serving speed, standard and fast</div></div>
+<div class="stat"><div class="num">24h</div><div class="lbl">Persistent reasoning deadline per prompt</div></div>
+</div>
+
+<div class="chart-box"><h4>The tokens-per-point race (Artificial Analysis, via Simon Willison)</h4>
+<svg viewBox="0 0 720 190" width="100%" role="img" aria-label="Bar chart comparing extra output tokens per task">
+<rect x="210" y="25" width="18" height="34" fill="#a31621"/><text x="0" y="48" font-family="Arial" font-size="14">Astra: +2 pts over 6.2</text><text x="238" y="48" font-family="Arial" font-size="14" font-weight="bold">~4k extra tokens/task</text>
+<rect x="210" y="90" width="470" height="34" fill="#1a1a1a"/><text x="0" y="113" font-family="Arial" font-size="14">Fable 5.2: +1 pt over Astra</text><text x="210" y="152" font-family="Arial" font-size="14" font-weight="bold">~230k more tokens/task than Astra</text>
+<text x="0" y="180" font-family="Arial" font-size="12" fill="#6b675c">Bars to scale on tokens. One leaderboard point, fifty-seven times the token spend of Astra&rsquo;s two.</text>
+</svg></div>
+
+<p>The proof-by-artefact came from Matt Shumer, who a week ago called GPT-6.2 &ldquo;utterly unusable&rdquo; and now says 6.3 blew his mind. Astra one-shotted his destruction game, Aftershock &mdash; first-person, buildings collapsing, dust and debris, the full physics toy &mdash; and within minutes of posting, 300 people were playing it, growing by 50 a minute (312 and +66/min in his screenshot). A one-prompt game with live multiplayer traffic is the new demo format: not a video of software, but software, shipped, with users arriving before the tweet cools. The launch film itself makes the same claim recursively &mdash; everything in the two-minute video, OpenAI says, was created by Astra using code and animation software. The model made its own launch video; the game made its own audience.</p>
+<p>And a day earlier, the previous model quietly did something stranger. Aravind Srinivas saved OpenAI&rsquo;s note that GPT-6.2 Astra wrote its own software to analyse raw cryo-electron microscopy images into a 3D map of a protein in hours &mdash; work that usually takes weeks, capturing fine molecular detail that shows how drugs bind. Srinivas: in grad school he was told cryo-EM-to-3D was the next big problem after AlphaFold and would take a few years. Now a frontier model does it in an afternoon. Note the pattern across all six saves: whiteboard-to-mockup, clip-to-3D-rally, prompt-to-game, raw-images-to-protein. Astra&rsquo;s story is not better answers. It is perception plus code, turning messy real-world input into structured, working artefacts.</p>
+<p>The safety footnote is not small. OpenAI rates Astra Preparedness &ldquo;Critical&rdquo; for cybersecurity and &ldquo;High&rdquo; for biological/chemical risk and AI self-improvement. A model that hears, watches, codes and persists for 24 hours is a different risk object from a chatbot, and the ratings say so.</p>
+<div class="pullquote">&ldquo;The only thing they did wrong here was name it GPT-6.3. They should have called this GPT 7.&rdquo;<span class="attr">Theo (@theo)</span></div>
+<div class="takeaway"><b>Takeaway</b>Judge this generation on cost per resolved task, not leaderboard points &mdash; and start treating video-plus-voice as a first-class input to product work. For a support agent, native audio understanding and a tenth-of-the-cost frontier change which workflows are viable at ticket volume.</div>
+
+<hr class="sep"/>
+<div class="sec-label">The Other Lab &middot; Internal Frontier</div>
+<h2 class="headline"><a href="https://x.com/deedydas/status/2131405474407043568">Anthropic&rsquo;s &ldquo;Model 7&rdquo; Allegedly Runs Tasks Four Times Longer Than Anything You Can Buy</a></h2>
+<div class="byline">Deedy (@deedydas) &middot; liked + bookmarked &middot; image panels read; small print not fully legible</div>
+<p class="lede">Deedy&rsquo;s bookmark is the mirror image of the Astra launch. While OpenAI ships its frontier to everyone, he argues Anthropic&rsquo;s real frontier stays inside the building: an internal &ldquo;Model 7&rdquo; that handles tasks roughly four times longer than the best public model, saturates 99% of internal benchmarks, and sits about four months ahead of the public frontier. Extrapolate the task-length curve, he says, and you go from automating about a week of human work today to a claimed 100,000 years of work by around 2030.</p>
+<p>Treat the numbers as claims, not measurements. The source is not a named leak; Deedy points to Anthropic&rsquo;s own research and risk material, and his image is a four-panel collage of Anthropic report excerpts &mdash; internal deployment and task-horizon growth, models accelerating Anthropic&rsquo;s own research and engineering, benchmark saturation, and the safety framing around more capable internal systems. The headings and highlighted lines support the direction; the small body text was not reliably legible even zoomed, so this paper is not going to pretend otherwise. But the structural point does not need the exact multiple: if labs deploy their best models internally first, the public frontier is a lagging indicator, and the compounding happens where you cannot see it &mdash; inside the lab&rsquo;s own research loop.</p>
+
+<div class="flow">
+<div class="step"><b>Today</b>Public models automate ~1 week of work per task</div><div class="arrow">&rarr;</div>
+<div class="step"><b>Inside</b>&ldquo;Model 7&rdquo; claimed at ~4&times; task length, 99% of internal benchmarks</div><div class="arrow">&rarr;</div>
+<div class="step"><b>Loop</b>Internal model speeds up the lab&rsquo;s own research</div><div class="arrow">&rarr;</div>
+<div class="step"><b>~2030</b>Deedy&rsquo;s extrapolation: 100,000 years of work per task</div>
+</div>
+
+<p>Jason Calacanis supplied the political counter-argument, and it is worth hearing in full because the video he saved is remarkable. In a TIME Studios clip, Dario Amodei is asked about Sam Altman&rsquo;s October idea of merging all the AI companies into one entity to pace the frontier. Dario does not laugh it off: government oversight could take many forms, a merger might not be great for markets or consumers, but it is one of about twenty &ldquo;somewhat crazy&rdquo; ideas worth considering as the technology&rsquo;s power increases next year. Pressed that Fable 5.2 is great now but competitors will surpass it and nobody will keep paying, he calls that exactly the race problem &mdash; hence pacing, industry coordination, comprehensive legislation binding all competitors. The interviewer lands the obvious jab: convenient, if you want to sell your models longer than competitive dynamics allow. The clip ends as Dario begins to reply.</p>
+<p>Calacanis&rsquo;s own framing is blunter: Dario should just say Anthropic has a significant lead and intends to commoditise every piece of software into Claude for $20 a month, which is good for customers &mdash; instead of seeking regulation that slows rivals, dressed as safety. You do not have to buy Jason&rsquo;s motive-reading to see the tension. Astra just demonstrated how fast a lead evaporates: third to first in one release, at a tenth of the cost. A lab four months ahead internally, arguing for pacing rules externally, is either being responsible about a genuinely dangerous curve or protecting a lead the market is about to erase. Possibly both. The honest position is that we cannot tell from outside &mdash; which is itself Deedy&rsquo;s point.</p>
+<div class="takeaway"><b>Takeaway</b>Plan on the public frontier lagging the internal one by months, and on leads being erasable in a single release. Build on capabilities and cost curves, not on any lab&rsquo;s current ranking &mdash; and read &ldquo;pacing&rdquo; proposals with both lenses at once.</div>
+
+<hr class="sep"/>
+<div class="sec-label">Ownership &middot; The Long Game</div>
+<h2 class="headline"><a href="https://x.com/NotTomBrown/status/2131402783832056235">A Share of Anthropic for Every American Child Born 2022&ndash;2026</a></h2>
+<div class="byline">Tom Brown (@NotTomBrown) &middot; 11 Dec</div>
+<p class="lede">Tom Brown and his wife Michelle announced they are gifting their personal Anthropic shares to nearly twenty million American children &mdash; every child born from 2022 to 2026 receives a gift share through their Trump Account. Not cash. Shares. A literal piece of the company whose internal model the previous story was just speculating about, placed in the accounts of children who cannot yet read.</p>
+<p>The post opens with his grandfather&rsquo;s modest, work-based start, and the contrast is the argument. Earlier generations could build a stake through ordinary work and ownership; AI wealth, left alone, concentrates in the hands of the few thousand people who hold equity in a handful of labs. Brown&rsquo;s answer is to widen the cap table at birth: if AI creates enormous value, children should own some of it from the start rather than only inheriting the disruption. It is alignment by share register &mdash; twenty million families with a reason to want the technology to succeed safely, and a claim on the upside if it does.</p>
+<p>Whether one share per child is meaningful money depends entirely on what Anthropic becomes, which is precisely the bet. As a mechanism it is more interesting than philanthropy-as-cash: it converts a political problem (who owns the AI future?) into a property fact, distributed before the argument starts. Watch whether other lab insiders copy it &mdash; if they do, &ldquo;every child a shareholder&rdquo; becomes the industry&rsquo;s answer to the concentration critique, and a very hard one to argue against.</p>
+<div class="takeaway"><b>Takeaway</b>The most durable response to &ldquo;AI wealth will concentrate&rdquo; is not a tax argument; it is putting equity in twenty million cradles. Ownership design is becoming part of AI policy.</div>
+</div>
+<div class="page">
+<hr class="sep"/>
+<div class="sec-label">Attention &middot; The Essay You Bookmarked</div>
+<h2 class="headline"><a href="https://x.com/levelsio/status/2131375307081093519">We Are in the Attention Age &mdash; and the Feed May Soon Need No Humans at All</a></h2>
+<div class="byline">levelsio sharing Nick Alexander; Paras Chopra &middot; both liked + bookmarked &middot; essay read in full</div>
+<p class="lede">Two of your bookmarks are the same thesis from opposite ends. levelsio saved Nick Alexander&rsquo;s essay &ldquo;Attention (Really) Is All You Need&rdquo; with a five-word review: we are in the Attention Age. Paras Chopra, a few hours earlier, predicted that barring regulation, most short-form video players &mdash; Reels, TikTok &mdash; will gradually phase out user contributions and move entirely to in-house AI-generated video. Put them together and you get the economics of the next decade of media.</p>
+<p>Alexander&rsquo;s argument, read in full: attention, not information or compute, is now the scarce resource. Feeds and platforms compete for it and monetise it. AI collapses the cost of producing content, which does not make content valuable &mdash; it intensifies the competition for the fixed pool of human attention. In that world, creators and brands who command trusted attention hold the distribution advantage, and the strategic move is to build and own an audience rather than rent reach from platforms that can change the terms overnight. Attention is the bottleneck of the AI era, economic and cultural.</p>
+<p>Chopra supplies the dark corollary. Platforms hold detailed data on who responds to what, and how much. If generated video gets good enough, why depend on unpredictable human creators at all? Generate perfectly personalised, maximally engaging video in-house, for each viewer, optimised purely for watch time. Human supply becomes an unnecessary, less controllable input. He knows how it sounds &mdash; his first line concedes it sounds dystopian &mdash; but the incentive gradient points one way, and only regulation bends it.</p>
+
+<div class="flow">
+<div class="step"><b>AI</b>Content production cost collapses</div><div class="arrow">&rarr;</div>
+<div class="step"><b>Scarcity moves</b>Human attention becomes the bottleneck</div><div class="arrow">&rarr;</div>
+<div class="step"><b>Platforms</b>Personalise generated video per viewer</div><div class="arrow">&rarr;</div>
+<div class="step"><b>Humans</b>Creators optional; owned audience is the asset</div>
+</div>
+
+<p>levelsio&rsquo;s third save this week is the personal proof. In late 2022 he asked ChatGPT 3.5 what to do with AGI coming; it told him programming and the building part of indie hacking would be automated, so he should focus on distribution &mdash; build a bigger audience, essentially get famous. He took the advice, and the post celebrates one million followers after thirteen years and 184,494 tweets. Read against Alexander&rsquo;s essay, it is not vanity metrics; it is a man who bought the scarce asset early, on a chatbot&rsquo;s advice, and is marking the position. For anyone building products, the translation is direct: when building gets cheap, distribution and trusted attention are the moat &mdash; which is also, not coincidentally, why a newspaper built from your saves exists at all.</p>
+<div class="pullquote">&ldquo;We are in the Attention Age.&rdquo;<span class="attr">levelsio, sharing Nick Alexander</span></div>
+<div class="takeaway"><b>Takeaway</b>Assume content supply goes infinite and synthetic. The defensible assets are owned audience, trust, and a surface users open by default. Everything else is renting attention from a platform that may soon not need you.</div>
+
+<hr class="sep"/>
+<div class="sec-label">Management &middot; The Slack Message</div>
+<h2 class="headline"><a href="https://x.com/_sachinbansal/status/2131253348859084974">Sachin Bansal Tells Navi: The Era of the Hands-Off Manager Is Ending</a></h2>
+<div class="byline">Sachin Bansal (@_sachinbansal), Navi &middot; 11 Dec</div>
+<p class="lede">Sachin Bansal posted the message he sent on Navi&rsquo;s Slack, and it deserves to travel. For a long time, he writes, the career playbook was predictable: start as a technical individual contributor doing deep, detail-heavy work, then move into management and stop doing the work yourself. That era is ending. AI tools now let a manager personally do analysis, writing, coding and prototyping at high speed &mdash; so coordination-only, hands-off management loses its reason to exist.</p>
+<p>The expectations he sets follow from the mechanism. Managers must stay hands-on, use the AI tools themselves, get into the details, and be judged on output and quality rather than team size or process. And the flattening runs both ways: an individual contributor who masters these tools can now do manager-scale work, which compresses hierarchy from below. When the cost of doing drops, the premium on merely directing evaporates.</p>
+<p>This is the organisational version of today&rsquo;s lead story. Astra at a tenth of the cost does not just change model economics; it changes what a manager is for. The scarce skills become judgment, taste and verification &mdash; deciding what to build, recognising good output, catching plausible-but-wrong work. A manager who cannot personally operate the tools cannot evaluate what the tools produce, and a team whose manager cannot evaluate is flying on trust. Bansal is simply saying the quiet part in writing, to his own company first.</p>
+<div class="takeaway"><b>Takeaway</b>If your managers cannot do the work with AI themselves, they cannot judge the work. Hands-on is no longer a style preference; it is the quality-control mechanism.</div>
+
+<hr class="sep"/>
+<div class="sec-label">India &middot; Money, Markets, Notifications</div>
+<h2 class="headline"><a href="https://x.com/jay_kotakone/status/2131327811487174785">&#8377;5 or &#8377;5,000: Kotak Promises Every Rupee Will Still Ping You</a></h2>
+<div class="byline">Jay Kotak (@jay_kotakone) responding to the Economic Times &middot; article read</div>
+<p class="lede">The Economic Times reported that banks are moving small-transaction alerts away from SMS towards app and push notifications &mdash; a cost and context story, since SMS at Indian banking volumes is expensive and thin on detail. Jay Kotak&rsquo;s response is a promise aimed straight at the anxiety that creates: &#8377;5 or &#8377;5,000, no amount is too small when it is your money, and Kotak app users will keep getting real-time notifications for every rupee in or out, tappable straight into full transaction context in-app. A proposed Community Note was visible on the post, so read it as a claim being contested in public, not settled fact.</p>
+<p>The underlying shift is real and worth understanding. SMS alerts were the fraud-detection layer for a generation of Indian banking customers &mdash; the buzz that told you money moved, on any phone, no app required. Moving alerts into apps is cheaper and richer, but it quietly changes who is protected: app users with notifications on, versus everyone else. For a fintech, the design question is not SMS versus push; it is whether the alert still arrives, instantly and unmissably, for the customer least likely to open the app. Kotak is betting that promising exactly that is worth more than the SMS bill saved.</p>
+
+<h3 class="headline"><a href="https://x.com/dale_vaz/status/2131307146373746808">Swiggy Hit Upper Circuit; Dale Vaz Watched It Inside Sahi</a></h3>
+<div class="byline">Dale Vaz (@dale_vaz) &middot; liked + bookmarked</div>
+<p>Swiggy hit upper circuit yesterday, and Dale Vaz&rsquo;s save is less about Swiggy than about the surface he watched it on: Kyro&rsquo;s analysis inside the Sahi app, live news, price data, analysis and trade execution in a single place. The screenshot&rsquo;s small text was not fully legible, so the specific Kyro call stays unverified here &mdash; but the product point stands on its own. Brokerage is converging into one screen where the event, the explanation and the trade button coexist, and the AI layer is what narrates the gap between &ldquo;stock moved&rdquo; and &ldquo;here is why, and here is your move&rdquo;. That is the same attention-and-defaults fight as the rest of today&rsquo;s paper, fought over the trading screen.</p>
+
+<h3 class="headline"><a href="https://x.com/DhruvMadia6/status/2131296597237694582">Milky Mist: Ignore the Price, Watch the Cheese</a></h3>
+<div class="byline">Dhruv Madia (@DhruvMadia6) &middot; 11 Dec &middot; not investment advice</div>
+<p>Dhruv Madia&rsquo;s Milky Mist thread argues the stock is a case for ignoring price and studying fundamentals. The company has announced about &#8377;675 crore of capex and expansion; it sells value-added dairy &mdash; cheese, paneer and the like &mdash; rather than commodity milk; his comparison cites roughly 42% sales growth and materially higher EBITDA margins than Parag Milk Foods, with the margin profile as the differentiator; the thread discusses management ambition at a &#8377;5,000-crore revenue scale. The bear point is stated in his own replies: critics cite roughly 130&times; earnings, and his answer is that the multiple must be judged against growth, margins and the size of India&rsquo;s organised value-added dairy opportunity, not current earnings alone.</p>
+<p>As a business story it is coherent: capacity plus brand plus premium mix, compounding into a category that is still largely unorganised. As a stock story, 130&times; means the future has to arrive on schedule &mdash; which is exactly the tension your own quality-momentum gates are built to police. Interesting company; the price is asking you to pre-pay for a decade of execution. This paper takes no position.</p>
+
+<hr class="sep"/>
+<div class="sec-label">Your Data &middot; The Subscription Revolt</div>
+<h2 class="headline"><a href="https://x.com/levelsio/status/2131310811645977070">He Cancelled the $359 WHOOP Subscription and Kept the Band</a></h2>
+<div class="byline">levelsio &middot; liked + bookmarked &middot; quoting Marc Lou</div>
+<p class="lede">levelsio cancelled his $359-a-year WHOOP subscription and now uses NOOP, free, with the same band. His complaint is precise: NOOP gives access to all the band&rsquo;s metrics, while the WHOOP API is, in his words, super limited and annoying to use. NOOP runs on his laptop, syncs directly with the band, and keeps the data local rather than behind WHOOP&rsquo;s subscription and API. The screenshots show the interface and its health metrics; Marc Lou&rsquo;s quoted post makes the companion point about feeding WHOOP sleep, recovery and strain data to AI.</p>
+<p>This is a small story with a large shape. Hardware companies increasingly sell the sensor cheap and rent you back your own data; the revolt, when it comes, is a local tool that talks to the device directly. Every subscription business built on withholding the customer&rsquo;s own data should read this save as a warning &mdash; especially now that AI makes personal data newly valuable to its owner. The exact NOOP destination sat behind a shortened link, so this paper is not vouching for the tool itself, only reporting the pattern.</p>
+<div class="takeaway"><b>Takeaway</b>When users can run the software locally, &ldquo;pay us to see your own data&rdquo; stops being a business model and becomes a churn trigger.</div>
+
+<hr class="sep"/>
+<div class="sec-label">Briefs &middot; Small Saves, Kept Honest</div>
+<h3 class="headline"><a href="https://x.com/dangaron/status/2130774147995435332">Life Is Mostly Momentum</a></h3>
+<div class="byline">dan garon (@dangaron) &middot; liked + bookmarked</div>
+<p>An unfit friend spends ten times the willpower to get to the gym that a regular spends on one extra day; a popular friend gets invited to more parties and meets more people who invite them further. Wealth, skills and status compound the same way. Dan Garon&rsquo;s conclusion: initial momentum, not equal daily effort, explains much of the gap &mdash; so getting the flywheel started matters disproportionately. It pairs neatly with levelsio&rsquo;s thirteen years to a million followers: the first turns are the expensive ones.</p>
+
+<h3 class="headline"><a href="https://x.com/shreyyyagarwal/status/2131317795174654283">&ldquo;I Had Peaked Your Dependency. Sad to See You Go&rdquo;</a></h3>
+<div class="byline">Shrey (@shreyyyagarwal) quoting Noah Shinn &middot; 11 Dec</div>
+<p>The human footnote to yesterday&rsquo;s lead. Shrey quote-posted Noah Shinn&rsquo;s WhatsApp-restriction announcement &mdash; the very post that led Edition 78 &mdash; with a one-line farewell to Instinct on WhatsApp. Platforms redraw maps; users feel it as losing a habit. Meta&rsquo;s 14 December restriction is now three days out.</p>
+
+<h3 class="headline"><a href="https://x.com/KingHenri01/status/2130708775086501979">Ted Always Correcting People</a></h3>
+<div class="byline">KingHenry (@KingHenri01) &middot; video watched</div>
+<p>Your one pure-entertainment save: a How I Met Your Mother clip (Ted, Lily and Marshall at the bar, captions on) with the observation that the episode&rsquo;s other complaints were merely annoying, but Ted constantly correcting people would be infuriating &mdash; grammar included. Every pile needs one page that is just for pleasure. This is it.</p>
+</div>
+<div class="page">
+<hr class="sep"/>
+<div class="sec-label">From the Substacks &middot; Three Read in Full</div>
+
+<h2 class="headline"><a href="https://simonwillison.net/2026/Dec/11/gpt-63-astra/">The Frontier Got Cheap: GPT-6.3 Astra and the Tokens-per-Point Race</a></h2>
+<div class="byline">Simon Willison&rsquo;s Weblog &middot; 11 Dec &middot; <a href="https://simonwillison.net/2026/Dec/11/gpt-63-astra/">Original</a></div>
+<p class="lede">Simon Willison&rsquo;s launch-day notes are the sober companion to today&rsquo;s lead. His framing: presumably OpenAI&rsquo;s last flagship model of 2026, and a really good one. He records the same headline &mdash; Terminal-Bench 4.1 ahead of Gemini 4 Neon and Claude Fable 5.2 at a tenth of Fable&rsquo;s cost &mdash; and then the counterpoint that makes the post valuable: Artificial Analysis still puts Fable 5.2 Max one point ahead, at roughly 230,000 more output tokens per task, while Astra&rsquo;s two-point gain over 6.2 costs about 4,000. His verdict on the distribution move is unambiguous: a 3&times; usage boost is a really big deal.</p>
+<p>He also catalogues the new API surface with a builder&rsquo;s eye: direct audio input in the Responses API; a tool-based video-understanding flow where the client returns frames (his example: 2fps, 768&times;432, from seconds one to three, plus audio); and persistent reasoning with a 24-hour deadline, one prompt working towards a goal across many tool calls. And yes, the pelican test: a pelican riding a bicycle at five effort levels, handsome illustration style, one layering error at max where the rear leg draws in front of the back wheel. Even the frontier has rendering bugs; Willison&rsquo;s ritual exists to find them.</p>
+<div class="pullquote">&ldquo;A 3x usage boost is a really big deal.&rdquo;<span class="attr">Simon Willison</span></div>
+<div class="takeaway"><b>Takeaway</b>Evaluate models the Willison way: cost per successful task and tokens per point, on your own workload &mdash; then check the pelican.</div>
+
+<h2 class="headline"><a href="https://theloggicalinvestor.substack.com/p/suraksha-diagnostics-ltd-part-2-from">Suraksha&rsquo;s Maturity Curve: When 42% Margins Pay for 11.8% Ones</a></h2>
+<div class="byline">The Loggical Investor &middot; 5 Dec &middot; <a href="https://theloggicalinvestor.substack.com/p/suraksha-diagnostics-ltd-part-2-from">Original</a> &middot; not investment advice</div>
+<p class="lede">The Loggical Investor&rsquo;s second Suraksha Diagnostics deep dive is a masterclass in cohort economics. The Kolkata-centred pathology-and-radiology chain spent FY25&ndash;26 building capacity and watching margins fall; Q1&ndash;Q2 FY27 shows operating leverage as centres mature. The network went from 55 centres at end-FY25 to 77 by Q2 FY27, targeting 100 by end-FY28, on &#8377;70&ndash;80 crore of FY27 capex &mdash; a hub costs about &#8377;10&ndash;10.5 crore, a spoke &#8377;1.5&ndash;2 crore. Explicitly not asset-light.</p>
+<p>The mechanism in one stat: centres older than two years run about 42% EBITDA margin; centres under two years run 11.8%, improved from &minus;16.8% a year earlier. Q2 FY27 was the first &#8377;100-crore quarter (revenue &#8377;99.07 crore, total income &#8377;100.58 crore), revenue up about 25.8% year on year, EBITDA up 45.5% to &#8377;36.32 crore, PAT up about 69% to &#8377;14.95 crore. Patients rose 12% to 4.2 lakh, revenue per patient 13% to &#8377;2,348, EBITDA per patient about 30% to &#8377;861 &mdash; profit growing faster than volume, driven by high-end and genomic mix rather than price rises. Genomics, launched July 2025, did &#8377;1.46 crore in the quarter, up 115%.</p>
+
+<div class="chart-box"><h4>Suraksha EBITDA margin: the build, then the leverage</h4>
+<svg viewBox="0 0 720 210" width="100%" role="img" aria-label="Bar chart of Suraksha EBITDA margin by quarter">
+<rect x="60" y="52" width="70" height="118" fill="#6b675c"/><text x="55" y="42" font-family="Arial" font-size="13" font-weight="bold">34%</text><text x="48" y="190" font-family="Arial" font-size="12">Q1 FY26</text>
+<rect x="180" y="60" width="70" height="110" fill="#6b675c"/><text x="175" y="50" font-family="Arial" font-size="13" font-weight="bold">31.7%</text><text x="168" y="190" font-family="Arial" font-size="12">Q2 FY26</text>
+<rect x="300" y="66" width="70" height="104" fill="#a31621"/><text x="292" y="56" font-family="Arial" font-size="13" font-weight="bold">29&ndash;30%</text><text x="288" y="190" font-family="Arial" font-size="12">Q4 FY26</text>
+<rect x="420" y="45" width="70" height="125" fill="#1a1a1a"/><text x="415" y="35" font-family="Arial" font-size="13" font-weight="bold">36%</text><text x="408" y="190" font-family="Arial" font-size="12">Q1 FY27</text>
+<rect x="540" y="42" width="70" height="128" fill="#1a1a1a"/><text x="532" y="32" font-family="Arial" font-size="13" font-weight="bold">36.7%</text><text x="528" y="190" font-family="Arial" font-size="12">Q2 FY27</text>
+</svg>
+<figcaption>Margins fell while capacity was built, then recovered past the starting point as centres matured. Mature centres (&gt;2 years): ~42%. Young centres (&lt;2 years): 11.8%.</figcaption></div>
+
+<p>The risks are stated plainly: Greater Kolkata is about 67% of revenue, expansion into Guwahati, Patna, Dhanbad and Tripura has to replicate a regional model, not just add centres; eastern India has 0.96 NABL-accredited labs per million people versus a 1.61 regional average, which is both the opportunity and the execution test. The author warns against assuming Vijaya Diagnostics&rsquo; premium multiple transfers, notes OrbiMed exited its reported holding on 3 December with the stock falling 6&ndash;7% the next day, and discloses he may hold a position. His closing discipline is the part to keep: never copy someone else&rsquo;s conviction.</p>
+<div class="pullquote">&ldquo;The real opportunity is not just to build a larger network, but to replicate a profitable regional operating model across Eastern India.&rdquo;<span class="attr">The Loggical Investor</span></div>
+<div class="takeaway"><b>Takeaway</b>Track cohort maturity and utilisation, not centre count &mdash; in diagnostics, in agent workflows, in anything with a build-then-leverage curve.</div>
+
+<h2 class="headline"><a href="https://contraptions.venkateshrao.com/p/on-dogma">In Praise of Dogma: The Commitments You Admit You Chose</a></h2>
+<div class="byline">Contraptions, Venkatesh Rao &middot; 8 Dec &middot; <a href="https://contraptions.venkateshrao.com/p/on-dogma">Original</a></div>
+<p class="lede">Venkatesh Rao&rsquo;s short essay sorts three words we use for commitments. A manifesto declares what ought to change and asks others to join; its vanity is counting the announcement as virtue. A doctrine is standing teaching that guides judgment across cases; its vanity is making a contingent judgment sound like foresight. Dogma is a proposition a practice holds fixed &mdash; and Rao argues ironic dogma is underused, because it forces the less flattering admission: we chose to hold this fixed, and the enterprise depends on keeping it.</p>
+<p>His examples earn their place: Kevin Smith&rsquo;s <i>Dogma</i>, where the cardinal has a manifesto, the fallen angels know the doctrine&rsquo;s loophole, and God holds the dogma; Quine&rsquo;s <i>Two Dogmas of Empiricism</i>; Crick&rsquo;s Central Dogma, named for a conjecture whose importance exceeded its evidence; Dogme 95&rsquo;s Vow of Chastity, solemnity borrowed for comic effect while the obligation stays real. The Greek root is simply opinion, tenet, decree &mdash; the modern sneer is an addition.</p>
+<p>The product translation writes itself. Every AI system has dogmas: eval thresholds that must not move, policy lines the support agent may never cross, resolution-over-deflection held fixed when deflection would be cheaper. Calling them doctrine dresses a choice up as wisdom; calling them dogma admits the choice and its load-bearing role &mdash; which makes them easier to defend, and, when the time comes, easier to change deliberately. The same goes for investment rules like no leverage and weekly-close highs: chosen constraints, held fixed on purpose.</p>
+<div class="pullquote">&ldquo;We have decided to hold this fixed, and the decision is part of what makes the enterprise possible.&rdquo;<span class="attr">Venkatesh Rao</span></div>
+<div class="takeaway"><b>Takeaway</b>Name your dogmas. A commitment admitted as chosen is stronger than one disguised as doctrine &mdash; and honest about what would have to change to revisit it.</div>
+
+<div class="colophon">The Unread Pile, Edition 79 &middot; Saturday, 12 December 2026. Built from 20 new X likes/bookmarks (17 above yesterday&rsquo;s watermark plus 3 newly liked older posts) and 3 Substack-pool articles read in full. Videos watched with captions/audio: OpenAI launch film, Jason Calacanis&rsquo;s Dario Amodei clip, Sad Albert&rsquo;s tennis reconstruction, Matt Shumer&rsquo;s Aftershock gameplay (no speech), KingHenry&rsquo;s sitcom clip. Articles read in full: OpenAI&rsquo;s GPT-6.3 Astra announcement, Nick Alexander&rsquo;s Attention essay, the Economic Times SMS-alerts report, and all three Substack picks. Honest gaps: Deedy&rsquo;s four-panel image small print was not fully legible; Dale Vaz&rsquo;s Kyro screenshot text was not fully legible; NOOP&rsquo;s exact destination sat behind a shortened link. Carried over unchanged: the music-only/silent/garbled videos and the members-only Social Capital deep dive. Audio briefing by Arjun and Priya accompanies this edition on the site.</div>
+</div>
+</body>
+</html>
