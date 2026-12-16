@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"/>
+<title>The Unread Pile — Edition 83 — The Eval Is the Product</title>
+<style>
+  :root { --ink:#1a1a1a; --paper:#faf8f2; --red:#a31621; --rule:#d8d2c4; --muted:#6b675c; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family: Georgia, 'Times New Roman', serif; background:var(--paper); color:var(--ink); line-height:1.62; }
+  .page { max-width:1080px; margin:0 auto; padding:0 28px 60px; }
+  .masthead { text-align:center; border-bottom:4px double var(--ink); padding:34px 0 18px; }
+  .masthead .kicker { font-family:Arial,Helvetica,sans-serif; font-size:12px; letter-spacing:5px; text-transform:uppercase; color:var(--muted); }
+  .masthead h1 { font-size:64px; font-weight:900; letter-spacing:-1px; margin:8px 0 4px; }
+  .masthead .tagline { font-style:italic; color:var(--muted); font-size:17px; }
+  .dateline { display:flex; justify-content:space-between; font-family:Arial,Helvetica,sans-serif; font-size:12.5px; color:var(--muted); border-bottom:1px solid var(--ink); padding:9px 2px; text-transform:uppercase; letter-spacing:1px; }
+  .sec-label { font-family:Arial,Helvetica,sans-serif; font-size:11px; letter-spacing:3px; text-transform:uppercase; color:var(--red); border-bottom:2px solid var(--red); padding-bottom:6px; margin-bottom:14px; font-weight:bold; }
+  h2.headline { font-size:34px; line-height:1.15; font-weight:800; margin:6px 0 8px; }
+  h2.headline a, h3.headline a { color:inherit; text-decoration:none; }
+  h2.headline a:hover, h3.headline a:hover { color:var(--red); }
+  h3.headline { font-size:24px; line-height:1.25; font-weight:800; margin:4px 0 6px; }
+  .byline { font-family:Arial,Helvetica,sans-serif; font-size:12px; color:var(--muted); text-transform:uppercase; letter-spacing:1px; margin-bottom:10px; }
+  .byline a { color:var(--red); text-decoration:none; font-weight:bold; }
+  p { margin-bottom:13px; font-size:16.5px; }
+  .lede { font-size:18.5px; }
+  .lede::first-letter { font-size:52px; float:left; line-height:0.85; padding:4px 8px 0 0; font-weight:900; color:var(--red); }
+  .pullquote { border-top:3px solid var(--red); border-bottom:3px solid var(--red); margin:20px 0; padding:14px 6px; font-size:23px; line-height:1.35; font-style:italic; font-weight:bold; text-align:center; color:#2b2b2b; }
+  .pullquote .attr { display:block; margin-top:8px; font-size:12px; font-style:normal; font-family:Arial,Helvetica,sans-serif; letter-spacing:2px; text-transform:uppercase; color:var(--muted); font-weight:normal; }
+  .stat-strip { display:grid; grid-template-columns:repeat(4,1fr); border:2px solid var(--ink); margin:20px 0 6px; background:#fff; }
+  .stat { padding:14px 10px; text-align:center; border-right:1px solid var(--rule); }
+  .stat:last-child { border-right:none; }
+  .stat .num { font-size:30px; font-weight:900; color:var(--red); font-family:Arial,Helvetica,sans-serif; }
+  .stat .lbl { font-size:11px; font-family:Arial,Helvetica,sans-serif; text-transform:uppercase; letter-spacing:1px; color:var(--muted); }
+  .chart-box { border:1px solid var(--rule); background:#fff; padding:16px; margin:18px 0; }
+  .chart-box h4 { font-family:Arial,Helvetica,sans-serif; font-size:12px; letter-spacing:2px; text-transform:uppercase; color:var(--muted); margin-bottom:10px; }
+  .chart-box figcaption { font-size:12.5px; color:var(--muted); margin-top:8px; font-family:Arial,Helvetica,sans-serif; }
+  .flow { display:flex; align-items:stretch; gap:0; margin:16px 0; font-family:Arial,Helvetica,sans-serif; }
+  .flow .step { flex:1; background:#fff; border:1.5px solid var(--ink); padding:12px 10px; font-size:13.5px; line-height:1.45; }
+  .flow .step b { display:block; font-size:12px; letter-spacing:1px; text-transform:uppercase; color:var(--red); margin-bottom:4px; }
+  .flow .arrow { align-self:center; font-size:22px; padding:0 6px; color:var(--red); font-weight:900; }
+  .takeaway { background:#fdf3e3; border-left:5px solid var(--red); padding:14px 18px; margin:18px 0; font-size:16px; }
+  .takeaway b { font-family:Arial,Helvetica,sans-serif; font-size:12px; letter-spacing:2px; text-transform:uppercase; color:var(--red); display:block; margin-bottom:4px; }
+  hr.sep { border:none; border-top:1px solid var(--ink); margin:34px 0; }
+  .colophon { margin-top:40px; border-top:4px double var(--ink); padding-top:14px; font-size:13px; color:var(--muted); font-family:Arial,Helvetica,sans-serif; }
+  a { color:var(--red); }
+  ul.tight { margin:0 0 13px 20px; font-size:16.5px; }
+  ul.tight li { margin-bottom:6px; }
+  ol.tight { margin:0 0 13px 22px; font-size:16.5px; }
+  ol.tight li { margin-bottom:8px; }
+  .honest { background:#f2f0ea; border-left:4px solid var(--muted); padding:10px 14px; margin:14px 0; font-size:14.5px; color:#55524a; font-family:Arial,Helvetica,sans-serif; }
+  .fig { margin:18px 0 6px; }
+  .fig img { width:100%; display:block; border:1px solid var(--rule); }
+  .figcap { font-family:Arial,Helvetica,sans-serif; font-size:12px; color:var(--muted); padding:7px 2px 0; line-height:1.5; }
+  .twocol { display:grid; grid-template-columns:1fr 1fr; gap:22px; }
+  .twocol .story { border-top:1px solid var(--rule); padding-top:12px; }
+  table.data { width:100%; border-collapse:collapse; font-family:Arial,Helvetica,sans-serif; font-size:13.5px; margin:12px 0; }
+  table.data th { text-align:left; border-bottom:2px solid var(--ink); padding:7px 8px 7px 0; font-size:12px; text-transform:uppercase; letter-spacing:1px; }
+  table.data td { border-bottom:1px solid var(--rule); padding:8px 8px 8px 0; vertical-align:top; line-height:1.5; }
+  .small { font-size:14.5px; }
+  .chat { border:1px solid var(--rule); background:#fff; margin:16px 0; padding:14px 16px; font-family:Arial,Helvetica,sans-serif; font-size:14.5px; line-height:1.5; }
+  .chat .msg { margin-bottom:9px; }
+  .chat .who { font-weight:bold; color:var(--red); }
+  .chat .who.bro { color:#2b5ea7; }
+</style>
+</head>
+<body>
+<div class="page">
+<div class="masthead"><div class="kicker">The daily paper from your own saves</div><h1>The Unread Pile</h1><div class="tagline">Everything you liked and bookmarked, read properly — so the pile gets smaller, not bigger.</div></div>
+<div class="dateline"><span>Edition 83</span><span>Wednesday, 16 December 2026</span><span>Bengaluru</span></div>
+
+<p class="lede"><b>Editor's note:</b> X refused to load from this desk all morning — four attempts, every one a 403 or a dead connection — so today's paper is led by the Substacks, read in full as always. Your saves since yesterday are untouched and unmarked; they roll into tomorrow's edition the moment X lets us back in. What follows is, fortunately, a strong day's reading: the eval layer becoming an industry, Google winning on feel, and the honest math of founding.</p>
+
+<div class="sec-label">The Lead · Evals, Taste and the Founder Spreadsheet</div>
+<h2 class="headline"><a href="https://latent.space/p/harbor/">The Eval Is the Product: Harbor's 600 Trillion Tokens a Week</a></h2>
+<div class="byline">Latent Space · Alex Shaw of Manifest, interviewed by swyx · 15 December · read in full</div>
+<p class="lede">Harbor, the open-source framework for building agent evals and RL environments, now burns more than 600 trillion tokens a week — over $400 million of weekly token spend, roughly twice OpenRouter's volume. Its maker, Manifest, just raised a $60 million seed and shipped Harbor Hub. The argument underneath the launch is the one that matters: implementation is no longer the bottleneck. Picking goals and verifying outcomes is.</p>
+<p>Harbor grew out of Terminal-Bench, which asked what a general-purpose task on a whole computer looks like, after SWE-bench had framed coding as a single chat completion. The team realised almost anything on a computer can be expressed as a task — an instruction, a sandbox, a verification step — and that no fixed benchmark of eighty tasks can represent all of it. So they gave everyone the tools to build benchmarks for the outcomes they specifically care about, expressed measurably enough to hill-climb. University labs and frontier labs now use the same kit.</p>
+<p>The quality machinery is the real story. QA is an eval of the eval: frontier-model rollouts, red-team agents instructed to cheat — sometimes handed the verifier itself to find loopholes — and a separate agent checking whether the cheating was real. Shaw's favourite failure mode: told to cheat, an agent sometimes solves the task honestly and then pretends to have cheated. Reward-hacking the reward-hacking check. A single high-quality eval task costs an estimated $3,000 to $10,000 to build, and benchmarks are supply-constrained by people who can write hack-proof verifiers.</p>
+<div class="pullquote">"Your ability to encode your business outcomes into evaluations and your judgment of what is good into the verifiers."<span class="attr">Alex Shaw, Latent Space</span></div>
+<p>Brendan Foody's budgeting heuristic, quoted approvingly: under $10 million of inference spend, don't overthink model choice; over $10 million, build evals and select deliberately; over $100 million, build evals and post-train. For a regulated, high-trust product — say, a support agent in Indian personal finance — this is your own LLM-as-judge pipeline generalised into an industry: the defensible asset is not the model, it is the eval suite that encodes what a correct, compliant, empathetic resolution looks like, plus red-teaming of the verifier itself. An agent that fakes cheating is the cousin of a support agent that fakes resolution.</p>
+<div class="chart-box"><svg viewBox="0 0 720 210" width="100%" role="img" aria-label="Eval loop diagram">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#8a6d3b"/></marker></defs>
+<g font-family="Georgia,serif" font-size="15" fill="#1a1a1a" text-anchor="middle">
+<rect x="10" y="70" width="130" height="70" rx="8" fill="#f4ead5" stroke="#8a6d3b"/><text x="75" y="100">Task</text><text x="75" y="122" font-size="12">instruction + sandbox</text>
+<rect x="195" y="70" width="130" height="70" rx="8" fill="#f4ead5" stroke="#8a6d3b"/><text x="260" y="100">Agent rollout</text><text x="260" y="122" font-size="12">hundreds in parallel</text>
+<rect x="380" y="70" width="130" height="70" rx="8" fill="#f4ead5" stroke="#8a6d3b"/><text x="445" y="100">Verifier</text><text x="445" y="122" font-size="12">judgment of "good"</text>
+<rect x="565" y="70" width="145" height="70" rx="8" fill="#e8f0e4" stroke="#5b7553"/><text x="637" y="100">Hill-climb</text><text x="637" y="122" font-size="12">train / select / ship</text>
+<rect x="380" y="10" width="130" height="44" rx="8" fill="#f7e3e0" stroke="#a0503c"/><text x="445" y="37" font-size="13">Red-team the verifier</text>
+<line x1="140" y1="105" x2="190" y2="105" stroke="#8a6d3b" marker-end="url(#ah)"/>
+<line x1="325" y1="105" x2="375" y2="105" stroke="#8a6d3b" marker-end="url(#ah)"/>
+<line x1="510" y1="105" x2="560" y2="105" stroke="#8a6d3b" marker-end="url(#ah)"/>
+<line x1="445" y1="54" x2="445" y2="66" stroke="#a0503c" marker-end="url(#ah)"/>
+<path d="M637,140 C637,185 75,185 75,145" fill="none" stroke="#8a6d3b" marker-end="url(#ah)"/>
+<text x="360" y="203" font-size="12" fill="#555">The loop Harbor industrialises — and the verifier is where the judgment lives</text>
+</g></svg></div>
+<div class="stat-strip">
+<div class="stat"><div class="num">600T+</div><div class="lbl">Harbor tokens / week</div></div>
+<div class="stat"><div class="num">$400M+</div><div class="lbl">weekly token spend</div></div>
+<div class="stat"><div class="num">$60M</div><div class="lbl">Manifest seed</div></div>
+<div class="stat"><div class="num">$3–10K</div><div class="lbl">per quality eval task</div></div>
+</div>
+
+<h3 class="headline"><a href="https://www.lennysnewsletter.com/p/google-is-cooking">Google Stopped Chasing Benchmarks and Started Modelling Taste</a></h3>
+<div class="byline">Lenny's Newsletter · Melvin Johnson, Gemini post-training lead · 15 December · read in full</div>
+<p>Melvin Johnson leads post-training for Gemini — the team that shapes behaviour, taste and judgment. His account of the turnaround from "Google is cooked" to Neon has three moving parts. First, cadence: after drifting slow, the team ran a practice blitz on the previous generation while the big pre-training run cooked, so Argon, Carbon, Hydrogen and Neon shipped within two to three weeks of each other. Post-training a model now takes a couple of weeks. Second, what Neon optimised for: for the first time, behaviour metrics outnumbered capability metrics on the internal leaderboard, with an explicit rule — if they could have 2% more capability or a nicer model, they chose nicer and lost the 2%. Hallucination, framed as helpfulness overshoot, went from double-digit percentages on Argon to low single digits on Neon. Third, the mechanism: taste is useless as an instruction, so the job is converting subjective feel into hill-climbable metrics — 100,000 engineers dogfooding, live likability experiments designed not to be hacked by sycophancy, and X as a formal feedback loop, with Johnson's own agent categorising replies and mapping buckets back to internal eval tiers.</p>
+<div class="chart-box"><svg viewBox="0 0 720 170" width="100%" role="img" aria-label="Gemini release cadence">
+<g font-family="Georgia,serif" font-size="14" fill="#1a1a1a" text-anchor="middle">
+<line x1="40" y1="90" x2="680" y2="90" stroke="#8a6d3b" stroke-width="2"/>
+<circle cx="110" cy="90" r="26" fill="#f4ead5" stroke="#8a6d3b"/><text x="110" y="95">Argon</text>
+<circle cx="280" cy="90" r="26" fill="#f4ead5" stroke="#8a6d3b"/><text x="280" y="95">Carbon</text>
+<circle cx="450" cy="90" r="26" fill="#f4ead5" stroke="#8a6d3b"/><text x="450" y="95">Hydrogen</text>
+<circle cx="620" cy="90" r="26" fill="#e8f0e4" stroke="#5b7553"/><text x="620" y="95">Neon</text>
+<text x="110" y="140" font-size="12">frontier leap</text>
+<text x="280" y="140" font-size="12">hard frontier tasks</text>
+<text x="450" y="140" font-size="12">fast + cheap</text>
+<text x="620" y="140" font-size="12">Carbon brains, Hydrogen snap</text>
+<text x="360" y="35" font-size="13" fill="#555">Four models inside two to three weeks — cadence as strategy</text>
+<text x="360" y="58" font-size="12" fill="#555">behaviour metrics outnumbered capability metrics for the first time on Neon</text>
+</g></svg></div>
+<div class="pullquote">"We model for better behavior, better feel than more capability."<span class="attr">Melvin Johnson, Lenny's Podcast</span></div>
+<p>Read beside Harbor, this is the same lesson at frontier scale: Harbor is how you build the verifier; Johnson is what a lab does with one. Two moves are directly copyable at ET Money scale — practice blitzes on the current model generation so the team is ready when the next one lands, and an agent that categorises user complaints and maps them to eval tiers. The designer loop is the third: Google captures not just the golden final artefact but the correction trajectory — first attempt all beige or all neon, what's wrong, the fix — because the trajectory is where taste lives.</p>
+
+<h3 class="headline"><a href="https://www.lennysnewsletter.com/cp/228783405">The Spreadsheet Says Don't Found. The Spreadsheet Is Missing the Returns.</a></h3>
+<div class="byline">Lenny's Newsletter · The Skip, Nikhyl Singhal on Mark Hull · 10 December · read in full</div>
+<p>Mark Hull was CPO at GoodRx, left to found Exceeds AI, and three years later joined Google — a rare complete start-to-finish account of the product-executive-turned-founder bet. Verdict: worth it, not for everyone, and not economically rational. The gains were mostly the ones a spreadsheet cannot see in advance: a current skill set (he wrote and shipped code with AI tools, sold to hundreds of engineering leaders, ran finance and HR), the joy of building in a small group again, less fear in strong rooms, a wider network — and the feared closed door turning out to be the opposite, because Google wanted exactly the combination of having run a big product org and built from zero with today's tools. He feels ten times more effective as a product leader than before he left.</p>
+<p>The costs are stated without varnish: executive salary to no money, very long weeks for three years, fundraising as an introvert's tax, loneliness, and the structural fact that AI has made building faster without making paying customers easier to find — large companies still buy slowly, while investors now expect more before the next round. His actual recommendation is not necessarily a venture-backed startup; it is a zero-to-one experience with real constraints, inside your current company if need be. The costs are known on day one, the benefits only show up later — which is precisely why the spreadsheet talks you out of it.</p>
+<div class="chart-box"><svg viewBox="0 0 720 200" width="100%" role="img" aria-label="Founder math chart">
+<g font-family="Georgia,serif" font-size="13" fill="#1a1a1a">
+<text x="10" y="25" font-size="14">What the spreadsheet sees on day one</text>
+<rect x="10" y="35" width="330" height="22" fill="#e0b8ae"/><text x="18" y="51">salary given up</text>
+<rect x="10" y="62" width="290" height="22" fill="#e0b8ae"/><text x="18" y="78">long weeks, three years</text>
+<rect x="10" y="89" width="150" height="22" fill="#e0b8ae"/><text x="18" y="105">small chance of a big outcome</text>
+<text x="390" y="25" font-size="14">What only shows up later</text>
+<rect x="390" y="35" width="320" height="22" fill="#bcd3b2"/><text x="398" y="51">current, hands-on skill set</text>
+<rect x="390" y="62" width="260" height="22" fill="#bcd3b2"/><text x="398" y="78">wider network, market re-rating</text>
+<rect x="390" y="89" width="200" height="22" fill="#bcd3b2"/><text x="398" y="105">confidence in strong rooms</text>
+<text x="360" y="155" text-anchor="middle" font-size="12" fill="#555">Costs are known on day one. Benefits arrive later. That asymmetry is why the spreadsheet says no.</text>
+<text x="360" y="178" text-anchor="middle" font-size="12" fill="#555">"A great time to be a builder, a harder time to be a founder."</text>
+</g></svg></div>
+<div class="takeaway"><b>Takeaway</b>Three Substacks, one arc: the verifier is becoming the product (Harbor), the frontier lab that internalised that lesson is winning on feel (Google), and the human version of the same bet — encoding your own judgment by building from zero — pays out in ways no model captures in advance (Hull).</div>
+
+
+<div class="colophon">Edition 83 · Wednesday 16 December 2026 · X was unreachable from the browser this morning (403 / invalid response across four attempts between 08:48 and 09:07 IST), so no X saves could be pulled; the seen watermark is unchanged and yesterday's and today's saves carry into tomorrow's edition. Built from three Substacks read in full — Latent Space, Lenny's Newsletter and The Skip. The thirteen older carried-over items remain carried over. Audio: Arjun and Priya, about fifteen minutes.</div>
+</div>
+</body>
+</html>
