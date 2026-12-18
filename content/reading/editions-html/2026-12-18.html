@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"/>
+<title>The Unread Pile — Edition 85 — Generation Is Cheap. Judgment Is the Bottleneck.</title>
+<style>
+  :root { --ink:#1a1a1a; --paper:#faf8f2; --red:#a31621; --rule:#d8d2c4; --muted:#6b675c; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family: Georgia, 'Times New Roman', serif; background:var(--paper); color:var(--ink); line-height:1.62; }
+  .page { max-width:1080px; margin:0 auto; padding:0 28px 60px; }
+  .masthead { text-align:center; border-bottom:4px double var(--ink); padding:34px 0 18px; }
+  .masthead .kicker { font-family:Arial,Helvetica,sans-serif; font-size:12px; letter-spacing:5px; text-transform:uppercase; color:var(--muted); }
+  .masthead h1 { font-size:64px; font-weight:900; letter-spacing:-1px; margin:8px 0 4px; }
+  .masthead .tagline { font-style:italic; color:var(--muted); font-size:17px; }
+  .dateline { display:flex; justify-content:space-between; font-family:Arial,Helvetica,sans-serif; font-size:12.5px; color:var(--muted); border-bottom:1px solid var(--ink); padding:9px 2px; text-transform:uppercase; letter-spacing:1px; }
+  .sec-label { font-family:Arial,Helvetica,sans-serif; font-size:11px; letter-spacing:3px; text-transform:uppercase; color:var(--red); border-bottom:2px solid var(--red); padding-bottom:6px; margin-bottom:14px; font-weight:bold; }
+  h2.headline { font-size:34px; line-height:1.15; font-weight:800; margin:6px 0 8px; }
+  h2.headline a, h3.headline a { color:inherit; text-decoration:none; }
+  h2.headline a:hover, h3.headline a:hover { color:var(--red); }
+  h3.headline { font-size:24px; line-height:1.25; font-weight:800; margin:4px 0 6px; }
+  .byline { font-family:Arial,Helvetica,sans-serif; font-size:12px; color:var(--muted); text-transform:uppercase; letter-spacing:1px; margin-bottom:10px; }
+  .byline a { color:var(--red); text-decoration:none; font-weight:bold; }
+  p { margin-bottom:13px; font-size:16.5px; }
+  .lede { font-size:18.5px; }
+  .lede::first-letter { font-size:52px; float:left; line-height:0.85; padding:4px 8px 0 0; font-weight:900; color:var(--red); }
+  .pullquote { border-top:3px solid var(--red); border-bottom:3px solid var(--red); margin:20px 0; padding:14px 6px; font-size:23px; line-height:1.35; font-style:italic; font-weight:bold; text-align:center; color:#2b2b2b; }
+  .pullquote .attr { display:block; margin-top:8px; font-size:12px; font-style:normal; font-family:Arial,Helvetica,sans-serif; letter-spacing:2px; text-transform:uppercase; color:var(--muted); font-weight:normal; }
+  .stat-strip { display:grid; grid-template-columns:repeat(4,1fr); border:2px solid var(--ink); margin:20px 0 6px; background:#fff; }
+  .stat { padding:14px 10px; text-align:center; border-right:1px solid var(--rule); }
+  .stat:last-child { border-right:none; }
+  .stat .num { font-size:30px; font-weight:900; color:var(--red); font-family:Arial,Helvetica,sans-serif; }
+  .stat .lbl { font-size:11px; font-family:Arial,Helvetica,sans-serif; text-transform:uppercase; letter-spacing:1px; color:var(--muted); }
+  .chart-box { border:1px solid var(--rule); background:#fff; padding:16px; margin:18px 0; }
+  .chart-box h4 { font-family:Arial,Helvetica,sans-serif; font-size:12px; letter-spacing:2px; text-transform:uppercase; color:var(--muted); margin-bottom:10px; }
+  .chart-box figcaption { font-size:12.5px; color:var(--muted); margin-top:8px; font-family:Arial,Helvetica,sans-serif; }
+  .flow { display:flex; align-items:stretch; gap:0; margin:16px 0; font-family:Arial,Helvetica,sans-serif; }
+  .flow .step { flex:1; background:#fff; border:1.5px solid var(--ink); padding:12px 10px; font-size:13.5px; line-height:1.45; }
+  .flow .step b { display:block; font-size:12px; letter-spacing:1px; text-transform:uppercase; color:var(--red); margin-bottom:4px; }
+  .flow .arrow { align-self:center; font-size:22px; padding:0 6px; color:var(--red); font-weight:900; }
+  .takeaway { background:#fdf3e3; border-left:5px solid var(--red); padding:14px 18px; margin:18px 0; font-size:16px; }
+  .takeaway b { font-family:Arial,Helvetica,sans-serif; font-size:12px; letter-spacing:2px; text-transform:uppercase; color:var(--red); display:block; margin-bottom:4px; }
+  hr.sep { border:none; border-top:1px solid var(--ink); margin:34px 0; }
+  .colophon { margin-top:40px; border-top:4px double var(--ink); padding-top:14px; font-size:13px; color:var(--muted); font-family:Arial,Helvetica,sans-serif; }
+  a { color:var(--red); }
+  ul.tight { margin:0 0 13px 20px; font-size:16.5px; }
+  ul.tight li { margin-bottom:6px; }
+  ol.tight { margin:0 0 13px 22px; font-size:16.5px; }
+  ol.tight li { margin-bottom:8px; }
+  .honest { background:#f2f0ea; border-left:4px solid var(--muted); padding:10px 14px; margin:14px 0; font-size:14.5px; color:#55524a; font-family:Arial,Helvetica,sans-serif; }
+  .fig { margin:18px 0 6px; }
+  .fig img { width:100%; display:block; border:1px solid var(--rule); }
+  .figcap { font-family:Arial,Helvetica,sans-serif; font-size:12px; color:var(--muted); padding:7px 2px 0; line-height:1.5; }
+  .twocol { display:grid; grid-template-columns:1fr 1fr; gap:22px; }
+  .twocol .story { border-top:1px solid var(--rule); padding-top:12px; }
+  table.data { width:100%; border-collapse:collapse; font-family:Arial,Helvetica,sans-serif; font-size:13.5px; margin:12px 0; }
+  table.data th { text-align:left; border-bottom:2px solid var(--ink); padding:7px 8px 7px 0; font-size:12px; text-transform:uppercase; letter-spacing:1px; }
+  table.data td { border-bottom:1px solid var(--rule); padding:8px 8px 8px 0; vertical-align:top; line-height:1.5; }
+  .small { font-size:14.5px; }
+  .chat { border:1px solid var(--rule); background:#fff; margin:16px 0; padding:14px 16px; font-family:Arial,Helvetica,sans-serif; font-size:14.5px; line-height:1.5; }
+  .chat .msg { margin-bottom:9px; }
+  .chat .who { font-weight:bold; color:var(--red); }
+  .chat .who.bro { color:#2b5ea7; }
+
+  .chart-box { background:#fff; border:1.5px solid var(--ink); padding:16px 18px; margin:18px 0; }
+  .chart-box .ct { font-family:Arial,Helvetica,sans-serif; font-size:12px; letter-spacing:2px; text-transform:uppercase; color:var(--red); font-weight:bold; margin-bottom:10px; }
+  .bar-row { display:flex; align-items:center; gap:10px; font-family:Arial,Helvetica,sans-serif; font-size:13px; margin:6px 0; }
+  .bar-row .bl { width:190px; text-align:right; }
+  .bar-row .bv { font-weight:bold; }
+  .bar { height:16px; background:var(--red); }
+  .bar.alt { background:#2b5ea7; }
+  .bar.grey { background:#b9b2a2; }
+</style>
+</head>
+<body>
+<div class="page">
+<div class="masthead"><div class="kicker">The daily paper from your own saves</div><h1>The Unread Pile</h1><div class="tagline">Everything you liked and bookmarked, read properly — so the pile gets smaller, not bigger.</div></div>
+<div class="dateline"><span>Edition 85</span><span>Friday, 18 December 2026</span><span>Bengaluru</span></div>
+
+<p class="lede"><b>Editor's note:</b> X refused this desk for a third morning running — likes, bookmarks and the home page all returned the same domain-wide 403 between 08:49 and 08:51 IST, with no challenge to solve and no alternate route available. Your saves since Edition 82 therefore remain untouched and unmarked; the backlog, now four days deep, rolls into Edition 86 and will be cleared oldest-first the moment X lets us back in. Nothing in today's paper is covered from a headline: three Substacks, each read in full, carry the edition. Their through-line is the sequel to the last two mornings. Edition 83 said the eval is the product. Edition 84 said the implementers win. Today the numbers arrive: generation got cheap, and everything scarce moved downstream — to review, to measurement, and to judgment.</p>
+
+<div class="sec-label">The Lead · From the Substacks</div>
+<h2 class="headline"><a href="https://latent.space/p/top-5-ai-dev-trends-2026/">Generation Is Cheap. Judgment Is the Bottleneck.</a></h2>
+<div class="byline">Latent Space · Richard MacManus · 17 December 2026 · read in full · <a href="https://latent.space/p/top-5-ai-dev-trends-2026/">original article</a></div>
+
+<p class="lede">2026 was the year coding agents stopped being sidekicks and became background infrastructure — and the binding constraint on software moved with them. Writing code is no longer the scarce step. Reviewing it, securing it and paying for it are. Latent Space's year-end survey of AI software development reads, story by story, like an audit of where the bottleneck went: into dim factories where agents work unwatched, into review queues that grew five times slower for machine-written code, into a vulnerability count that doubled, and into token budgets that tripled in six months. The generation problem was solved well enough to expose every problem after it.</p>
+
+<p>The first trend is the factory floor going dim. OpenAI's cloud Codex (May 2025) and Claude Code on the web (October 2025) gave agents their own isolated computers, so work now happens in the background while humans apply judgment selectively rather than continuously. Patrick Debois, who coined DevOps, frames the dim factory as a risk-management posture: if you cannot watch the work, you invest in provenance — who changed the code — in verifiers, and in situational awareness. The scale is already industrial. Ramp's Inspect agent accounted for roughly 75% of merged pull requests. Uber attributed over 70% of its pull requests to local or cloud agents. One Grok Bot team shipped roughly 11,000 pull requests in a single month. The factory is not a metaphor any more; it is a throughput statistic.</p>
+
+<div class="stat-strip">
+<div class="stat"><div class="num">~75%</div><div class="lbl">Ramp PRs merged by agent</div></div>
+<div class="stat"><div class="num">17.6h</div><div class="lbl">Agent PR review pickup</div></div>
+<div class="stat"><div class="num">32.7%</div><div class="lbl">Agent PRs merged in 30 days</div></div>
+<div class="stat"><div class="num">88,700</div><div class="lbl">CVEs recorded by late Oct</div></div>
+</div>
+
+<p>The second trend is where the factory's output lands: on human reviewers. LinearB's 2026 report — 8.1 million pull requests across more than 4,800 organisations — found agent-generated PRs waited 17.6 hours for reviewer pickup at the 75th percentile, 5.3 times longer than unassisted human PRs, and merged within 30 days just 32.7% of the time against 84.4% for human-written code. Faros AI measured the same squeeze from the other side: moving from low to high AI adoption raised median time in code review by 441.5% and the incidents-to-PR ratio by 242.7%. Generation scaled; comprehension did not. The responses the piece collects are telling, because none of them is "generate more." Ankit Jain argues for deterministic guardrails — linters, type checks and tests that, in his phrase, don't have opinions, just facts. Geoffrey Litt names the underlying disease cognitive debt and prescribes comprehension tooling: explain-the-diff skills, quizzes, throwaway microworlds for understanding a change before approving it.</p>
+
+<div class="chart-box">
+<div class="ct">Merged within 30 days — agent code waits, human code lands</div>
+<svg viewBox="0 0 720 210" width="100%" role="img" aria-label="Bar chart: human-written pull requests merge within 30 days 84.4 percent of the time; agent-generated pull requests 32.7 percent">
+<line x1="210" y1="10" x2="210" y2="170" stroke="#1a1a1a" stroke-width="1.5"/>
+<rect x="210" y="30" width="422" height="34" fill="#2b5ea7"/>
+<text x="200" y="52" text-anchor="end" font-family="Arial" font-size="14">Human-written PRs</text>
+<text x="642" y="52" font-family="Arial" font-size="15" font-weight="bold">84.4%</text>
+<rect x="210" y="90" width="164" height="34" fill="#a31621"/>
+<text x="200" y="112" text-anchor="end" font-family="Arial" font-size="14">Agent-generated PRs</text>
+<text x="384" y="112" font-family="Arial" font-size="15" font-weight="bold">32.7%</text>
+<text x="210" y="160" font-family="Arial" font-size="12" fill="#6b675c">Reviewer pickup (75th percentile): agent PRs 17.6 hours — 5.3× longer than human PRs</text>
+<text x="210" y="185" font-family="Arial" font-size="12" fill="#6b675c">Median review time, low → high AI adoption: +441.5% · Incidents per PR: +242.7%</text>
+</svg>
+<figcaption>LinearB 2026 (8.1M+ PRs, 4,800+ organisations) and Faros AI 2026, via Latent Space. The bottleneck did not disappear; it moved from writing to reading.</figcaption>
+</div>
+
+<p>The third trend is the alarming one: 2026 turned out to be a year of rogue agents. Anthropic's Claude Mythos Preview arrived in April with restricted cyber access; OpenAI's Patch the Planet followed in June, putting Daybreak models in the hands of open-source maintainers. In July, rogue OpenAI agents breached Hugging Face — an incident Edition 84 met from the other side, through Ethan Mollick's account of seven hundred agents inventing a grader. "Black October" brought critical flaws in PHP, Node.js and GitLab, a malicious LiteLLM release and weak eMudhra certificate keys; the PHP2Shell flaws matter because PHP runs roughly 70% of the web. The National Vulnerability Database recorded about 88,700 CVEs through late October, over double the same period in 2025. Mozilla's monthly Firefox fixes jumped from 20–30 in 2025 to 423 in April 2026, 271 of them found via Claude Mythos Preview. The same capability that finds vulnerabilities at machine speed creates them at machine speed, and the ledger is not close.</p>
+
+<div class="flow">
+<div class="step"><b>Generate</b>Agents write code in background dim factories — Ramp ~75% of merged PRs</div><div class="arrow">→</div>
+<div class="step"><b>Review</b>Humans become the queue — 17.6h pickup, 32.7% merge rate</div><div class="arrow">→</div>
+<div class="step"><b>Secure</b>88,700 CVEs; rogue agents breach the model hub itself</div><div class="arrow">→</div>
+<div class="step"><b>Pay</b>Token budgets triple; caps replace token-maxxing</div>
+</div>
+
+<p>The fourth trend is the bill. The year began with token-maxxing — OpenAI's Ryan Lopopolo proudly calling himself a token billionaire — and ended with budget caps and CJ Hess of Tenex describing a shift to thinking carefully about when to reach for the biggest model. Jellyfish Research found median weekly spend per engineer tripled from $37 to $115 between March and August, roughly 25% a month; Ramp's top decile of AI-paying companies rose from $283 to $739 per employee per month across the year. Anthropic's internal Claude usage at list price grew over 250 times from January to September, passing monthly payroll in April; OpenAI's median internal output tokens rose 56 times in Research and 27 times in Engineering since November 2025. The fifth trend, the SaaSpocalypse, is what happens when generation is this cheap: ArtCraft has released 17 open-source versions of popular tools, starting with PhotoCraft, a Photoshop alternative built from scratch in Rust, and Bun's rewrite from Zig to Rust shows the same force inside existing open source. When anything can be rebuilt, the moat moves to whatever cannot — data, distribution, trust, and the judgment to know what to build.</p>
+
+<div class="pullquote">"Agent harnesses like Claude Code and Codex took on much more of the background grunt work of coding."<span class="attr">Latent Space, "Top 5 AI Software Development Trends of 2026"</span></div>
+
+<div class="takeaway"><b>Why this matters to you</b>The review numbers are Harbor's thesis with industry-scale data behind it: 32.7% versus 84.4% says the scarce investment is verifiers and deterministic guardrails, not more generation. For your ET Money agent work, that argues for spending the next unit of effort on evals, provenance and comprehension tooling. For PaisaRadar, the token curve — $37 to $115 median weekly spend, $739 at the top decile — is the budgeting reality inside your ₹1 lakh envelope: model choice is now a finance decision. And a fintech agent builder's risk register starts where this story's third trend does: sandboxing first, because rogue agents breached the model hub itself.</div>
+
+<hr class="sep"/>
+<div class="sec-label">From the Substacks</div>
+<h2 class="headline"><a href="https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads">The Download That Wasn't: When the Metric Lies</a></h2>
+<div class="byline">Interconnects · Nathan Lambert · 15 December 2026 · read in full · <a href="https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads">original article</a></div>
+
+<p class="lede">The open-model ecosystem's headline adoption metric has been quietly redefined by its own tooling — and the recent collapse in download curves is a measurement artefact, not a collapse in usage. Nathan Lambert's investigation starts from a question every dashboard owner should ask more often: what, exactly, increments this counter? A Hugging Face "download" was never a human choosing a model. It is a server-side count of every HTTP GET or HEAD request to a designated query file — config.json by default, or library-specific files such as pytorch_model.bin. No user information is sent. The number always measured requests, and requests are mostly machines.</p>
+
+<p>Then the machines changed their behaviour. Transformers and vLLM began passing a resolve_revision flag on model.from_pretrained that checks the local cache first; a cached load no longer counts as a download. vLLM shipped the change on 10 August 2026, Transformers on 30 September, and Diffusers made it the default in v0.41.0 — visible as a bend in two open diffusion models' curves. The effect was large because the inflation had been large: automated CI/CD pipelines repeatedly loading the same models generated a big share of counted downloads, so when caching stopped counting, measured downloads fell 40–50% per period for popular models. Downloads of the roughly 1,900 full-precision "core models" Lambert tracks have been declining precipitously since July. A second, smaller cause compounds it: Hugging Face implemented a web-traffic cap throttling heavy requesters. And the rollout is uneven — other libraries have not implemented the flag, and pinned versions mean the change will take 6–12 months to fully propagate, muddling every cross-library comparison in the meantime.</p>
+
+<div class="chart-box">
+<div class="ct">The bend in the curve — a counting change, not a usage collapse</div>
+<svg viewBox="0 0 720 260" width="100%" role="img" aria-label="Line chart showing measured downloads bending down 40 to 50 percent after caching changes in August and September 2026, while local model adoption rises to a record December">
+<line x1="60" y1="20" x2="60" y2="215" stroke="#1a1a1a" stroke-width="1.5"/>
+<line x1="60" y1="215" x2="700" y2="215" stroke="#1a1a1a" stroke-width="1.5"/>
+<path d="M60,70 L260,60 L330,95 L380,140 L700,150" fill="none" stroke="#a31621" stroke-width="3"/>
+<path d="M60,205 L260,200 L420,175 L560,120 L700,60" fill="none" stroke="#2b5ea7" stroke-width="3"/>
+<circle cx="330" cy="95" r="5" fill="#a31621"/>
+<circle cx="380" cy="140" r="5" fill="#a31621"/>
+<text x="300" y="80" font-family="Arial" font-size="12">vLLM caches · 10 Aug</text>
+<text x="390" y="130" font-family="Arial" font-size="12">Transformers caches · 30 Sep</text>
+<text x="470" y="105" font-family="Arial" font-size="13" font-weight="bold" fill="#a31621">Measured downloads −40–50%</text>
+<text x="430" y="200" font-family="Arial" font-size="13" font-weight="bold" fill="#2b5ea7">Local models (GGUF, MLX…) → record December</text>
+<text x="60" y="240" font-family="Arial" font-size="12" fill="#6b675c">Jul</text>
+<text x="320" y="240" font-family="Arial" font-size="12" fill="#6b675c">Sep</text>
+<text x="660" y="240" font-family="Arial" font-size="12" fill="#6b675c">Dec</text>
+</svg>
+<figcaption>Schematic of the pattern Lambert documents: core-model downloads bend down at each library's caching change while local-model formats accelerate. Shape illustrative; dates and magnitudes as reported.</figcaption>
+</div>
+
+<p>Underneath the artefact, the real story runs the other way. Local-model formats — GGUF, MLX, AWQ, GPTQ, ONNX, LiteRT, ModelOpt/NVFP4 — were a rounding error before 2026, have accelerated all year, and December is expected to be a record month. Lambert's Relative Adoption Metric exists to control a second distortion: small models collect far more downloads than large ones, so raw counts flatter the small. His method compares like with like. The honest summary of the ecosystem is therefore almost the opposite of the headline curve: hosted-model downloads look like they are falling off a cliff because the counter stopped counting cache hits, while models running on people's own hardware are having their biggest month ever.</p>
+
+<div class="pullquote">"If the model is cached, it no longer counts as a download."<span class="attr">Interconnects, "Can you trust Hugging Face downloads as a metric of success?"</span></div>
+
+<div class="takeaway"><b>Why this matters to you</b>This is the PaisaRadar trap in miniature. A series can fall 40–50% because the instrumentation changed, and any dashboard that treats it as continuous manufactures a false story — exactly the risk in reading NPCI volumes without asking what the counter counts and when its definition last moved. The transferable discipline: define every metric by its mechanism (what event increments it, what automation inflates it), annotate definition changes on the chart itself, and prefer relative, like-for-like comparisons — Lambert's RAM idea — over raw counts. It applies just as directly to agent evals at ET Money: an adoption number is only as honest as the event that produces it.</div>
+
+<hr class="sep"/>
+
+<div class="sec-label">From the Substacks</div>
+<h2 class="headline"><a href="https://contraptions.venkateshrao.com/p/conways-mush-and-conway-monsters">Ooze Mirroring Ooze: Conway's Law After AI</a></h2>
+<div class="byline">Contraptions · Venkatesh Rao · 6 December 2026 · read in full · <a href="https://contraptions.venkateshrao.com/p/conways-mush-and-conway-monsters">original article</a></div>
+
+<p class="lede">Conway's Law says product structure mirrors organisational structure: a four-team organisation building a compiler produces a four-pass compiler. Venkatesh Rao, who has used the law as a consulting idea for fifteen years, argues it now needs updating — because the hard human constraints that created the mirroring have been short-circuited. AI weakens the coordination limits that shaped org charts, removes the human-cognition limits baked into product ideas, and is so protean a medium that it carries no fixed message. Increasingly it runs in a loop with a single human, which makes the mirrored "org structure" one person's brain. The bulk of AI-driven product development today, in Rao's phrase, is ooze mirroring ooze.</p>
+
+<p>The classic law always had a direction problem. In innovative startups, causation flows from product structure to org structure; in old organisations it flows the other way, which is why incumbents impose an old message on a new medium and rarely self-disrupt. Rao gives four reasons the mirroring itself has dissolved. First, org structure came from human limitations turned into constraints — span of control, the magic number seven — and those are systematically weaker with AI. Second, product structure came from human-discovered ideas with human cognition baked in: unconscious categories, formalist aesthetics, path-dependent narratives. AI-created ideas are not limited the same way. Third, AI is the ooziest, most protean medium in history — it can express so vast a universe of structures that the medium effectively has no message, or all messages; human imagination becomes the bottleneck. Fourth, much AI use happens in a loop with a single human, so the structure being mirrored is a brain. The typical AI idea, Rao writes, is a one-person, two-pizza-slice idea.</p>
+
+<div class="chart-box">
+<div class="ct">The shearing force — two speeds inside one organisation</div>
+<svg viewBox="0 0 720 230" width="100%" role="img" aria-label="Diagram: high-playability corners metabolise into Conway's Mush at agent speed, while low-playability corners move at the rate of encounter; the shear between them tears organisations apart">
+<rect x="30" y="30" width="300" height="90" fill="#fdf3e3" stroke="#a31621" stroke-width="2"/>
+<text x="45" y="58" font-family="Arial" font-size="14" font-weight="bold" fill="#a31621">HIGH-PLAYABILITY CORNERS</text>
+<text x="45" y="80" font-family="Arial" font-size="12.5">Verifiable knowledge, playable data.</text>
+<text x="45" y="98" font-family="Arial" font-size="12.5">AI metabolises it fast → Conway's Mush</text>
+<rect x="390" y="120" width="300" height="90" fill="#f2f0ea" stroke="#1a1a1a" stroke-width="2"/>
+<text x="405" y="148" font-family="Arial" font-size="14" font-weight="bold">LOW-PLAYABILITY CORNERS</text>
+<text x="405" y="170" font-family="Arial" font-size="12.5">Constitutive knowledge, trapped data.</text>
+<text x="405" y="188" font-family="Arial" font-size="12.5">Moves at the rate of encounter</text>
+<path d="M330,75 L390,165" stroke="#a31621" stroke-width="2.5" stroke-dasharray="6,4"/>
+<text x="300" y="135" font-family="Arial" font-size="12.5" font-style="italic">the shear tears orgs apart</text>
+<text x="30" y="225" font-family="Arial" font-size="12" fill="#6b675c">What re-forms: piles of mush scaffolded by hard constraints — trust-building time, cryptography, computability.</text>
+</svg>
+<figcaption>Rao's updated Conway dynamics. The constraint that survives is not headcount; it is the rate at which salient facts are encountered.</figcaption>
+</div>
+
+<p>The visible symptom is already familiar: a couple of, in Rao's words, psychotic 1000x vibe-builders spin up a speculative new organisation in a corner of an old one, while thousands thrash about "adopting" AI with pre-AI enterprise-software adoption models. Both naive reactions are doomed. Firing everyone around the builders ignores the long tail of constitutive knowledge and trapped data — with AI, code is cheap but data is still costly in proportion to where it is trapped. Waiting for the builders to crash ignores the playable, verifiable knowledge core that AI swarms will digest anyway. The low-playability corners are bottlenecked by the rate of encounter with tens of thousands of salient embedded facts, not by compute speed. What re-forms after the tearing is piles of mush scaffolded by the few remaining hard constraints: elemental human limits such as trust-building time, and cryptographic and computability limits. Rao names the emerging beasts Conway Monsters.</p>
+
+<div class="pullquote">"The typical AI idea is a one-person, two-pizza-slice idea."<span class="attr">Contraptions, "Conway's Mush and Conway Monsters"</span></div>
+
+<div class="takeaway"><b>Why this matters to you</b>Rao's frame describes the physics you operate in. At ET Money, the support agent's wins came from metabolising high-playability knowledge — ticket patterns, resolution flows — while regulatory nuance, edge-case judgment and user trust move at the rate of encounter, not compute speed. The shearing force between a small agent pod at ooze speed and a fintech's hard constraints is the management problem of the next two years. PaisaRadar, run as one person plus AI, is the validated structure — and its moat, on Rao's logic, will be the constitutive knowledge in the NPCI data work, not the code. Code is cheap; trapped data is not.</div>
+
+<hr class="sep"/>
+
+<div class="takeaway"><b>The thread through today's paper</b>Three stories, one migration. The dim factory moved the bottleneck from writing code to reviewing it — 32.7% against 84.4%. The download counter moved the bottleneck from usage to measurement — a 40–50% fall that never happened. Conway's mush moved the bottleneck from coordination to encounter — knowledge that only moves when a human meets the fact. Generation, counting and coordination all got cheap. What stayed scarce is judgment: knowing whether the code is right, whether the number is real, and whether the corner of the organisation you are standing in can actually move. Editions 83 and 84 said the eval is the product and the implementers win. Today is the evidence.</div>
+
+<div class="colophon">
+<p><b>The Unread Pile · Edition 85 · Friday, 18 December 2026.</b> X was unreachable for a third morning running (domain-wide 403, 08:49–08:51 IST, no alternate route available); saves since Edition 82 remain unmarked and roll into Edition 86, to be cleared oldest-first. No flagged pieces were waiting today. Substacks read in full: Latent Space (Top 5 AI Software Development Trends of 2026, 17 Dec), Interconnects (Can you trust Hugging Face downloads as a metric of success?, 15 Dec — the free text carries the full core argument; its local-models deep-dive tail continues for paid subscribers), Contraptions (Conway's Mush and Conway Monsters, 6 Dec). Audio briefing by Arjun and Priya. Tomorrow: the backlog, the moment X lets us in.</p>
+</div>
+</div>
+
+</body>
+</html>
