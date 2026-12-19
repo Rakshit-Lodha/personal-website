@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"/>
+<title>The Unread Pile — Edition 86 — Show Your Work</title>
+<style>
+  :root { --ink:#1a1a1a; --paper:#faf8f2; --red:#a31621; --rule:#d8d2c4; --muted:#6b675c; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family: Georgia, 'Times New Roman', serif; background:var(--paper); color:var(--ink); line-height:1.62; }
+  .page { max-width:1080px; margin:0 auto; padding:0 28px 60px; }
+  .masthead { text-align:center; border-bottom:4px double var(--ink); padding:34px 0 18px; }
+  .masthead .kicker { font-family:Arial,Helvetica,sans-serif; font-size:12px; letter-spacing:5px; text-transform:uppercase; color:var(--muted); }
+  .masthead h1 { font-size:64px; font-weight:900; letter-spacing:-1px; margin:8px 0 4px; }
+  .masthead .tagline { font-style:italic; color:var(--muted); font-size:17px; }
+  .dateline { display:flex; justify-content:space-between; font-family:Arial,Helvetica,sans-serif; font-size:12.5px; color:var(--muted); border-bottom:1px solid var(--ink); padding:9px 2px; text-transform:uppercase; letter-spacing:1px; }
+  .sec-label { font-family:Arial,Helvetica,sans-serif; font-size:11px; letter-spacing:3px; text-transform:uppercase; color:var(--red); border-bottom:2px solid var(--red); padding-bottom:6px; margin-bottom:14px; font-weight:bold; }
+  h2.headline { font-size:34px; line-height:1.15; font-weight:800; margin:6px 0 8px; }
+  h2.headline a, h3.headline a { color:inherit; text-decoration:none; }
+  h2.headline a:hover, h3.headline a:hover { color:var(--red); }
+  h3.headline { font-size:24px; line-height:1.25; font-weight:800; margin:4px 0 6px; }
+  .byline { font-family:Arial,Helvetica,sans-serif; font-size:12px; color:var(--muted); text-transform:uppercase; letter-spacing:1px; margin-bottom:10px; }
+  .byline a { color:var(--red); text-decoration:none; font-weight:bold; }
+  p { margin-bottom:13px; font-size:16.5px; }
+  .lede { font-size:18.5px; }
+  .lede::first-letter { font-size:52px; float:left; line-height:0.85; padding:4px 8px 0 0; font-weight:900; color:var(--red); }
+  .pullquote { border-top:3px solid var(--red); border-bottom:3px solid var(--red); margin:20px 0; padding:14px 6px; font-size:23px; line-height:1.35; font-style:italic; font-weight:bold; text-align:center; color:#2b2b2b; }
+  .pullquote .attr { display:block; margin-top:8px; font-size:12px; font-style:normal; font-family:Arial,Helvetica,sans-serif; letter-spacing:2px; text-transform:uppercase; color:var(--muted); font-weight:normal; }
+  .stat-strip { display:grid; grid-template-columns:repeat(4,1fr); border:2px solid var(--ink); margin:20px 0 6px; background:#fff; }
+  .stat { padding:14px 10px; text-align:center; border-right:1px solid var(--rule); }
+  .stat:last-child { border-right:none; }
+  .stat .num { font-size:30px; font-weight:900; color:var(--red); font-family:Arial,Helvetica,sans-serif; }
+  .stat .lbl { font-size:11px; font-family:Arial,Helvetica,sans-serif; text-transform:uppercase; letter-spacing:1px; color:var(--muted); }
+  .chart-box { border:1px solid var(--rule); background:#fff; padding:16px; margin:18px 0; }
+  .chart-box h4 { font-family:Arial,Helvetica,sans-serif; font-size:12px; letter-spacing:2px; text-transform:uppercase; color:var(--muted); margin-bottom:10px; }
+  .chart-box figcaption { font-size:12.5px; color:var(--muted); margin-top:8px; font-family:Arial,Helvetica,sans-serif; }
+  .flow { display:flex; align-items:stretch; gap:0; margin:16px 0; font-family:Arial,Helvetica,sans-serif; }
+  .flow .step { flex:1; background:#fff; border:1.5px solid var(--ink); padding:12px 10px; font-size:13.5px; line-height:1.45; }
+  .flow .step b { display:block; font-size:12px; letter-spacing:1px; text-transform:uppercase; color:var(--red); margin-bottom:4px; }
+  .flow .arrow { align-self:center; font-size:22px; padding:0 6px; color:var(--red); font-weight:900; }
+  .takeaway { background:#fdf3e3; border-left:5px solid var(--red); padding:14px 18px; margin:18px 0; font-size:16px; }
+  .takeaway b { font-family:Arial,Helvetica,sans-serif; font-size:12px; letter-spacing:2px; text-transform:uppercase; color:var(--red); display:block; margin-bottom:4px; }
+  hr.sep { border:none; border-top:1px solid var(--ink); margin:34px 0; }
+  .colophon { margin-top:40px; border-top:4px double var(--ink); padding-top:14px; font-size:13px; color:var(--muted); font-family:Arial,Helvetica,sans-serif; }
+  a { color:var(--red); }
+  ul.tight { margin:0 0 13px 20px; font-size:16.5px; }
+  ul.tight li { margin-bottom:6px; }
+  ol.tight { margin:0 0 13px 22px; font-size:16.5px; }
+  ol.tight li { margin-bottom:8px; }
+  .honest { background:#f2f0ea; border-left:4px solid var(--muted); padding:10px 14px; margin:14px 0; font-size:14.5px; color:#55524a; font-family:Arial,Helvetica,sans-serif; }
+  .fig { margin:18px 0 6px; }
+  .fig img { width:100%; display:block; border:1px solid var(--rule); }
+  .figcap { font-family:Arial,Helvetica,sans-serif; font-size:12px; color:var(--muted); padding:7px 2px 0; line-height:1.5; }
+  .twocol { display:grid; grid-template-columns:1fr 1fr; gap:22px; }
+  .twocol .story { border-top:1px solid var(--rule); padding-top:12px; }
+  table.data { width:100%; border-collapse:collapse; font-family:Arial,Helvetica,sans-serif; font-size:13.5px; margin:12px 0; }
+  table.data th { text-align:left; border-bottom:2px solid var(--ink); padding:7px 8px 7px 0; font-size:12px; text-transform:uppercase; letter-spacing:1px; }
+  table.data td { border-bottom:1px solid var(--rule); padding:8px 8px 8px 0; vertical-align:top; line-height:1.5; }
+  .small { font-size:14.5px; }
+  .chat { border:1px solid var(--rule); background:#fff; margin:16px 0; padding:14px 16px; font-family:Arial,Helvetica,sans-serif; font-size:14.5px; line-height:1.5; }
+  .chat .msg { margin-bottom:9px; }
+  .chat .who { font-weight:bold; color:var(--red); }
+  .chat .who.bro { color:#2b5ea7; }
+
+  .chart-box { background:#fff; border:1.5px solid var(--ink); padding:16px 18px; margin:18px 0; }
+  .chart-box .ct { font-family:Arial,Helvetica,sans-serif; font-size:12px; letter-spacing:2px; text-transform:uppercase; color:var(--red); font-weight:bold; margin-bottom:10px; }
+  .bar-row { display:flex; align-items:center; gap:10px; font-family:Arial,Helvetica,sans-serif; font-size:13px; margin:6px 0; }
+  .bar-row .bl { width:190px; text-align:right; }
+  .bar-row .bv { font-weight:bold; }
+  .bar { height:16px; background:var(--red); }
+  .bar.alt { background:#2b5ea7; }
+  .bar.grey { background:#b9b2a2; }
+</style>
+</head>
+<body>
+<div class="page">
+<div class="masthead">
+<div class="kicker">The Daily Paper From Your Own Saves</div>
+<h1>The Unread Pile</h1>
+<div class="tagline">Everything you saved, read properly — so you don't have to pretend you will.</div>
+</div>
+<div class="dateline"><span>Edition 86</span><span>Saturday, 19 December 2026</span><span>Built from your saves &amp; the Substacks</span></div>
+
+<div class="honest"><b>An honest note before the news.</b> X refused this paper's browser for a fourth straight morning (HTTP 403 at 08:48 IST, unchanged on reload), so no likes or bookmarks could be pulled today. Your saves backlog — now five days, since Edition 82 — stays unmarked and rolls into Edition 87, to be cleared oldest-first the morning X lets us back in. Nothing below is covered from a headline: three Substack pieces were read in full from their free text (Not Boring's paid "Extra Doses" and the deeper Management Prism exercises sit behind paywalls and are flagged where they occur). Thirteen older carried-over items remain unchanged.</div>
+
+<div class="sec-label">Lead Story · Simon Willison's Newsletter</div>
+<h2 class="headline"><a href="https://simonwillison.net/2026/Dec/13/shot-scraper-video/">Show, Don't Tell: The Agent Now Has to Prove It</a></h2>
+<div class="byline">From Simon Willison · shot-scraper video (Datasette Advent Day 13) · 13 December 2026</div>
+<p class="lede">Every agent demo you have ever sat through ends the same way: a wall of text saying the task is done, and you nodding along while quietly wondering whether it actually is. Simon Willison has spent a year building the antidote. His shot-scraper tool now records video of an agent's work — not a screen recording someone narrates over, but a deterministic, re-runnable storyboard that shows the clicks, the typing and the result. The claim stops being a claim. It becomes evidence.</p>
+<p>The mechanics are deliberately boring, which is the point. shot-scraper is a command-line tool built on Playwright that drives a real Chrome instance from the terminal. Its <b>video</b> command reads a YAML storyboard: which URL to visit, what viewport to use, whether to draw the cursor, what text to wait for, and the sequence of steps to perform. Run it and out comes a WebM (or MP4, via ffmpeg) of the site being used — orange cursor dot, click rings and all, since Playwright's own recordings never show the system cursor.</p>
+<p>Here is the design decision that matters: the storyboard format is written for agents, not humans. Willison says he has never written one entirely by hand. The tool's <b>--help</b> output is complete enough that an agent reading it instantly knows the syntax, so the workflow is: tell the agent to read the help, then tell it to make you a video. In his demonstration, Codex running GPT-6.3 Astra first explored a Datasette Lite site with its own throwaway Playwright script, found the roadside_attractions table, then wrote a storyboard that clicks through to it, types a SQL query ordering attractions by latitude, runs it, and shows the four rows that come back. Four seconds of video. Zero ambiguity about whether the thing works.</p>
+
+<div class="pullquote">"I love that you can get the agent to show you what it did."<span class="attr">Simon Willison</span></div>
+
+<p>Willison then does the most Willison thing possible: he argues with his own tool. When he built shot-scraper video earlier this year, agents could not do browser automation themselves, so a purpose-built recorder made sense. Now Claude Code and Codex both speak Playwright natively, and he admits he nearly skipped making the Advent video for fear the command had been obsoleted. His conclusion is that the storyboard is the surviving idea. A YAML file that defines the exact sequence can be re-recorded next month when the UI changes; a one-off agent session cannot. The video becomes documentation that regenerates itself.</p>
+
+<div class="chart-box">
+<h4>How a storyboard becomes proof</h4>
+<div class="flow">
+<div class="step"><b>1 · Read</b>Agent runs <i>shot-scraper video --help</i> and learns the format</div><div class="arrow">→</div>
+<div class="step"><b>2 · Explore</b>Agent probes the site, finds the real buttons and tables</div><div class="arrow">→</div>
+<div class="step"><b>3 · Write</b>Agent authors storyboard.yaml: scenes, waits, clicks, typing</div><div class="arrow">→</div>
+<div class="step"><b>4 · Record</b>shot-scraper drives Chrome and writes demo.webm</div><div class="arrow">→</div>
+<div class="step"><b>5 · Re-run</b>UI changes? Re-record the same storyboard. Proof stays current</div>
+</div>
+<figcaption>The loop that turns "trust me, it works" into "watch it work — and watch it again after the next deploy." Source: Willison's post, demo video and shot-scraper documentation.</figcaption>
+</div>
+
+<div class="stat-strip">
+<div class="stat"><div class="num">4 sec</div><div class="lbl">Demo video length</div></div>
+<div class="stat"><div class="num">1280×720</div><div class="lbl">Default viewport</div></div>
+<div class="stat"><div class="num">30 sec</div><div class="lbl">Server wait budget</div></div>
+<div class="stat"><div class="num">276</div><div class="lbl">His coding-agent posts</div></div>
+</div>
+
+<p>Two of Willison's other posts this week rhyme with the theme. On 18 December he shipped two Datasette plugins that search government open-data portals and import tables straight from a URL — agents and humans alike get data they can inspect rather than assertions they must trust. And he quoted designer Hang Xu on how AI design tools now start broad and overloaded, turning designers into de-constructors who decide what to remove. Generation is cheap; verification and subtraction are the work. Willison calls it a perfect illustration of working with coding agents, and it is hard to disagree: the storyboard is subtraction applied to demos — everything removed except the steps that prove the point.</p>
+<div class="takeaway"><b>Why it matters to you</b>Your support agent cut tickets from 19,000 to 9,000 a month because its work could be checked. shot-scraper video is the same instinct generalised: every agent task should ship with its own replayable evidence. If you adopt one habit from this edition, make it this — no agent output accepted without the artefact that proves it, and prefer artefacts that can be re-run over screenshots that go stale.</div>
+
+<hr class="sep"/>
+<div class="sec-label">From the Substacks · Not Boring</div>
+<h2 class="headline"><a href="https://www.notboring.co/p/weekly-dose-of-optimism-224">Seven Minutes of Robot: The Horizon Just Grew Tenfold</a></h2>
+<div class="byline">From Not Boring · Weekly Dose of Optimism #224 · 18 December 2026</div>
+<p class="lede">Robotics has a measurement problem: every lab claims its machine can "do tasks", and nobody can compare the claims. Physical Intelligence just published a number that cuts through it — the physical task horizon, the length of expert-teleoperator work at which its new π₁ model still completes at least half the steps. Eight months ago that number was 39 seconds. It is now just under seven minutes. That is not an improvement curve; that is a phase change wearing a chart.</p>
+<p>π₁ is a general-purpose robot foundation model built on what the team calls action-native multimodal pre-training: actions treated as a first-class modality alongside image, video and language, rather than bolted on afterwards. A Mixture-of-Transformers architecture separates two-tier reasoning — task-level planning above, motion-level control below — and the model jointly generates actions and predictions of future video, so it is quite literally imagining what its hands will see next. Advantage-conditioned reinforcement learning then sharpens the behaviours that work.</p>
+
+<div class="chart-box">
+<h4>Physical task horizon — how long the robot stays competent</h4>
+<svg viewBox="0 0 720 230" width="100%" role="img" aria-label="Bar chart of robot task horizons">
+<rect x="0" y="0" width="720" height="230" fill="#fff"/>
+<text x="10" y="24" font-family="Arial" font-size="12" fill="#6b675c">SECONDS OF EXPERT-LEVEL TASK THE MODEL SUSTAINS (≥50% OF STEPS)</text>
+<g font-family="Arial" font-size="13" fill="#1a1a1a">
+<text x="10" y="62">π₀.₅ (earlier)</text><rect x="210" y="50" width="9" height="16" fill="#b9b2a0"/><text x="226" y="63">8s</text>
+<text x="10" y="92">Fable 5.2</text><rect x="210" y="80" width="22" height="16" fill="#b9b2a0"/><text x="239" y="93">20s</text>
+<text x="10" y="122">GPT-6.2 Astra</text><rect x="210" y="110" width="35" height="16" fill="#b9b2a0"/><text x="252" y="123">32s</text>
+<text x="10" y="152">π₀.₇ (8 months ago)</text><rect x="210" y="140" width="43" height="16" fill="#7a7565"/><text x="260" y="153">39s</text>
+<text x="10" y="182" font-weight="bold">π₁ (now)</text><rect x="210" y="170" width="462" height="16" fill="#a31621"/><text x="680" y="183" font-weight="bold">~420s</text>
+</g>
+<text x="10" y="216" font-family="Arial" font-size="11.5" fill="#6b675c">A 10x step in eight months. The frontier language models, asked to act in the physical world, last about half a minute.</text>
+</svg>
+<figcaption>Task horizons as reported in Not Boring #224, citing Physical Intelligence's π₁ release.</figcaption>
+</div>
+
+<p>What does seven minutes buy? The demonstrations read like a chores list from a competent flatmate: making espresso with a grinder, cooking full meals from novel recipes, unpacking groceries in kitchens the robot has never seen, putting laundry away in the right places, and — the one that should make manufacturing people sit up — measuring, cutting, stripping and soldering custom wire harnesses to specification. Packy McCormick's verdict is four words long: 2027 is going to be really wild.</p>
+<p>The same Dose carries the software mirror of the story. Anthropic's molecular-biology team spent two months running teams of Claude agents over public genomics data and produced tens of thousands of candidate discoveries, publishing a curated open catalogue of several hundred as <b>Claude Conjectures</b>, backed by a grant programme of up to $100 million. Among the candidates: genetic codes read eight letters at a time rather than three, a previously overlooked gene active in the human brain, natural gene editors that could become medicine tools, and a new family of olfactory receptors that might explain sharks' sense of smell. Note the structure — it is Willison's storyboard logic at scientific scale. The agents do not get to declare discoveries; they produce candidates, in the open, for humans to verify. Generation proposes; evidence disposes.</p>
+
+<div class="stat-strip">
+<div class="stat"><div class="num">10x</div><div class="lbl">Robot horizon in 8 months</div></div>
+<div class="stat"><div class="num">$100M</div><div class="lbl">Claude Conjectures grants</div></div>
+<div class="stat"><div class="num">8 letters</div><div class="lbl">Candidate genetic code unit</div></div>
+<div class="stat"><div class="num">several 100</div><div class="lbl">Open conjectures published</div></div>
+</div>
+
+<div class="takeaway"><b>The pattern to steal</b>Both stories replace vibes with a horizon: how long does the system stay right, and where is the artefact a sceptic can check? Apply the same two questions to every AI claim that lands on your desk in 2027 — including your own ASP's. A horizon number and a public artefact beat a demo every time.</div>
+
+<hr class="sep"/>
+<div class="sec-label">From the Substacks · Not Boring, Continued</div>
+<h3 class="headline"><a href="https://www.notboring.co/p/weekly-dose-of-optimism-224">"The Future Is Disabled": Voice Gives the Computer Back</a></h3>
+<div class="byline">From Not Boring · Weekly Dose of Optimism #224 · 18 December 2026</div>
+<p>OpenAI's week, in Packy's telling, was Astra 6.3 plus <b>Skydive</b>, a voice interface for driving a computer, at roughly $20 a month. The demos doing the rounds are parlour tricks — "Bohemian Rhapsody" recreated from a single beep, Brex co-founder Pedro Franceschi rebuilding Daft Punk's Alive 2007. The demo that matters is quieter: Steve Way, whose injuries had taken computer use away from him, editing video by talking. His line, quoted in the Dose, is the headline of this story. He describes regaining at 35 something he believed lost forever, and Packy connects it to the previous week's Neuralink coverage: first an implant restored function, now a microphone does.</p>
+<p>Hold that next to the Dose's other medical story. Science Corp — retinal implants, organs grown outside the body, a $230M Series C and a $400M Series D already behind it — has named Parkinson's as the first clinical target for its biohybrid brain-computer interface. The design is elegant in the way good mechanisms are: living neurons on a thin mesh would restore the steady baseline of dopamine the disease drains away, while microLEDs flash at movement onset to trigger the timed pulses that actually start a motion. Deep-brain stimulation restores no measurable dopamine; cell grafts supply only the baseline. The hybrid aims at both. It is early — no human-trial timeline, no clinical data — and the Dose says so plainly. But the through-line of the week is unmistakable: interfaces are being rebuilt around people whose bodies stopped cooperating with the old ones.</p>
+
+<div class="chart-box">
+<h4>The week's hard numbers, one glance</h4>
+<table class="data">
+<tr><th>What</th><th>The number</th><th>Why it matters</th></tr>
+<tr><td>Ramp</td><td>$3bn raised at a $78bn valuation</td><td>Finance software expanding into Glass, Router and Inspect — the platform play, funded like one</td></tr>
+<tr><td>Radiant Kaleidos</td><td>Self-sustaining chain reaction; next 3.5 MWth for 150 hours unattended</td><td>Sixth US advanced reactor to criticality this year, first with a full commercial core; up-to-$750M Army contract behind it</td></tr>
+<tr><td>Antares</td><td>$465M Series D at $4bn</td><td>Working nuclear reactors for Earth and space, backlog-funded</td></tr>
+<tr><td>Base Power</td><td>1 GWh of batteries installed</td><td>Its 2026 goal, hit weeks early — storage as infrastructure, not announcement</td></tr>
+<tr><td>Westmag</td><td>$80m Series A; one motor every 45 seconds, profitably</td><td>Drone and robot actuators at 10,000+ motors a month per line within three months of opening</td></tr>
+<tr><td>Neion Bio</td><td>$25m more</td><td>Chicken eggs as drug factories — biology's cheapest clean room</td></tr>
+</table>
+<figcaption>All figures as reported in Weekly Dose of Optimism #224 (main Dose; the 12 paid "Extra Doses" are behind Not Boring's paywall).</figcaption>
+</div>
+
+<p>The Dose closes with a theory of genius from Michael Levin and Scott Barry Kaufman — each, Packy notes, 25 years into his field. Their "Receiver Theory" argues the brain is less a generator than a tuned receiver: William James floated the transmissive-instrument idea in 1898, and Michael Jackson put it better in 2009 — the songs might have been given to Prince. Genius, on this account, is talent (sharpness of tuning) plus uptake (absurdly fast recognition) plus reach (the craft and courage to bring the thing into the world). Your job is not to manufacture lightning. It is to find the frequency you are tuned to and be ready when it crackles. For a man building a career on spotting which saved post matters, that is less a metaphor than a job description.</p>
+
+<hr class="sep"/>
+<div class="sec-label">From the Substacks · Lenny's Newsletter</div>
+<h2 class="headline"><a href="https://www.lennysnewsletter.com/p/the-management-training-you-never">Nine Sentences Between You and a Real Manager</a></h2>
+<div class="byline">From Lenny's Newsletter · Johnathan &amp; Melissa Nightingale · 8 December 2026</div>
+<p class="lede">Lenny Rachitsky's two sentiment surveys found the single biggest lever on whether people enjoy their jobs: their manager. People with an effective one stay longer and burn out far less. Fewer than a third of workers rate their manager highly effective; almost half rate theirs ineffective. The Nightingales, who have trained tens of thousands of managers through Raw Signal Group, have an unfashionable explanation: nobody ever taught them the job. Their fix fits on a sticky note — nine sentences you must be able to say about yourself, with no partial credit.</p>
+<p>The <b>Management Prism</b> is a diagnostic, not a horoscope. Read each sentence; if it absolutely sounds like you, mark yes; hesitate, and it is a no. In their programmes the room goes quiet at the count: a 3 here, a 4 there, a good number of 0s, an average of two or three out of nine. A handful of people in a decade have scored 9/9. The tool works, they argue, for three reasons: it is hard to fight with (every sentence is plainly a core competency), it forces self-reflection (spotting your own gaps is itself a senior skill), and each "no" contains its own next step.</p>
+
+<div class="chart-box">
+<h4>The Management Prism — nine sentences, no partial credit</h4>
+<ol class="tight">
+<li>I can confidently describe a manager's job, measures for success, and basic skill set.</li>
+<li>I run regular 1:1s, and I know how to tell whether they're effective.</li>
+<li>I know how to give feedback, good and bad, in ways my people can hear and apply.</li>
+<li>I can run meetings — mine and others' — that are deliberate, well-run, and get results.</li>
+<li>I know how to set good, clear goals for my team and the business, and then hit them.</li>
+<li>I understand when and how to hire, and run a clear, inclusive recruitment process.</li>
+<li>I have a flexible, fair system for compensation, for new hires and growing team members alike.</li>
+<li>I know how to address performance problems, including PIPs and terminations.</li>
+<li>I am deliberate about my role as a leader, and know how to apply it in difficult situations.</li>
+</ol>
+<figcaption>The nine sentences as published in Lenny's Newsletter. Average score in Raw Signal programmes: 2–3 of 9.</figcaption>
+</div>
+
+<p>The free portion of the piece then does the foundational work. A manager's job, stated in one line: <b>make the team more effective</b>. Not happier — the Nightingales are blunt that managers who optimise for happiness shy away from bad news, postpone performance issues and insulate their team until other teams route around it. Happiness tends to follow from being on a well-run team that knocks down hard challenges; it is a trailing indicator, not a target. Then the tools: 1:1s, feedback and meetings. A 30-minute 1:1, run well, buys 39.5 hours of aligned work from that person — cancel it for your own flow and you have traded the team's headspace for yours. Feedback gets a structure, SBI (Situation, Behaviour, Impact), so it lands as information rather than judgement. Meetings get the 4 Ps — Purpose, People, Process, Product — and a permission slip: ask whether you are actually needed before you sit down. (The exercises for goals, hiring, compensation and performance — sentences five to nine — sit behind Lenny's paywall; the diagnostic itself is fully in the free text.)</p>
+
+<div class="stat-strip">
+<div class="stat"><div class="num">2–3 / 9</div><div class="lbl">Average manager's Prism score</div></div>
+<div class="stat"><div class="num">&lt; 1/3</div><div class="lbl">Rate their manager highly effective</div></div>
+<div class="stat"><div class="num">30 min</div><div class="lbl">Buys 39.5 aligned hours</div></div>
+<div class="stat"><div class="num">50M→500M</div><div class="lbl">Mozilla users as they learned</div></div>
+</div>
+
+<div class="pullquote">"There is no way for you as an individual to outperform your entire team unless you hired very badly."<span class="attr">The Nightingales, in Lenny's Newsletter</span></div>
+
+<div class="takeaway"><b>Run it on yourself</b>You have led large engineering teams and now sit on the other side of the table as an EMBA candidate being mentored. Score yourself honestly against the nine before your 26 December mentor milestone — the two or three sentences you cannot say are the most useful agenda you could bring to Abhishek Gupta. And note the Prism's deeper rhyme with today's lead story: like Willison's storyboard, it replaces "I'm a good manager, trust me" with nine checkable claims. Proof, not promises, all the way down.</div>
+
+<div class="colophon">
+<p><b>How this edition was built.</b> X was unreachable for a fourth morning (HTTP 403 at 08:48 IST on 19 December 2026, unchanged after one reload), so no likes or bookmarks were pulled and no save was marked used; the five-day backlog since Edition 82 rolls into Edition 87 to be cleared oldest-first. Three Substack pieces were read in full from their free text: Simon Willison on shot-scraper video (with its demo and documentation), Not Boring's Weekly Dose of Optimism #224 main Dose (its 12 Extra Doses are paywalled), and the Nightingales' Management Prism in Lenny's Newsletter (exercises for sentences 5–9 are paywalled). Behind the Craft's Linear conversation was skipped — its free text is a paywalled teaser. Thirteen older carried-over items remain unchanged.</p>
+<p>Sources: simonwillison.net · notboring.co · lennysnewsletter.com — linked in the headlines. The Unread Pile is built from Rakshit's likes and bookmarks, read in full. Edition 86 · Saturday, 19 December 2026.</p>
+<p>Audio briefing: Arjun &amp; Priya, ~15 minutes.</p>
+</div>
+</div>
+
+</body>
+</html>
