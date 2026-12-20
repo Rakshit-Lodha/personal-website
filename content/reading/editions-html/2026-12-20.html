@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"/>
+<title>The Unread Pile — Edition 87 — Delegation Is the Job Now</title>
+<style>
+  :root { --ink:#1a1a1a; --paper:#faf8f2; --red:#a31621; --rule:#d8d2c4; --muted:#6b675c; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family: Georgia, 'Times New Roman', serif; background:var(--paper); color:var(--ink); line-height:1.62; }
+  .page { max-width:1080px; margin:0 auto; padding:0 28px 60px; }
+  .masthead { text-align:center; border-bottom:4px double var(--ink); padding:34px 0 18px; }
+  .masthead .kicker { font-family:Arial,Helvetica,sans-serif; font-size:12px; letter-spacing:5px; text-transform:uppercase; color:var(--muted); }
+  .masthead h1 { font-size:64px; font-weight:900; letter-spacing:-1px; margin:8px 0 4px; }
+  .masthead .tagline { font-style:italic; color:var(--muted); font-size:17px; }
+  .dateline { display:flex; justify-content:space-between; font-family:Arial,Helvetica,sans-serif; font-size:12.5px; color:var(--muted); border-bottom:1px solid var(--ink); padding:9px 2px; text-transform:uppercase; letter-spacing:1px; }
+  .honest { background:#fdf3e3; border:1px solid #e5d3a8; padding:14px 18px; margin:18px 0 6px; font-size:15px; }
+  .sec-label { font-family:Arial,Helvetica,sans-serif; font-size:11px; letter-spacing:3px; text-transform:uppercase; color:var(--red); border-bottom:2px solid var(--red); padding-bottom:6px; margin:26px 0 14px; font-weight:bold; }
+  h2.headline { font-size:34px; line-height:1.15; font-weight:800; margin:6px 0 8px; }
+  h2.headline a, h3.headline a { color:inherit; text-decoration:none; }
+  h2.headline a:hover, h3.headline a:hover { color:var(--red); }
+  h3.headline { font-size:24px; line-height:1.25; font-weight:800; margin:4px 0 6px; }
+  .byline { font-family:Arial,Helvetica,sans-serif; font-size:12px; color:var(--muted); text-transform:uppercase; letter-spacing:1px; margin-bottom:10px; }
+  p { margin-bottom:13px; font-size:16.5px; }
+  .lede { font-size:18.5px; }
+  .lede::first-letter { font-size:52px; float:left; line-height:0.85; padding:4px 8px 0 0; font-weight:900; color:var(--red); }
+  .pullquote { border-top:3px solid var(--red); border-bottom:3px solid var(--red); margin:20px 0; padding:14px 6px; font-size:23px; line-height:1.35; font-style:italic; font-weight:bold; text-align:center; color:#2b2b2b; }
+  .pullquote .attr { display:block; margin-top:8px; font-size:12px; font-style:normal; font-family:Arial,Helvetica,sans-serif; letter-spacing:2px; text-transform:uppercase; color:var(--muted); font-weight:normal; }
+  .stat-strip { display:grid; grid-template-columns:repeat(4,1fr); border:2px solid var(--ink); margin:20px 0 6px; background:#fff; }
+  .stat { padding:14px 10px; text-align:center; border-right:1px solid var(--rule); }
+  .stat:last-child { border-right:none; }
+  .stat .num { font-size:28px; font-weight:900; color:var(--red); font-family:Arial,Helvetica,sans-serif; }
+  .stat .lbl { font-size:11px; font-family:Arial,Helvetica,sans-serif; text-transform:uppercase; letter-spacing:1px; color:var(--muted); }
+  .chart-box { border:1px solid var(--rule); background:#fff; padding:16px; margin:18px 0; }
+  .chart-box h4 { font-family:Arial,Helvetica,sans-serif; font-size:12px; letter-spacing:2px; text-transform:uppercase; color:var(--muted); margin-bottom:10px; }
+  .chart-box figcaption { font-size:12.5px; color:var(--muted); margin-top:8px; font-family:Arial,Helvetica,sans-serif; }
+  .flow { display:flex; align-items:stretch; gap:0; margin:16px 0; font-family:Arial,Helvetica,sans-serif; }
+  .flow .step { flex:1; background:#fff; border:1.5px solid var(--ink); padding:12px 10px; font-size:13.5px; line-height:1.45; }
+  .flow .step b { display:block; font-size:12px; letter-spacing:1px; text-transform:uppercase; color:var(--red); margin-bottom:4px; }
+  .flow .arrow { align-self:center; font-size:22px; padding:0 6px; color:var(--red); font-weight:900; }
+  .takeaway { background:#fdf3e3; border-left:5px solid var(--red); padding:14px 18px; margin:18px 0; font-size:16px; }
+  .takeaway b { display:block; font-family:Arial,Helvetica,sans-serif; font-size:12px; letter-spacing:2px; text-transform:uppercase; color:var(--red); margin-bottom:6px; }
+  hr.sep { border:none; border-top:1px solid var(--rule); margin:28px 0 4px; }
+  table.data { width:100%; border-collapse:collapse; font-size:14.5px; }
+  table.data th { font-family:Arial,Helvetica,sans-serif; font-size:11px; letter-spacing:1px; text-transform:uppercase; text-align:left; border-bottom:2px solid var(--ink); padding:8px 6px; }
+  table.data td { border-bottom:1px solid var(--rule); padding:8px 6px; vertical-align:top; }
+  .brief { border-top:1px solid var(--rule); padding:14px 0 4px; }
+  .brief p { font-size:15.5px; }
+  .footer-note { margin-top:34px; border-top:4px double var(--ink); padding-top:14px; font-size:14px; color:var(--muted); font-style:italic; text-align:center; }
+  .bar-row { display:flex; align-items:center; gap:10px; font-family:Arial,Helvetica,sans-serif; font-size:13px; margin:6px 0; }
+  .bar-row .bl { width:230px; text-align:right; }
+  .bar-row .bv { font-weight:bold; }
+  .bar { height:16px; background:var(--red); }
+  .bar.alt { background:#2b5ea7; }
+  .bar.grey { background:#b9b2a2; }
+</style>
+</head>
+<body>
+<div class="page">
+<div class="masthead">
+<div class="kicker">The Daily Paper From Your Own Saves</div>
+<h1>The Unread Pile</h1>
+<div class="tagline">Everything you saved, read properly — so you don't have to pretend you will.</div>
+</div>
+<div class="dateline"><span>Edition 87</span><span>Sunday, 20 December 2026</span><span>Built from your saves &amp; the Substacks</span></div>
+
+<div class="honest"><b>An honest note before the news.</b> X is back. After five mornings of HTTP 403, your likes and bookmarks loaded cleanly today, and the backlog is cleared: likes pulled back to 14 December, bookmarks to the point where they meet posts already covered in Edition 82. Six saved videos were downloaded and transcribed in full for this edition; a run of Kling 4.5 anime clips you saved this week is carried over unmarked for transcription rather than covered from captions — one of them, transcribed today, does appear below. Thirteen older carried-over items remain unchanged. Nothing here is covered from a headline.</div>
+
+<div class="sec-label">Lead Story · From Your Saves</div>
+<h2 class="headline"><a href="https://x.com/kunalb11/status/2134215728735903840">Delegation Is the Job Now</a></h2>
+<div class="byline">From Kunal Shah, Aravind Srinivas, Sterling &amp; Jeff Grimes · 17–20 December 2026</div>
+<p class="lede">Kunal Shah needed one sentence: "Delegation was a privilege a few years ago and now a basic skill everyone needs due to agents." Your saves this week read like the evidence file for that sentence. A search company became a coding agent because its own engineers defected to it. A hedge fund now takes instructions by text message. A game developer's weapon pack was modelled by an agent in five passes. The privilege has been democratised; the skill is now the job.</p>
+<p>Start with Perplexity. Aravind Srinivas announced on 17 December that Perplexity is now a coding agent — and the interesting part is the shipping bar. The company waited until its own engineers moved organically from their existing tools. Everyone claims an internal coding harness, Srinivas notes; few see engineers actually adopt it. In the first week of December, 80% of Perplexity's pull requests were written by the internal agent. It writes code, runs tests, fixes bugs and opens PRs, is model-agnostic, and is now available to Pro users. Two days later he added the companion numbers: 200,000 Perplexity Teammates created and two million automations performed by them, with a prediction that in two to three years the world will have ten to a hundred times more AI teammates than human knowledge workers.</p>
+<p>Then there is Sterling, which calls itself the world's first personal hedge fund you can text, launched this week with $30 million raised. The launch film — transcribed in full for this edition — opens on John Bogle in 1976, letting ordinary people into the stock market: "once you were in, you were on your own." Sterling's pitch is that nobody should invest alone in a market that now trades twenty-three hours a day. You set rules in natural language by text; Sterling reads them back and does not move a dollar until you confirm. Overnight it logs every decision and delivers a morning debrief — the lock screen in the film reads "Nvidia fell 4% overnight." A "trading pit" segment shows a viral X post about a cancelled Nvidia order being checked against facts before anyone trades on it. The backers on screen — Lightspeed, Motive Partners, Ribbit Capital, DRW — are not tourists.</p>
+
+<div class="chart-box">
+<h4>Sterling's loop: delegation with a confirm button</h4>
+<div class="flow">
+<div class="step"><b>1 · Instruct</b>You text a strategy in plain language</div><div class="arrow">→</div>
+<div class="step"><b>2 · Read back</b>Sterling restates the rule; nothing moves yet</div><div class="arrow">→</div>
+<div class="step"><b>3 · Confirm</b>Hold to confirm — only then does money move</div><div class="arrow">→</div>
+<div class="step"><b>4 · Watch</b>Agents monitor 24/7 against institutional data</div><div class="arrow">→</div>
+<div class="step"><b>5 · Debrief</b>Every decision logged; morning summary explains losses</div>
+</div>
+<figcaption>From Sterling's launch film (1:43), transcribed in full. The design principle: autonomy inside rules you approved, evidence afterwards.</figcaption>
+</div>
+
+<p>The third exhibit is smaller and stranger. A Perplexity user asked it to build three weapon asset packs for an RPG; the agent made five progressively higher-fidelity passes through Blender via MCP — blockout, form, detail, materials, light — and produced nineteen original weapon assets, a playable game and a process video. The video itself is a silent showcase (transcription confirms: no speech, just the assets rotating through their labelled stages — grey blockout to sculpted detail to textured finish, three themed sets paraded in turn). That silence is the point. Nobody narrates a factory. The work product is the artefact.</p>
+
+<div class="stat-strip">
+<div class="stat"><div class="num">80%</div><div class="lbl">Perplexity PRs by its agent</div></div>
+<div class="stat"><div class="num">200K</div><div class="lbl">Perplexity Teammates created</div></div>
+<div class="stat"><div class="num">$30M</div><div class="lbl">Sterling's raise</div></div>
+<div class="stat"><div class="num">19</div><div class="lbl">Weapons modelled in 5 passes</div></div>
+</div>
+
+<p>Notice what all three stories share: the human's job moved up a level. Srinivas's engineers did not stop mattering; they became reviewers of agent-written PRs. Sterling's user does not pick stocks at 3 a.m.; they set rules and read debriefs. The game developer did not model nineteen weapons; they specified and judged. Delegation used to mean having people under you. Now it means writing instructions precise enough for an agent, and judgement sharp enough to catch it when it is wrong. That is a basic skill, as Shah says — which is another way of saying its absence is now a basic deficiency.</p>
+<div class="takeaway"><b>Why it matters to you</b>Your two stock books run on exactly this pattern already — gated scans, exact plans, you place every order. Sterling is that pattern productised for people without a Muse. The transferable lesson is the confirm step: autonomy inside pre-approved rules, with a debrief that explains losses. For your ASP fieldwork, "which tasks have you delegated to agents, and what do you check afterwards?" is now the sharpest interview question you own.</div>
+
+<hr class="sep"/>
+<div class="sec-label">From Your Saves · The Article Everyone Quoted</div>
+<h2 class="headline"><a href="https://x.com/eladgil/status/2133665154470683001">Elad Gil's 10x Year, and the Fine Print Under It</a></h2>
+<div class="byline">From Elad Gil, Paul Klay &amp; Dan McAteer · 18–19 December 2026</div>
+<p class="lede">Two of your saves quote the same article, and a third turns it into an exercise. Elad Gil's "AI 10X acceleration in 2027" argues that AI progress and its economic effects will accelerate roughly tenfold into next year, and that most founders, investors and incumbents are positioned for the previous, slower regime. He flags his own fallibility up front — "some random musings, many probably wrong" — which is either humility or armour, and probably both.</p>
+<p>The substance, read in full: agents move from demos to dependable multi-step work in coding, research and operations during 2026–27, and the bottleneck shifts from model IQ to reliability, tooling and evaluation. Durable value accrues to companies that own workflow, data and distribution; model-layer margins compress as capabilities commoditise, while infrastructure — compute, chips, energy — stays scarce and expensive. Large platforms can bundle AI features quickly, so startups must win on speed, focus and a specific wedge rather than generic "AI for X". On capital discipline he quotes Chris Emanuel: pay exponential prices for exponential companies and linear prices for linear companies — bad things happen when you pay exponential prices for linear ones. The risks he names: over-investment ahead of revenue, regulatory and energy constraints, and a possible capability plateau.</p>
+<p>Paul Klay's save reframes the article as a ten-slide carousel, "What to do in your 20s", harvesting advice from nine AI founders. The best of it: Sam Altman — join a fast-growing company before it is an obvious choice, keep expenses low enough to take a better job that pays less. Demis Hassabis — go deep in AI and a second field like biology; pick a research problem five years ahead of its time. Andrej Karpathy — take the intro course, then learn by building a project, then teach it. Yann LeCun — quantum mechanics over iOS programming; learn to design the architecture of an entire system. Ilya Sutskever — look for problems that fit your particular mix of skills; what is obvious to you that everyone else is missing? Aravind Srinivas — build something you will use yourself, then find out what people will pay for.</p>
+<p>Dan McAteer's save supplies the exercise: send Gil's article to the AI agent that has the most context about you, and ask it to assume the article is correct and name at least five personal actions you should take. It is a genuinely clever move — the article stops being content and becomes a prompt, personalised by everything the agent knows. And then there is the fine print, which your governance instincts will appreciate: a Community Note on the post discloses that Gil has relevant investments not declared in the piece — Cognition (invested nine times; second-largest external shareholder), Brain Co (co-incubated; his firm co-led its $30M Series A) and Long Lake (early investor). The musings may be right. They are not disinterested. Both things can be true, and a careful reader holds both.</p>
+<div class="takeaway"><b>Do the exercise, read the note</b>McAteer's prompt is worth ten minutes this weekend — feed Gil's piece to the agent with the most context on you and demand five actions. Then apply your own small-cap rule to the output: check the incentives behind the advice before acting on it. The Community Note is the AOC-2 filing of the AI world — related-party interest, disclosed late, readable if you bother.</div>
+
+<hr class="sep"/>
+<div class="sec-label">From Your Saves · The Article</div>
+<h2 class="headline"><a href="https://x.com/posthog/status/2133273604204970460">Product-Market Fit Is a Game With Levels</a></h2>
+<div class="byline">From PostHog · James Hawkins, "The Product-Market Fit Game" · republished 17 December 2026</div>
+<p class="lede">PostHog just broke $100 million in ARR, and celebrated by republishing its co-founder's 2023 essay on product-market fit. The numbers frame the essay: $1M to $50M took three years and ten months; $50M to $100M took seven months. Fifteen thousand paying customers, half a million free teams. The essay's claim is that PMF is not a moment you hit but a game you play in levels — and companies die less from missing PMF than from playing the wrong level's game.</p>
+<p>The five levels, read in full. <b>Level 1, something people want:</b> a handful of users who would be very disappointed without the product — the Sean Ellis 40% benchmark is a signal, not a target. <b>Level 2, retention:</b> cohort curves that flatten above zero matter more than growth; retention before growth, always. <b>Level 3, repeatable acquisition:</b> at least one channel that brings the right users predictably — founder-led sales and community before paid spend; PostHog's own motion was open source and GitHub. <b>Level 4, monetisation that does not break retention:</b> pricing experiments and expansion revenue. <b>Level 5, scaling the org:</b> hiring and multi-product expansion, with the standing risk that process kills the user proximity that created PMF in the first place. The recurring metrics are activation, week-four retention, net revenue retention and time to value — and the recurring warning is that aggregate growth masks cohort decay.</p>
+
+<div class="chart-box">
+<h4>The five levels — and the wrong game at each</h4>
+<table class="data">
+<tr><th>Level</th><th>The job</th><th>How teams die here</th></tr>
+<tr><td>1 · Wanted</td><td>Find users who would be very disappointed without it</td><td>Building for compliments instead of disappointment</td></tr>
+<tr><td>2 · Retained</td><td>Flatten the cohort curve above zero</td><td>Buying growth on top of a leaking bucket</td></tr>
+<tr><td>3 · Repeatable</td><td>One channel that predictably brings the right users</td><td>Paid spend before founder-led motion works</td></tr>
+<tr><td>4 · Monetised</td><td>Price and expand without breaking retention</td><td>Revenue that costs the users who created it</td></tr>
+<tr><td>5 · Scaled</td><td>Hire and expand the product suite</td><td>Process that kills user proximity</td></tr>
+</table>
+<figcaption>After James Hawkins, "The Product-Market Fit Game" (June 2023, republished December 2026).</figcaption>
+</div>
+
+<div class="stat-strip">
+<div class="stat"><div class="num">3y 10m</div><div class="lbl">$1M → $50M ARR</div></div>
+<div class="stat"><div class="num">7 months</div><div class="lbl">$50M → $100M ARR</div></div>
+<div class="stat"><div class="num">15,000+</div><div class="lbl">Paying customers</div></div>
+<div class="stat"><div class="num">500,000+</div><div class="lbl">Free teams</div></div>
+</div>
+
+<div class="pullquote">"Retention is the score; growth is just how loudly you announce it."<span class="attr">James Hawkins, PostHog</span></div>
+
+<div class="takeaway"><b>For PaisaRadar and the ASP</b>The level discipline cuts both ways. PaisaRadar is at Level 1–2 thinking — is the November dashboard something a defined user would miss? — and should not borrow Level 5 anxieties. For your ASP interviews, the five levels are a diagnostic grid: ask each team which level they believe they are on, then check their retention curve. The gap between the two answers is your research finding.</div>
+
+<hr class="sep"/>
+<div class="sec-label">From Your Saves · Founder Notes</div>
+<h2 class="headline"><a href="https://x.com/brian_armstrong/status/2134411471450779679">Three Ways to Find a Startup Idea</a></h2>
+<div class="byline">From Brian Armstrong, Coinbase · 20 December 2026</div>
+<p class="lede">Brian Armstrong was asked how to come up with startup ideas, and answered with a taxonomy worth keeping. There are, he says, generally three approaches — and which one suits you depends on the person.</p>
+<p><b>Elon Musk's approach</b> is top-down: start with a big change you want to see in the world — becoming multiplanetary, shifting to a post-fossil-fuel economy — and work backwards from the technology needed. Musk's genius, in Armstrong's telling, was seeing that the path to Mars was simply a cheaper, reusable rocket, and that cheaper batteries were the path to electric cars; then he assembled teams to build them. The strength is a powerful initial vision, like an early investor thesis. The weakness is that the idea may not survive contact with reality. <b>Paul Graham's approach</b> is bottom-up: live in the future and look for gaps. Surround yourself with cutting-edge technology, notice what is missing or annoying, build that. Armstrong has used this himself — building bitcoin products while living in the future of a world run on crypto. <b>The idea maze</b> starts with one small idea, then navigates a decision tree of opportunities to find its most valuable version; his example is builders who noticed consumers wanted better AI tooling and grew products like Granola into broader platforms.</p>
+<p>Armstrong's own preference is Graham's. He keeps a notepad of things he wishes existed, and closes with advice so plain it is easy to skip: start writing down ideas, and you will be surprised what you come up with. Read against the PostHog essay above, the taxonomy sharpens: Musk's approach is a bet you place before Level 1; Graham's is how you find Level 1; the idea maze is how Levels 3 to 5 unfold. Most founders fail by running a Musk narrative on a Graham discovery — or by refusing to enter the maze once the first idea works.</p>
+
+<hr class="sep"/>
+<div class="sec-label">From Your Saves · Farewell Notes</div>
+<h2 class="headline"><a href="https://x.com/spakhm/status/2133596685154549993">Slava's Last Month at Microsoft</a></h2>
+<div class="byline">From Slava Akhmechet · 17 December 2026</div>
+<p class="lede">Slava Akhmechet — a writer your saves return to again and again — is leaving Microsoft, and marked it with nine numbered reflections on what the transformation looks like from inside. It is the best primary source in this week's pile.</p>
+<p>The scale note deserves its own chart. The 1906–1914 Anglo-German Dreadnought race — the defining arms race of its era — cost Britain about 2% of GDP, roughly $85 billion in today's money, Germany about half that: some $130 billion combined. Microsoft alone is spending $170 billion in capex in 2026, and more in 2027. The investment is, in his word, fractal: AI teams, Copilot, CoreAI, datacentres, chips — bets at every level of the stack. Veterans tell him this transformation is bigger than the internet and cloud transitions combined.</p>
+
+<div class="chart-box">
+<h4>Arms races, priced</h4>
+<svg viewBox="0 0 720 200" width="100%" role="img" aria-label="Bar chart comparing Dreadnought race cost to Microsoft capex">
+<rect x="0" y="0" width="720" height="200" fill="#fff"/>
+<g font-family="Arial" font-size="13" fill="#1a1a1a">
+<text x="10" y="52">Dreadnought race, Britain (1906–14)</text><rect x="300" y="40" width="170" height="16" fill="#b9b2a0"/><text x="478" y="53">~$85bn</text>
+<text x="10" y="82">Dreadnought race, both sides</text><rect x="300" y="70" width="260" height="16" fill="#7a7565"/><text x="568" y="83">~$130bn</text>
+<text x="10" y="112" font-weight="bold">Microsoft capex, 2026 alone</text><rect x="300" y="100" width="340" height="16" fill="#a31621"/><text x="648" y="113" font-weight="bold">$170bn</text>
+</g>
+<text x="10" y="156" font-family="Arial" font-size="12" fill="#6b675c">One company, one year, outspending the defining naval arms race of the twentieth century.</text>
+<text x="10" y="178" font-family="Arial" font-size="12" fill="#6b675c">Figures as cited by Akhmechet in his farewell notes.</text>
+</svg>
+</div>
+
+<p>The operational notes are the valuable part. AI has completely reshaped security work: his group spends 10–15% of its time on AI vulnerabilities, roughly a third of his last six months went to security work overall, and he expects that share could reach 50–90% in 2027. People adapt to AI at normally distributed rates — a few sprint, a few lag, most cluster in the middle. The process is messy, full of experimentation and abandonware, but the tooling keeps improving; Copilot went from unusable six months ago to something he uses constantly. Progress runs fast, then slow, then fast again. He is long Microsoft stock and believes in a "post-singularity Microsoft" — three quarters of the planet runs its software. He thanks his colleagues for teaching him reliability and scale, plans a week or two off, then CS336. A man leaving a company while long its stock and enrolling in a machine-learning course is a man whose farewell notes you can trust.</p>
+
+<hr class="sep"/>
+<div class="sec-label">From Your Saves · Learning</div>
+<h2 class="headline"><a href="https://x.com/deedydas/status/2133234052027342865">Learn by Answering, Not by Reading</a></h2>
+<div class="byline">From Deedy Das &amp; Dwarkesh Patel · 16–19 December 2026</div>
+<p class="lede">Deedy Das has a verdict on AI-assisted learning: the best way to use AI to learn is Jane Street's Socratic Tutor skill. Instead of learning by reading large blobs of text, you learn by answering — slowly upping your knowledge from what you already know. He has been using it four hours a week and rates it aeons better than 99% of teachers.</p>
+<p>The mechanism is the oldest one in education, finally automated. A Socratic tutor does not lecture; it asks the next question at the edge of your understanding, and your answer — right or wrong — tells it where the edge actually is. Reading is passive and feels like learning; answering is effortful and is learning. The skill format matters too: this is a packaged, reusable instruction set for an agent, the same pattern as the skills Angie Jones describes in today's Substack section. Jane Street, a trading firm famous for hiring people who reason well under pressure, has effectively published its pedagogy.</p>
+<p>Dwarkesh Patel's save supplies the honest counterweight — two contradictory thoughts he is holding at the same time. One: AIs suck at writing. Two: nearly every single thing he reads is much clearer and easier to understand when he asks an LLM to explain it to him instead. Both can be true, and the Socratic tutor explains why: the model's gift is not producing text but meeting a mind at its level — explanation as dialogue, not as document. His other save quotes Gwern: if all the AIs do is accelerate science, then the AIs may simply be equivalent to humanity just starting science earlier and doing it faster. Even the deflationary version of the future is a civilisational head start.</p>
+<div class="takeaway"><b>Your move</b>You have an ASP to write and a TensorTonic path waiting. Four hours a week of being questioned beats forty of being lectured. Install the Socratic Tutor skill, point it at your weakest ASP topic, and let it find the edge of what you know. That edge is where your fieldwork questions come from.</div>
+
+<hr class="sep"/>
+<div class="sec-label">From the Substacks · Latent Space</div>
+<h2 class="headline"><a href="https://latent.space/p/databricks-unity-ontology/">The Model Stopped Being the Product</a></h2>
+<div class="byline">From Latent Space · The Battle for the Context Layer · 18 December 2026</div>
+<p class="lede">Databricks has open-sourced Unity Ontology, a governed, self-updating map of how a business's data, people and topics relate — and in doing so named the layer where enterprise AI will be won. Frontier models are becoming interchangeable; what does not swap is everything a model needs to know about your company. CTO Matei Zaharia: context layers are increasingly the bottleneck for enterprise AI. Databricks would rather own that layer than win the agent.</p>
+<p>The mechanism is OntoRank — PageRank for organisational knowledge. Information is ranked by how much it is referenced and used, weighted by organisational context: knowledge from senior people carries authority by position. Around it sit an Ontology Manager control plane, an MCP server and APIs, so any vendor's agent can plug in. The proof offered is Genie, Databricks' own agent: product lead Ken Wong describes a daily "vibe check" correlating product-usage data with Slack conversations, drafting outreach on hot topics — after three months, Genie "has a much more complete view of the business than I do." The money agrees: $4 billion raised at a $236 billion valuation, past an $8 billion revenue run-rate growing 70% year on year, earmarked for Genie and Unity Ontology. Your support agent at ET Money cut tickets from 19,000 to 9,000 a month for the same reason — the context around the model was engineered. Unity Ontology is that instinct, productised. Interrogate every agent product at this layer first: where does its context live, who governs it, and can a rival agent read the same map? If the answer is "in the prompt", it has no moat.</p>
+
+<hr class="sep"/>
+<div class="sec-label">From the Substacks · The Pragmatic Engineer</div>
+<h2 class="headline"><a href="https://newsletter.pragmaticengineer.com/p/building-ai-agents-with-angie-jones">Ninety-Five Percent Adoption, Zero Extra Speed</a></h2>
+<div class="byline">From The Pragmatic Engineer · Building AI agents with Angie Jones · 16 December 2026</div>
+<p class="lede">At Block, roughly 95% of some 3,500 engineers used AI tools — and shipping speed did not move, because the usage was autocomplete and chat: assistance, not delegation. Angie Jones's lesson is today's lead story with the engineering exposed: stop treating agents as black boxes and learn to build them.</p>
+<p>The primitives an engineer controls: the <b>loop</b> (deterministic code that sends input, tools and context to the model, executes tool calls, feeds results back, repeats); the <b>model</b> (a stateless judgement component); the <b>tools</b> (CLIs and MCP servers); and <b>context plus memory</b>. Tools act, skills describe a preferred process, AGENTS.md is repo-scoped onboarding. Reliability is engineered around the model — Block's Goose pairs unit tests with evals and was red-teamed by its own security team. Jones became a top-five Goose contributor without learning Rust, leaning on agents for syntax while supplying the judgement. Her maturity ladder runs from Level 0 (not using it) through autocomplete and chat to Level 4 (delegating whole work) and Level 5 (the agent picks its own work). Block sat at Levels 1–2 with 95% "adoption". The ladder measures delegation, not logins — which is Kunal Shah's one-liner, operationalised. Her prescription: pick a framework, build a non-coding agent from the primitives up, wrap it in tests plus evals.</p>
+
+<hr class="sep"/>
+<div class="sec-label">From the Substacks · Interconnects</div>
+<h2 class="headline"><a href="https://www.interconnects.ai/p/anthropics-guardrails-against-open">The Guardrails That Guard the Wrong Thing</a></h2>
+<div class="byline">From Interconnects · Nathan Lambert · 19 December 2026</div>
+<p class="lede">Anthropic will block Claude from helping with LLM pretraining research — data, tokenisers, architectures, optimisers, scaling — starting with its next Opus model. Nathan Lambert argues the policy will increase AI risk: a safety posture built on "only we can be trusted to build and understand AI" replaces open, collective scrutiny with one lab's control.</p>
+<p>The mechanics: since Fable 5.2, targeted training changes have already slowed public models' improvement at LLM research, aiming to cap them near Opus 5.5; the new blocks are visible with fallback to an earlier model, flagging admittedly imperfect; internal research models carry no limits. Anthropic's rationale centres on "compute multipliers" — ideas that spread easily and cannot be recalled. Lambert's counter is empirical: ten to twenty labs sit within a year of the frontier, making containment implausible; frontier models are compositions of many small public ideas; trust in Claude for ML work was already degrading through silent rollbacks and bans; and the labs' own security has been poor. His closing line: any safety posture that relies on explicit control is bound to fail. For builders, strip away the geopolitics and it is vendor risk — capability can be capped by domain in public models while full power stays internal. The hedges: multi-model routing, evals that detect silent degradation, open models as a strategic reserve. Yesterday's edition said the agent must prove its work; today's addendum is that the model underneath must be watched while it does.</p>
+
+<hr class="sep"/>
+<div class="sec-label">From Your Saves · The Videos, Transcribed</div>
+<h2 class="headline"><a href="https://x.com/GoogleAIStudio/status/2133291717407494608">The Machine That Interrupts You Back</a></h2>
+<div class="byline">From Google AI Studio · Gemini Live Duplex 1 · 17 December 2026 · video transcribed in full</div>
+<p class="lede">Google's Gemini Live Duplex 1 demo is built around a single capability: interruption. A man asks Gemini to cut in when he sounds too technical; mid-sentence — "a native, full duplex, multi-modal architecture…" — it does: "Right there. Way too much jargon," and rewrites him as "it handles seeing, hearing and speaking all in one go." That is the whole pitch in eight seconds. Conversation is not turn-taking; it is overlap, timing and nerve.</p>
+<p>The rest of the film (2:23, transcribed in full) runs three interleaved demos: a hot-dog-is-a-sandwich argument across several people, ending with Gemini holding its ground — "its own category, like a taco… 100% sticking to my guns"; camera-based help that guesses whiteboard Pictionary drawings (an apple with an arrow: gravity) and judges holiday-party outfits in real time, mocking a ski jacket and a propeller hat before concluding "just stick with the blazer." Gemini Live 1, the production sibling, covers 70-plus languages. Latent Space priced the race this week: an hour of live conversation now costs between $1.41 and $8.12 depending on the model — below minimum-wage territory, which turns voice agents from demos into line items.</p>
+
+<div class="chart-box">
+<h4>Cost per hour of live conversation</h4>
+<div class="bar-row"><span class="bl">Gemini Live Duplex 1 (Med)</span><div class="bar grey" style="width:325px"></div><span class="bv">$8.12</span></div>
+<div class="bar-row"><span class="bl">GPT-Live-1.2 (Astra High)</span><div class="bar" style="width:300px"></div><span class="bv">$7.50</span></div>
+<div class="bar-row"><span class="bl">Gemini 4 Live (High)</span><div class="bar alt" style="width:166px"></div><span class="bv">$4.15</span></div>
+<div class="bar-row"><span class="bl">Gemini Live 1 (High)</span><div class="bar alt" style="width:144px"></div><span class="bv">$3.59</span></div>
+<div class="bar-row"><span class="bl">Meta Muse Realtime Voice</span><div class="bar grey" style="width:56px"></div><span class="bv">$1.41</span></div>
+<figcaption>Latent Space AI News, 18 December 2026. Gemini 4 Live reports 0.39s to first audio; Live Duplex 1 debuted at #1 on the Artificial Analysis Speech-to-Speech Index (90.9).</figcaption>
+</div>
+
+<div class="brief">
+<h3 class="headline"><a href="https://x.com/ChatGPT/status/2134039032632135764">The Ad That Admits It Was Made by the Product</a></h3>
+<div class="byline">From ChatGPT · ChatGPT for Marketing plugin · 19 December 2026 · video examined frame by frame</div>
+<p>OpenAI's marketing-plugin launch film is nearly silent — transcription finds no narration, because the story is told in typed prompts on screen. A small team asks ChatGPT to help make a launch film, scales back to "just help me write a great email", and the Marketing connector surfaces the insight: teams scale back big ideas to fit the time, budget and people they have. They realise they just did exactly that. "Let's make the dang film." A Notion brief ("Show what a small team can make"; campaign line: "Market beyond your means"), Canva billboards, a Runway-generated anthem they reject — "Err no, what if we showed how we made this video?" — and the revised cut is the screen recording itself, ending with an ActiveCampaign email ready to send. Connectors demonstrated: Slack, Notion, Canva, Runway, ActiveCampaign. The film is the proof of work, storyboard logic applied to advertising.</p>
+</div>
+
+<div class="brief">
+<h3 class="headline"><a href="https://x.com/TrungTPhan/status/2134471845542023216">Ninety-Five Percent Fewer Droplets</a></h3>
+<div class="byline">From Trung Phan · AI fluid-simulation design tests · 20 December 2026 · video transcribed in full</div>
+<p>The most rigorous engineering in this week's pile concerns urinals. An Astra-labelled simulation fires the same stream (2.84 m/s) at six bowl designs and counts droplets past the rim: flat wall 103, shallow dish 153, deep trough 16. Curving the back wall cuts the count to 10; adding 51mm ribs leaves 2. Across 120 paired simulations varying speed, height and aim, totals fall from 14,561 to 663 — 95.45% fewer droplets, the AI design winning 105 of 120 pairs. Final shot: zero trouser hits. "Bone dry." Small print, to its credit: model estimates, no physical prototype tests. It is a silly subject treated with deadly seriousness, which is exactly how simulation-driven design should look — and a neat parable for evals: define the metric (droplets past the rim), run the pairs, publish the small print.</p>
+</div>
+
+<div class="brief">
+<h3 class="headline"><a href="https://x.com/lexx_aura/status/2134374828219973827">Saitama Meets Nobita, in Japanese</a></h3>
+<div class="byline">From lexx_aura · Kling 4.5 Preview · 19 December 2026 · video transcribed in full</div>
+<p>You saved a wave of Kling 4.5 anime crossovers this week; this is the one transcribed today, and it has real dialogue. Nobita, wearing red boxing gloves, asks Doraemon whether they really let him fight anyone on equal terms. "Of course! No matter how strong the opponent!" Saitama overhears — "Did you just say, no matter how strong?" — and Doraemon opens the Anywhere Door to move the bout to empty space before anything breaks. The fight escalates through a rocky alien landscape into open space, punches shattering asteroids, while Orochimaru watches through a crystal ball, having planted a curse mark on Saitama while he was distracted. It ends on a lone drink cup in a puddle. A year ago this was a studio's work; now it is a preview feature with burned-in subtitles. The remaining Kling clips in your saves are carried over for transcription rather than covered from captions — they will get their hearing.</p>
+</div>
+
+<hr class="sep"/>
+<div class="sec-label">Briefs · The Week in Short</div>
+
+<div class="brief">
+<h3 class="headline"><a href="https://x.com/AkshayNarisetti/status/2134311188846838230">1.5 to the Power of 12</a></h3>
+<div class="byline">From Akshay Narisetti · 19 December 2026</div>
+<p>When Akshay Narisetti met Paul Graham, Graham told him: grow 50% month on month for twelve months and you will be at $130M revenue — then made him open the calculator and compute 1.5^12. The saved screenshot shows the answer: 129.746. At the time it seemed like a very large number. He was smiling at the calculator history today. Compounding is the only magic trick that works on founders and portfolios alike; the calculator is the wand.</p>
+</div>
+
+<div class="brief">
+<h3 class="headline"><a href="https://x.com/GergelyOrosz/status/2134042302557352029">Five Years Old, Seventh Most Valuable</a></h3>
+<div class="byline">From Gergely Orosz · 19 December 2026</div>
+<p>Orosz's saved table ranks the world's most valuable companies: Apple $4.908T, Alphabet $3.425T, NVIDIA $3.389T, Microsoft $3.357T, Amazon $2.858T, SpaceX $2.091T — and seventh, Anthropic at $2.072T, up 12.78% on the day. A five-year-old company founded in 2021, ahead of Broadcom and TSMC. His caption asks to be reminded who predicted this company would go to zero with a business model that could not possibly work. The market has filed its answer.</p>
+</div>
+
+<div class="brief">
+<h3 class="headline"><a href="https://x.com/m0xt_/status/2133265277332992111">The Crowd Sells Uber; the Numbers Don't</a></h3>
+<div class="byline">From m0xt_ · 16 December 2026 · for the stock book</div>
+<p>Uber is down ten days in a row, its longest losing streak on record, about 43% below its all-time closing high. The crowd sees robotaxis and sells; m0xt_ is adding. His case: 215M monthly active users, roughly 16B trips a year, and robotaxi economics where vehicle hardware is a mid-$30k cost but over 90% of cost per mile sits outside hardware — operations, cleaning, support, insurance, fleet management — exactly where Uber's marketplace already lives. Q3 gross bookings $59.8B, up 20% year on year for the fifth straight quarter; adjusted operating income $2.3B, up 38%; record trailing free cash flow of $10.4B; mobility margin a record 8.0% of bookings. In mature autonomous-vehicle markets, rideshare grew 7 percentage points faster than elsewhere — AVs expand the market. Average analyst target sits about 73% above the price. Not a Strategy 1 candidate — it is falling, not making highs — but a clean contrarian file for the watchlist, and a reminder that the best businesses in an AI transition may be the marketplaces that absorb the robots rather than the robots themselves.</p>
+</div>
+
+<div class="brief">
+<h3 class="headline"><a href="https://x.com/shreyas/status/2133971258866012601">The Petty One-Upmanship of Tier-1 Tech</a></h3>
+<div class="byline">From Shreyas Doshi · 18 December 2026</div>
+<p>"A frustrating &amp; hilarious part of working at a tier 1 tech company is the petty one-upmanship that shows up in every interaction, at every level. While almost everyone says they want to 'make an impact', what they want even more is to feel smart and be viewed as very intelligent." Pair it with Kavin Shah's save from the same week: the value of being the smartest person in the room is rapidly approaching zero; agency, charisma, stamina and taste are soon going to be the only things that really matter. When intelligence gets cheap, status games are the last scarcity — and the first thing to design out of a team.</p>
+</div>
+
+<div class="brief">
+<h3 class="headline"><a href="https://x.com/eladgil/status/2134002235613085986">Downtime = Creative Time</a></h3>
+<div class="byline">From Elad Gil · 19 December 2026</div>
+<p>Four words, quoting Tobi Lütke: downtime equals creative time. Set it beside Shikhar's save — a full year of working out every day, a 366-day streak, December at 95% with the month unfinished. One is about what rest makes possible; the other is about what repetition makes inevitable. "I would usually struggle to keep a habit going for more than a few weeks, so this was great training for the mind to just stick to the process amid all the distractions." The streak and the downtime are the same discipline viewed from opposite ends: protect the process, and the process protects you.</p>
+</div>
+
+<div class="brief">
+<h3 class="headline"><a href="https://x.com/abhishricore/status/2133234052027342865">Features, Not Companies</a></h3>
+<div class="byline">From abhishricore, Deepak Abbot &amp; Farza · 16–18 December 2026</div>
+<p>Three saves, one argument about what survives. abhishricore: most AI startups will fail because they are building features, not companies — a feature is something a platform can add in a sprint; a company is something that compounds. Deepak Abbot, on the AI bubble debate: the question is not whether AI is transformative — it is — but whether today's valuations will deliver returns for the capital being deployed; history has views on that. Farza, five years into building in public: the hardest part is not building the product, it is building the distribution. Code is cheap; attention is expensive. Features get absorbed, valuations get tested, distribution compounds. Choose accordingly.</p>
+</div>
+
+<div class="brief">
+<h3 class="headline"><a href="https://x.com/Nithin0dha/status/2133971258866012601">Put the Customer at the Heart, Revenue Be Damned</a></h3>
+<div class="byline">From Nithin Kamath · 18 December 2026</div>
+<p>Nithin Kamath quoted an essay on Stripe and the APIs of the future, and pulled out the line that matched Zerodha's own doctrine: put the customers at the heart of everything we do, regardless of whether we gain or lose revenue. The quoted screenshot carries John Collison arguing against getting "too MBA-brained" about new products, and for solving one customer problem for years. It is the PostHog lesson in Indian dress — retention before growth, one problem solved properly before the suite expands.</p>
+</div>
+
+<div class="brief">
+<h3 class="headline"><a href="https://x.com/rajvishah30/status/2134205569187934311">The Internet Before the Slop</a></h3>
+<div class="byline">From Rajvi Shah · 19 December 2026</div>
+<p>A Reddit rabbithole produced four websites "made before AI slop took over", each opened for this edition. <b>didtheyghostyou.com</b> — an anonymous public record of companies that ghost job candidates after interviews, with leaderboards of worst offenders. <b>radio.garden</b> — rotate a globe, click a green dot, hear live radio from anywhere on Earth. <b>mapcrunch.com</b> (her favourite) — one click drops you into a random Street View location anywhere in the world. <b>PointlessSites.com</b> — a directory of useless fun websites running since 2002. None of them has a funnel. All of them still work. There is a product lesson in that, and it is not nostalgia: small, single-purpose, finished things age better than platforms.</p>
+</div>
+
+<div class="brief">
+<h3 class="headline"><a href="https://x.com/sunnkssdseraph/status/2133863426502045999">The Caretaker's Trap</a></h3>
+<div class="byline">From sunnkssdseraph &amp; samidhas · 18 December 2026</div>
+<p>"When a person grows up feeling unseen, they learn to love by overgiving. They pour into everyone else, hoping that one day someone will finally pour back into them. So they become the caretaker, the fixer, the one who shows up even when no one shows up for them." The post reflects on unreciprocated care and learning to receive. Beside it, samidhas on the phrase "the new normal": it now feels almost offensive — the world did not end; the world did something stranger, which was continue. Two saves about adaptation: one personal, one civilisational. Both argue that what feels like character is often just an old survival strategy that outlived the emergency.</p>
+</div>
+
+<div class="brief">
+<h3 class="headline"><a href="https://x.com/boztank/status/2133291717407494608">Your Assistant, Launching in India</a></h3>
+<div class="byline">From Andrew Bosworth, David Amal, Yukta &amp; Shunyam Gupta · 16–18 December 2026</div>
+<p>A small meta-cluster in your saves: Muse's India launch. Andrew Bosworth writes that Meta spent a decade on what comes after the phone — 100 glasses styles, a breakthrough VR device — but the most important thing it built this year was Muse. David Amal notes Muse in India can order food, fill the grocery cart, book the table, pick movie seats and sort travel plans. Yukta, whose post apparently inspired the launch creative, reacts: "mom look! I inspired muse India launch." Shunyam Gupta calls the launch video a GTM to be studied. This paper declines to review its own publisher — but notes, for the record, that the delegation thesis above is also the product thesis of the assistant writing this sentence.</p>
+</div>
+
+<div class="brief">
+<h3 class="headline"><a href="https://www.lennysnewsletter.com/p/how-i-ai-gpt-63-astra-review-how">The Overnight Engineer, in Brief</a></h3>
+<div class="byline">From Lenny's Newsletter · How I AI · 14 December 2026</div>
+<p>Claire Vo gave GPT-6.3 Astra's Persistent Mode seventy-two hours and removed nearly 250,000 lines of prototyping debt; one overnight run fielded 70 subagents that cut 117,000 lines, added 64,000 and kept 8,000 tests passing. Her verdict: an exceptional engineer and a poor product strategist — trusted to execute a spec, not to decide what to build. Metaview's Nick Mayhew supplies the mirror: under 20% to nearly 90% weekly AI adoption in under a year, non-engineers building a live analytics warehouse with Claude Code and MCP, an internal Slack agent merging 1,600-plus PRs. His line belongs above every AI budget: the useful metric is not how many people have an AI licence, but what they do with it.</p>
+</div>
+
+<div class="brief">
+<h3 class="headline"><a href="https://contraptions.venkateshrao.com/p/a-most-gooey-monstrous-year">First Goo, Then Monstrous</a></h3>
+<div class="byline">From Contraptions · Venkatesh Rao · 19 December 2026</div>
+<p>Rao's year-end thesis: the big story of AI in 2026 was how humans are changing in response to it — reconstituting themselves through destruction and creation, first becoming goo, then becoming monstrous. His two tentpoles are now AI plus protocols, with physical intelligence a third pillar in 2027; he did more building than writing this year, including 500-plus posts on a new "blyg". His closing line is this edition's epitaph for the year: "2027 is going to be One of Those Years."</p>
+</div>
+
+<div class="brief">
+<h3 class="headline"><a href="https://substack.com/@theloggicalinvestor/note/c-408210497">Tega's Real Story Is the Integration</a></h3>
+<div class="byline">From The Loggical Investor · 9 December 2026 · for the stock book</div>
+<p>Tega Industries received Indian Patent No. 613139 for a pyramid lining insert for mill drums. The Loggical Investor's point: the patent is not the thesis, the Molycop integration is. Tega completed the acquisition on 1 June 2026, pairing its mill liners with Molycop's grinding media in the same circuit. Value runs through cross-selling (a trial order from an existing liner customer is in motion), roughly $20 million of targeted cost optimisation over two to two-and-a-half years, and deleveraging toward debt-to-EBITDA of 3–3.5x. A tracking position, scaled only as milestones become visible — "definitely not a 2–4 quarter story." Judge transformational acquisitions on synergy capture and balance-sheet repair, governance evidence first: your Alufluoride rule, applied to someone else's stock.</p>
+</div>
+
+<div class="brief">
+<h3 class="headline"><a href="https://x.com/kavinbm/status/2132108732243030212">Kavin Got Married</a></h3>
+<div class="byline">From Kavin Bharti Mittal &amp; friends · 17 December 2026</div>
+<p>Four of your saves are one piece of news: Kavin Bharti Mittal married Samrah Mobeen. His post is simple — "I got married yesterday. To the most incredible woman I know." — and the congratulations rolled in from people who learned from working with him. The Hike founder's own save of the week was a quote about marriage itself: men need a reason to get married; women feel they are supposed to; the difference is subtle but important. This paper wishes them well and moves on, as is its custom with other people's happiness.</p>
+</div>
+
+<div class="footer-note">The Unread Pile · Edition 87 · Sunday, 20 December 2026 · Sources read in full, videos transcribed, and linked throughout. Audio briefing embedded above.</div>
+</div>
+</body>
+</html>
