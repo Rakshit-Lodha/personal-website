@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"/>
+<title>The Unread Pile — Edition 88 — Ideas Are Plentiful. Judgement Is Scarce.</title>
+<style>
+  :root { --ink:#1a1a1a; --paper:#faf8f2; --red:#a31621; --rule:#d8d2c4; --muted:#6b675c; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family: Georgia, 'Times New Roman', serif; background:var(--paper); color:var(--ink); line-height:1.62; }
+  .page { max-width:1080px; margin:0 auto; padding:0 28px 60px; }
+  .masthead { text-align:center; border-bottom:4px double var(--ink); padding:34px 0 18px; }
+  .masthead .kicker { font-family:Arial,Helvetica,sans-serif; font-size:12px; letter-spacing:5px; text-transform:uppercase; color:var(--muted); }
+  .masthead h1 { font-size:64px; font-weight:900; letter-spacing:-1px; margin:8px 0 4px; }
+  .masthead .tagline { font-style:italic; color:var(--muted); font-size:17px; }
+  .dateline { display:flex; justify-content:space-between; font-family:Arial,Helvetica,sans-serif; font-size:12.5px; color:var(--muted); border-bottom:1px solid var(--ink); padding:9px 2px; text-transform:uppercase; letter-spacing:1px; }
+  .honest { background:#fdf3e3; border:1px solid #e5d3a8; padding:14px 18px; margin:18px 0 6px; font-size:15px; }
+  .sec-label { font-family:Arial,Helvetica,sans-serif; font-size:11px; letter-spacing:3px; text-transform:uppercase; color:var(--red); border-bottom:2px solid var(--red); padding-bottom:6px; margin:26px 0 14px; font-weight:bold; }
+  h2.headline { font-size:34px; line-height:1.15; font-weight:800; margin:6px 0 8px; }
+  h2.headline a, h3.headline a { color:inherit; text-decoration:none; }
+  h2.headline a:hover, h3.headline a:hover { color:var(--red); }
+  h3.headline { font-size:24px; line-height:1.25; font-weight:800; margin:4px 0 6px; }
+  .byline { font-family:Arial,Helvetica,sans-serif; font-size:12px; color:var(--muted); text-transform:uppercase; letter-spacing:1px; margin-bottom:10px; }
+  p { margin-bottom:13px; font-size:16.5px; }
+  .lede { font-size:18.5px; }
+  .lede::first-letter { font-size:52px; float:left; line-height:0.85; padding:4px 8px 0 0; font-weight:900; color:var(--red); }
+  .pullquote { border-top:3px solid var(--red); border-bottom:3px solid var(--red); margin:20px 0; padding:14px 6px; font-size:23px; line-height:1.35; font-style:italic; font-weight:bold; text-align:center; color:#2b2b2b; }
+  .pullquote .attr { display:block; margin-top:8px; font-size:12px; font-style:normal; font-family:Arial,Helvetica,sans-serif; letter-spacing:2px; text-transform:uppercase; color:var(--muted); font-weight:normal; }
+  .stat-strip { display:grid; grid-template-columns:repeat(4,1fr); border:2px solid var(--ink); margin:20px 0 6px; background:#fff; }
+  .stat { padding:14px 10px; text-align:center; border-right:1px solid var(--rule); }
+  .stat:last-child { border-right:none; }
+  .stat .num { font-size:28px; font-weight:900; color:var(--red); font-family:Arial,Helvetica,sans-serif; }
+  .stat .lbl { font-size:11px; font-family:Arial,Helvetica,sans-serif; text-transform:uppercase; letter-spacing:1px; color:var(--muted); }
+  .chart-box { border:1px solid var(--rule); background:#fff; padding:16px; margin:18px 0; }
+  .chart-box h4 { font-family:Arial,Helvetica,sans-serif; font-size:12px; letter-spacing:2px; text-transform:uppercase; color:var(--muted); margin-bottom:10px; }
+  .chart-box figcaption { font-size:12.5px; color:var(--muted); margin-top:8px; font-family:Arial,Helvetica,sans-serif; }
+  .flow { display:flex; align-items:stretch; gap:0; margin:16px 0; font-family:Arial,Helvetica,sans-serif; }
+  .flow .step { flex:1; background:#fff; border:1.5px solid var(--ink); padding:12px 10px; font-size:13.5px; line-height:1.45; }
+  .flow .step b { display:block; font-size:12px; letter-spacing:1px; text-transform:uppercase; color:var(--red); margin-bottom:4px; }
+  .flow .arrow { align-self:center; font-size:22px; padding:0 6px; color:var(--red); font-weight:900; }
+  .takeaway { background:#fdf3e3; border-left:5px solid var(--red); padding:14px 18px; margin:18px 0; font-size:16px; }
+  .takeaway b { display:block; font-family:Arial,Helvetica,sans-serif; font-size:12px; letter-spacing:2px; text-transform:uppercase; color:var(--red); margin-bottom:6px; }
+  hr.sep { border:none; border-top:1px solid var(--rule); margin:28px 0 4px; }
+  table.data { width:100%; border-collapse:collapse; font-size:14.5px; }
+  table.data th { font-family:Arial,Helvetica,sans-serif; font-size:11px; letter-spacing:1px; text-transform:uppercase; text-align:left; border-bottom:2px solid var(--ink); padding:8px 6px; }
+  table.data td { border-bottom:1px solid var(--rule); padding:8px 6px; vertical-align:top; }
+  .brief { border-top:1px solid var(--rule); padding:14px 0 4px; }
+  .brief p { font-size:15.5px; }
+  .footer-note { margin-top:34px; border-top:4px double var(--ink); padding-top:14px; font-size:14px; color:var(--muted); font-style:italic; text-align:center; }
+  .bar-row { display:flex; align-items:center; gap:10px; font-family:Arial,Helvetica,sans-serif; font-size:13px; margin:6px 0; }
+  .bar-row .bl { width:230px; text-align:right; }
+  .bar-row .bv { font-weight:bold; }
+  .bar { height:16px; background:var(--red); }
+  .bar.alt { background:#2b5ea7; }
+  .bar.grey { background:#b9b2a2; }
+</style>
+</head>
+<body>
+<div class="page">
+<div class="masthead">
+<div class="kicker">The Daily Paper From Your Own Saves</div>
+<h1>The Unread Pile</h1>
+<div class="tagline">Everything you saved, read properly — so you don't have to pretend you will.</div>
+</div>
+<div class="dateline"><span>Edition 88</span><span>Monday, 21 December 2026</span><span>Built from your saves &amp; the Substacks</span></div>
+
+<div class="honest"><b>An honest note before the news.</b> X stayed reachable for a second morning, so this edition is built from eighteen new saves since yesterday's watermark, plus the carried-over items that finally resolved: the Ramp article read in full, the Hades image read, and the correct URLs found for the Vedant Lamba Nike video and Lightspeed's OYO post (yesterday's browser-reported IDs belonged to other people's posts). Every video below was downloaded and transcribed before it was written about. Two carried-over items could not be found despite profile and search checks — a David Senra Bezos video and a Wall St Engine chart post — and stay unmarked rather than invented. Three Substacks were read in full.</div>
+
+<div class="sec-label">Lead Story · From Your Saves</div>
+<h2 class="headline"><a href="https://x.com/DarioAmodei/status/2133656852638634030">Ideas Are Plentiful. Judgement Is Scarce.</a></h2>
+<div class="byline">From Dario Amodei &amp; Anthropic · 17–18 December 2026 · Article read in full at anthropic.com/conjectures</div>
+<p class="lede">Anthropic has published several hundred candidate scientific discoveries made by teams of Claude agents, and put up to $100 million on the table for human scientists to test them. Dario Amodei's framing, in the post you saved, is the sharpest sentence in this edition: AI can now generate entirely new research ideas — but a conjecture only becomes knowledge when somebody tests it. Generation just got cheap. Judgement did not.</p>
+<p>The mechanics matter. Over two months, thousands of Claude agents worked across publicly available genomics and protein-structure data, given only high-level guidance: look for anything novel, unusual or unprecedented that would change our understanding of biology or yield a new tool. The agents organised themselves — some coordinating, others brought in briefly for specialist jobs. One method, "genome gazing", hands Claude up to 64,000 letters of raw DNA and asks it to spot patterns with no specialist software; recent models can often infer a protein's structure, sometimes its function, from sequence alone. Another compares protein shapes rather than sequences; Claude built an algorithm, released open-source as VIA-align, that matches the accuracy of slow tools at nearly the speed of fast ones. A public version of the team's protein-and-DNA database, mgdb, shipped as a Claude connector the same day.</p>
+<p>The pipeline is the real story. When an agent finds a lead, other agents critique it, check novelty against the open literature, attempt to reproduce the analysis, and grade how important it would be if true. Survivors go to a forum Anthropic's scientists monitor; the back-and-forth refines a lead into a conjecture — an idea at least one scientist believes is well supported and worth testing. Serendipity survived the automation: an agent wrapping up a search for salt-gland genes in sharks noticed an overlooked gene group active in the shark's nose; an agent sent to disprove a claim about sloth antibodies stumbled on unusual antibodies in hippos.</p>
+
+<div class="chart-box">
+<h4>How a lead becomes a conjecture</h4>
+<div class="flow">
+<div class="step"><b>1 · Search</b>Thousands of agents scan public genomes &amp; proteins</div><div class="arrow">→</div>
+<div class="step"><b>2 · Critique</b>Other agents attack the lead &amp; check novelty</div><div class="arrow">→</div>
+<div class="step"><b>3 · Reproduce</b>Analysis re-run; importance graded</div><div class="arrow">→</div>
+<div class="step"><b>4 · Refine</b>Human scientists challenge &amp; sharpen</div><div class="arrow">→</div>
+<div class="step"><b>5 · Test</b>Grants fund experiments; knowledge or bin</div>
+</div>
+<figcaption>From Anthropic's Claude Conjectures announcement, read in full. Note where the scarce resource sits: steps 4 and 5.</figcaption>
+</div>
+
+<p>What is in the catalogue reads like a dare to textbook biology. Genetic codes read four, eight or even sixteen letters at a time instead of three; viruses using new DNA letters; bacteria using an unfamiliar amino acid. A previously overlooked gene active in the human brain. A form of RNA splicing in human cells that might help explain why infections sometimes trigger autoimmune disorders. Roughly sixty conjectures under "Nature's gene editors", including a new family of RNA-guided DNA-cutting enzymes Anthropic calls FRIDGE, and a mouse-gut bacterium that may rewrite part of a gene using a library of 137 stored templates. Hummingbirds may lack killer T cells. Sharks may carry hundreds or thousands of copies of an unrecognised smell-receptor gene family. Anthropic has begun testing four conjectures in its own lab and reports preliminary supporting evidence, in a preprint posted the same day.</p>
+
+<div class="stat-strip">
+<div class="stat"><div class="num">10,000s</div><div class="lbl">Candidate discoveries generated</div></div>
+<div class="stat"><div class="num">100s</div><div class="lbl">Conjectures published</div></div>
+<div class="stat"><div class="num">$100M</div><div class="lbl">Grant funding to test them</div></div>
+<div class="stat"><div class="num">64,000</div><div class="lbl">DNA letters per genome gaze</div></div>
+</div>
+
+<p>Amodei also published principles alongside: discovery should remain human-led, AI should amplify scientists' judgement rather than replace it, benefits shared broadly. Read those principles next to the Not Boring essay in today's Substacks and the tension is plain — the same week TIME crowned Amodei, the internet crowned his horse. But the structural point stands regardless of the man: when a lab's scientists say they would normally be lucky to find a handful of comparably strong ideas in a year, and agents produce tens of thousands of candidates in two months, the bottleneck of science moves from having ideas to choosing which ones deserve an experiment. That is a judgement market now.</p>
+<div class="takeaway"><b>Why it matters to you</b>This is your stock strategy wearing a lab coat: a wide, cheap scan generating candidates, then expensive gates — reproduction, novelty, importance grading, human challenge — before scarce capital (here, grant money and lab time) is committed. The transferable design is the critique step: Anthropic does not let the agent that found a lead grade it. Your scans already separate generation from gating; Conjectures suggests making the adversary explicit — a second pass whose only job is to kill the candidate.</div>
+
+<hr class="sep"/>
+<div class="sec-label">From Your Saves · India Business, Transcribed in Full</div>
+<h2 class="headline"><a href="https://x.com/vedulamba/status/2134610760215281670">The Shoes People Assume Cost ₹10,000</a></h2>
+<div class="byline">From Vedant Lamba · 20 December 2026 · Video (1:32) transcribed in full</div>
+<p class="lede">Vedant Lamba opens his video with the whole strategy in one line: tons of people assume his shoes are worth ₹10,000 when they actually cost ₹4,999. He is trying, he says, to build his own Nike in India — and the video, transcribed in full for this edition, is a precise little essay on what that phrase actually means.</p>
+<p>People give him grief for the Nike comparison, he says — why not build your own brand? His answer: "Nike" names an intangible accomplishment, the brand value built over fifty years, which has little to do with product quality, aesthetics or price. Air Force 1s are basketball shoes that people wear to dinner parties and to work because of what they say. The mechanism he is chasing is the assumed price: if content, storytelling, associations and visual language make a customer assume a product is worth more than it costs, hesitation at purchase falls away. The product stops needing to justify its price; people stop asking whether it is worth the money and start wanting to represent what it stands for.</p>
+<div class="chart-box">
+<h4>The assumed-price loop</h4>
+<div class="flow">
+<div class="step"><b>1 · Signal</b>Content, storytelling, associations, visual language</div><div class="arrow">→</div>
+<div class="step"><b>2 · Assume</b>Customer prices the shoe at ₹10,000 in their head</div><div class="arrow">→</div>
+<div class="step"><b>3 · Reveal</b>Actual price ₹4,999 — hesitation collapses</div><div class="arrow">→</div>
+<div class="step"><b>4 · Represent</b>Buyer wears the energy, not the discount</div>
+</div>
+<figcaption>From Vedant Lamba's video, transcribed in full. The gap between assumed and actual price is the brand.</figcaption>
+</div>
+<p>It is the cleanest statement in your saves this week of a principle your ASP fieldwork will keep meeting: in Indian consumer brands, the contest is rarely over the product. It is over the number in the customer's head before they see the price tag. Lamba's wager is that the gap can be manufactured with everything outside the product — and that if he does that job right, brand value compounds the way Nike's did, one assumed price at a time.</p>
+<div class="takeaway"><b>For your fieldwork</b>Ask every founder you interview: what do your customers assume your product costs before they see the price, and what did you do to put that number there? The answers will separate product companies from brand companies faster than any revenue chart.</div>
+
+<hr class="sep"/>
+<div class="sec-label">From Your Saves · The Listing Bell</div>
+<h2 class="headline"><a href="https://x.com/LightspeedIndia/status/2133859340226600965">"Why Not the World?" — OYO Rings the Bell</a></h2>
+<div class="byline">From Lightspeed India · 18 December 2026 · Post and photographs read in full</div>
+<p class="lede">Lightspeed's post — the carried-over item whose video turned out, on inspection, to be four photographs and a letter — marks PRISM's stock-exchange listing with the question Ritesh Agarwal asked when Lightspeed first met him at nineteen, running two small OYO properties in Delhi: why should I be the best in Delhi, or in India — why not the world?</p>
+<p>The numbers in the post: 43 brands, more than 25,000 hotels and 144,000 homes across more than 35 countries, with 84% of last financial year's revenue from outside India. The photographs show Agarwal ringing the BSE bell, speaking at the podium under a neon PRISM sign, and posing with the team in matching Nehru jackets in front of a "From India to the World" backdrop. You know the other side of this story from your own portfolio paperwork — the IPO closed with no allotment for you because neither application amount was ever blocked. The bell-ringing is the founder's version of Lamba's assumed price: a small-town question, compounded for a decade, until the market prices it in public.</p>
+
+<hr class="sep"/>
+<div class="sec-label">From Your Saves · The Kling Wave, Transcribed</div>
+<h2 class="headline"><a href="https://x.com/_itzRami/status/2134237704015511750">Five Great Nations, All Available for $20 a Month</a></h2>
+<div class="byline">From Rami, PogCrumbs, Melisa, Blue, Arman, Satring &amp; 钟康康 · 18–19 December 2026 · Nine videos transcribed</div>
+<p class="lede">The carried-over Kling 4.5 wave finally got its transcription pass, and the best of it is not a fight scene. It is a two-minute anime satire of the AI industry as five shinobi nations, each holding a forbidden technique capable of destroying humanity — and, the narrator notes, all five available for $20 a month.</p>
+<p>The council, from the transcript: Sam Altman, ChatKage of the village hidden in non-profits, the only shinobi capable of turning a non-profit into a trillion-dollar prophecy. Dario Amodei, ClaudeKage of the village hidden in safety, who believed AI would destroy humanity and refused to let Sam do it first. Elon Musk, GrokKage of the village hidden in replies, whose forbidden technique defeats opponents by purchasing the platform they are standing on. Mark Zuckerberg, MetaKage of the village hidden in your privacy, who does not need to activate his Sharingan because you already accepted the terms and conditions. And overseeing them all, Jensen Huang, sage of six GPUs, merchant of war — it matters little to him which village wins; they all need GPUs. The chant running through it — "Swarm! Swarm! Swarm! Hallucinate!" — is funnier and more accurate than most analyst notes. Satire is doing what Packy McCormick's Substack essay describes: ridicule as the immune response to hubris, except here the jester is an anime generated by the very models being mocked.</p>
+<p>The rest of the wave, transcribed: Messi versus Ronaldo ends with Ronaldo protesting "That's not a football!"; Schrödinger, under Maxwell's observation, is told he has only one possibility, and asks who observes the observer; Madara faces Doraemon in fragmentary Japanese battle cries; Itachi loses to Doraemon's shrink ray and Saitama punches at Doraemon in two silent clips (transcription confirms no dialogue — pure visual gags); a warrior falls with flaming fists over a city under a "Higgsfield free Kling 4.5" banner; Colonel Sanders grows a fried-chicken arm against Ronald McDonald. And PogCrumbs' xQc clip is the wave's most honest artefact: an AI anime poker hand — four players remain, aces and kings, a full house, queens over nines — after which xQc himself marvels that he barely gave it any prompt or reference, and wonders what hours of polishing would do. That is Kevin Ngo's pipeline in reverse: generation first, craft later, astonishment throughout.</p>
+<div class="takeaway"><b>Why the satire matters</b>The council video is the first piece of AI-industry criticism in your saves that could only have been made by the technology it criticises — generated anime, generated voices, generated jokes about generation. When the jester is also the product, ridicule stops being an external check and becomes a feature. Worth remembering next time a model writes its own review.</div>
+
+<hr class="sep"/>
+<div class="sec-label">From Your Saves · The Frontier in Your Saves</div>
+<h2 class="headline"><a href="https://x.com/JeanRemiKing/status/2130973845553090665">Decoding What the Brain Perceives</a></h2>
+<div class="byline">From Jean-Rémi King, Finn Ardley, Tim Pan, Prasant Lokinendi &amp; Interlatent · 10–19 December 2026 · Videos transcribed</div>
+<p class="lede">Jean-Rémi King's Brain Perception Decoder, in the video you saved, opens with its own proof: "This video was decoded from brain activity, recorded while volunteers watched the original scene in an MRI scanner." Four volunteers each watched 63 hours of movies in a high-field scanner; the model jointly fine-tunes a universal brain model across video, sound and language, and reconstructs all three — the first trimodal brain decoder, its makers say, outperforming the state of the art in each modality separately.</p>
+<p>The honest limits are in the transcript too: each brain is unique, and decoding requires hours of the volunteer's own scans. The stated hope is clinical — for patients recovering from coma, identifying what they perceive of their surroundings. Set it beside Anthropic's conjectures and a pattern emerges: the frontier this month is not bigger chatbots but instruments — tools that read genomes, brains and transaction streams, and turn pattern-spotting into candidates for human judgement.</p>
+<p>Three more saves fill out the instrument shelf. Finn Ardley's clip is a Vox-style explainer he says replaced Vox's animator team with a Claude skill: the Taiwan Strait, 100 miles wide, a single Taiwanese city manufacturing 92% of the world's most advanced microchips, a closure wiping an estimated $10 trillion from the global economy — the video's figures, delivered in flawless explainer cadence, which is precisely his point about what one prompt now buys. Tim Pan's high-speed camera slows magician Liu Chen's card switch forty times and still barely catches it — "He's going to change, he's going to change" — a reminder that some human skills remain illegible even to instruments. Prasant Lokinendi's seven seconds show GPT-6.3 Astra driving an official Herman Miller 3D model with iPhone eye-tracking in mobile Safari: the showroom as a gaze. And Interlatent's Ivy Autoresearch offers to train or fine-tune any multimodal model with your own agent on their infrastructure, funding the best projects — research itself, rented by the hour, like Nvidia's GPUs.</p>
+<div class="takeaway"><b>The through-line</b>Instruments everywhere: decoders for brains, agents for genomes, cameras for card tricks, rentals for research. In each case the scarce step is the same — deciding what the instrument's output means and whether to act on it. That is the job this edition keeps circling.</div>
+
+<hr class="sep"/>
+<div class="sec-label">From Your Saves · The Carried-Over Article, Read in Full</div>
+<h2 class="headline"><a href="https://x.com/eglyman/status/2133205388413558896">Ramp at $78 Billion: Finance Becomes Supervision</a></h2>
+<div class="byline">From Eric Glyman, Ramp · 16 December 2026 · X Article read in full</div>
+<p class="lede">Eric Glyman's article — carried over yesterday unread, read in full today — makes one claim with numbers attached: Ramp is valued at $78 billion, ten times its value two years ago, and its customers have saved $10 billion and 100 million hours. The argument underneath is about what finance work becomes when agents do the processing.</p>
+<p>Ramp began with corporate cards and spend management. The article's Ramp is a financial operating system: cards, bill pay, procurement, travel, treasury and accounting automation in one place, with AI agents that close the books, chase receipts, negotiate vendor contracts and flag waste before it happens. The compounding asset is data — every transaction makes the models better at categorisation, fraud detection, price benchmarking and cash-flow forecasting. Customers, the article states, cut busywork by 70%. The closing frame: the companies of tomorrow run on a small number of AI-native platforms, finance teams shift from manual processing to supervision and judgement, and fewer people do repetitive finance work while more do work only humans can do.</p>
+<p>Hold the numbers at arm's length — this is a founder's article about his own company, and the savings figures are Ramp's own. But the shape of the claim is the same one Anthropic made in biology and Perplexity made in coding yesterday: the processing layer commoditises, the supervision layer appreciates. Ramp's moat claim is precisely that it owns the transaction stream the agents learn from — workflow, data and distribution, the three things Elad Gil's 10x article said would keep their value while model margins compress.</p>
+<div class="takeaway"><b>Read it as a PaisaRadar mirror</b>Ramp is what a data platform looks like after it wins: the dataset is the product, the agents are the interface, the customer pays for judgement delivered earlier. Your NPCI warehouse is the same bet at an earlier stage — the compounding advantage is owning the stream everyone else's agents will need to read.</div>
+
+<hr class="sep"/>
+<div class="sec-label">From Your Saves · Money</div>
+<h2 class="headline"><a href="https://x.com/brian_armstrong/status/2134800986153886047">The Noise Phase Is Over, and Nvidia Wants to Be Your Landlord</a></h2>
+<div class="byline">From Brian Armstrong &amp; Wall St Engine · 19–21 December 2026</div>
+<p class="lede">Brian Armstrong, in a post from this morning, declared an era closed: most crypto tokens were noise and speculation, that phase is over, and what actually works is Bitcoin, digital dollars, 24/7 tokenised stocks, instant DeFi lending, and AI that manages your money. It is a founder's list, but notice its structure — every item is infrastructure, and the last one is Sterling's pitch from yesterday's lead story, word for word in spirit.</p>
+<p>Your second money save does the arithmetic on the other side of that future. Wall St Engine modelled a 1-gigawatt data centre with about 256,000 Nvidia Vera Rubin GPUs two ways, on SemiAnalysis and Barclays assumptions. Sell the chips: $27.7 billion of revenue, $23.5 billion of net profit. Rent them for five years at roughly $4.50 per GPU-hour: $50.4 billion of revenue, and after electricity, data-centre capex and opex and GPU capex, $37.7 billion of net profit — about 60% more than selling, on the same silicon. The author's kicker: Nvidia captures 71% of its rental revenue as profit, against Amazon's 19.6% — the AWS playbook, run at chip margins.</p>
+
+<div class="chart-box">
+<h4>One gigawatt of Vera Rubin: sell vs rent (Wall St Engine's model)</h4>
+<div class="bar-row"><span class="bl">Sell — net profit</span><span class="bar grey" style="width:47%"></span><span class="bv">$23.5B</span></div>
+<div class="bar-row"><span class="bl">Rent 5 yrs — net profit</span><span class="bar" style="width:75%"></span><span class="bv">$37.7B</span></div>
+<div class="bar-row"><span class="bl">Rent — gross revenue</span><span class="bar alt" style="width:100%"></span><span class="bv">$50.4B</span></div>
+<figcaption>Assumptions per SemiAnalysis (Dylan Patel) and Barclays, via Wall St Engine, 19 December. Rental costs modelled: electricity −$0.96B, data-centre capex −$5.6B, opex −$2B, GPU capex −$4.1B.</figcaption>
+</div>
+
+<p>The two posts are the same story told from opposite ends. Armstrong says the speculative layer is dead and the useful layer is programmable money plus AI management. Wall St Engine says the company selling the shovels would rather own the mine's rent roll. If AI manages money and compute is rented by the hour, the recurring-revenue owners — the Ramps, the Sterlings, potentially Nvidia-the-landlord — collect the judgement rent while everyone else competes on generation.</p>
+<div class="takeaway"><b>For your two books</b>Armstrong's list is a useful falsification test for any crypto-adjacent candidate: is it on the infrastructure list, or is it noise with a ticker? And the Nvidia model is a reminder to check, for any AI-infrastructure holding, whether the market is pricing it as a chip seller or as a future landlord — the two deserve very different multiples.</div>
+
+<hr class="sep"/>
+<div class="sec-label">From Your Saves · Craft</div>
+<h2 class="headline"><a href="https://x.com/dwarkesh_sp/status/2134018906188865747">First, Make Me Care — and No Specs From PMs</a></h2>
+<div class="byline">From Dwarkesh Patel, Gwern &amp; Paavan · 18–19 December 2026 · Gwern's essay read in full</div>
+<p class="lede">Dwarkesh Patel saved Gwern's writing advice and called it the main feedback he gives friends: "But what's your point?" The essay itself, read in full, is a demolition of the background-first introduction — and your other craft save, a screenshot of how features get built at Google, is the same argument applied to product.</p>
+<p>Gwern's example is Venice. The boring version opens with the fall of Rome and defines a lagoon; it is accurate, important, and unread. The fix is structural, not editorial: find the anomaly that makes the topic interesting and lead with it. Venice was an empire with no farms — a city that could not feed itself, ruling half the Mediterranean. That sentence creates a question the reader wants answered, and only then does the background earn its place. His method: extract the key phrase, the thing you rant about repeatedly, what the Wikipedia entry misses, how the world would differ if it were not true. Then start there — and pay the promise off, because raising curiosity without resolving it trains readers not to trust you.</p>
+<p>Paavan's screenshot describes feature-building at Google in the same spirit. Exploration and shaping mean building lots of throwaway prototypes and speaking to tons of users; validation comes before anything near shipping; there is, in his words, no concept of a spec coming from a PM and devs being told what to build. The spec is the background-first introduction of product work — comprehensive, defensible, and dead on arrival. The prototype is the hook: it makes someone care, then the rigour follows.</p>
+<div class="pullquote">"First, make me care."<span class="attr">Gwern, via Dwarkesh Patel</span></div>
+<div class="takeaway"><b>Two places to use this Monday</b>Your ASP proposal and your Rootconf talk draft both open, as most technical documents do, with context. Gwern's test: can the first screen state the anomaly — a support agent that halved ticket volume is a statistic; the anomaly is that resolution, not deflection, did it. And in product reviews, Paavan's line is the standard to hold: show the prototype and the user conversations, not the spec.</div>
+
+<hr class="sep"/>
+<div class="sec-label">From Your Saves · The Sceptic's Questions</div>
+<h2 class="headline"><a href="https://x.com/evanspiegel/status/2134007074845864318">Evan Spiegel, Asked the Four Questions</a></h2>
+<div class="byline">From Evan Spiegel &amp; Joanna Stern · 18–19 December 2026</div>
+<p class="lede">Joanna Stern got a look at Snap's standalone Specs, due next year, and asked Evan Spiegel the questions every smart-glasses pitch eventually faces: can you beat Meta, will these be affordable, is anyone willing to wear something this chunky, and why do you keep pouring money into this? Spiegel's entire reply, in the post you saved: "Important questions !! Thank you @JoannaStern".</p>
+<p>It is a non-answer, and also the only honest one available. The four questions are not really about Specs; they are the four gates any hardware platform must pass — competitive moat, price, social acceptability, and capital patience. Meta has distribution and a head start; affordability and chunkiness are physics and fashion, not roadmap items; and the pouring-money question is the one every platform bet must answer for a decade before it can answer it with revenue. Spiegel thanking the sceptic in public is either confidence or theatre. The questions stand either way, and they are a better diligence checklist than most pitch decks: apply them to any platform bet, including your own, and notice which one you are tempted to skip.</p>
+
+<hr class="sep"/>
+<div class="sec-label">From the Substacks · Behind the Craft</div>
+<h2 class="headline"><a href="https://creatoreconomy.so/p/9m-views-making-ai-games-and-films-kevin-ngo">Nine Million Views, One Painting, Eight Frames</a></h2>
+<div class="byline">Kevin Ngo in Behind the Craft (Peter Yang) · 17 December 2026 · Read in full</div>
+<p class="lede">Kevin Ngo's AI games and films have nine million views and features from Anthropic and OpenAI. His guest post walks through exactly how the best one was made, and the method is a masterclass in constraining generation until it behaves: a 1,400-word prompt, seven pieces of concept art used as a style anchor for every subsequent request, and a script to fix what the image model could not.</p>
+<p>The Last Lantern is a browser tower-defence game that looks like a hand-drawn 1990s cartoon. Ngo built the prompt with Claude across five components — overview, look, world and cast, how it plays, sound — iterating rather than writing it from scratch. For the map: Claude planned the road and tower spots in code and drew a flat sketch; ChatGPT Images painted the detailed map from the sketch; SAM 3, an object-finding model, located the painted road and pads so monsters and towers land in the right places. The whole map is one painting, with everything else drawn on top of it every frame. For the monsters: one model sheet per level with every foe and their animation frames, then each walk cycle as eight frames on a transparent background. The frames jittered — the monster sat in a slightly different spot each time — so Claude wrote a script to align every frame by the monster's feet. Sound: 46 effects, 9 background loops and 10 music tracks from ElevenLabs, volume-evened by another Claude script. Then playtesting: players said a map looked too yellow, so the tint was adjusted.</p>
+<div class="chart-box">
+<h4>The Last Lantern pipeline: generation inside constraints</h4>
+<div class="flow">
+<div class="step"><b>1 · Prompt</b>1,400 words, 5 components, iterated with Claude</div><div class="arrow">→</div>
+<div class="step"><b>2 · Anchor</b>7 concept paintings fix the style for every request</div><div class="arrow">→</div>
+<div class="step"><b>3 · Place</b>Sketch → painted map → SAM 3 finds the road</div><div class="arrow">→</div>
+<div class="step"><b>4 · Fix</b>Scripts align frames by feet, even out volume</div><div class="arrow">→</div>
+<div class="step"><b>5 · Test</b>Players complain; tint adjusted; ship</div>
+</div>
+<figcaption>From Kevin Ngo's walkthrough. The pattern to steal: every generative step is bracketed by a deterministic one.</figcaption>
+</div>
+<p>The post's second half — a dinosaur-history film drawn frame by frame in JavaScript, and a 3D Dark Souls-style game built from 73 AI-generated models — sits behind Behind the Craft's paywall; the free text ends as the film's prompt begins. What is readable is enough to extract the principle, and it is the same one Anthropic used on biology: generation is plentiful, so the craft moves to anchoring, placement and repair. Ngo's style anchor is a conjecture-grading step for pixels.</p>
+<div class="takeaway"><b>Steal this for your own builds</b>The seven-painting anchor is the transferable trick: fix a small set of reference artefacts and pass them with every generative request, then write deterministic scripts for the failure modes generation cannot see (alignment, volume, placement). It is how you would build a visual edition pipeline that stays on-style.</div>
+
+<hr class="sep"/>
+<div class="sec-label">From the Substacks · The Loggical Investor</div>
+<h2 class="headline"><a href="https://theloggicalinvestor.substack.com/p/time-technoplast-ltd-from-a-5x-rally">Time Technoplast: The Rerating, the Digestion, the Test</a></h2>
+<div class="byline">The Loggical Investor, Highlights #066 · 3 December 2026 · Read in full</div>
+<p class="lede">A stock that rose five times, then spent two years going sideways while its business kept growing — The Loggical Investor's Time Technoplast deep-dive is a case study in the difference between a story failing and a valuation arriving early. For a momentum book with fundamental gates, it is the most directly useful read in today's Substacks.</p>
+<p>The arc: between June 2023 and December 2024, Time Technoplast rose from ₹50 to ₹250 as the market discovered its composite cylinder business — LPG and CNG cylinders growing from ₹241 crore in FY22 to ₹518 crore in FY24, value-added products rising from 23% to 26% of revenue at better margins, FY24 PAT up 41.7%. By October 2024, Systematix was projecting 27% PAT CAGR and ROCE rising from 16% towards 23%. Then the digestion: the overseas divestment plan was dropped in January 2025, FY25 revenue growth moderated to 9% (volumes grew 13.3%; polymer price pass-through masked it), and a 25% PAT growth year was not enough for a price that had already banked a transformation. FY26 recovered to 12% revenue growth, PAT around ₹477 crore, and the automated Morai CNG facility — 1,080 cascades a year — was commissioned.</p>
+<p>The current evidence, H1 FY27: revenue up 29% to ₹3,690 crore, volumes up about 13%, value-added products up 29% at an 18.3% EBITDA margin against 11.3% for established products, CNG cascade volumes up 22%. Consolidated margin dipped from 14.6% to 13.3% on polymer pass-through lag — management passes costs through with a 20–25 day delay, so revenue inflates before profit follows. Management targets 15% volume growth, EBITDA growth above 20%, PAT growth above 25%, margins towards 15.5% with at least a point of FY28 benefit from power and manpower initiatives, ROCE improving 1.5–2 points a year from 18%, working capital from 110 days towards 90–100. The optionality layer — hydrogen cylinders with PESO approval and an NTPC order, composite fire extinguishers, air tanks for trucks, an HPCL order for 1.4 lakh composite LPG cylinders — is explicitly treated as optionality, not base case. The author's discipline is the point: 30x earnings is the reward for demonstrated transformation, not an assumption.</p>
+<div class="stat-strip">
+<div class="stat"><div class="num">5x</div><div class="lbl">₹50 → ₹250, 2023–24</div></div>
+<div class="stat"><div class="num">29%</div><div class="lbl">H1 FY27 revenue growth</div></div>
+<div class="stat"><div class="num">18.3%</div><div class="lbl">Value-added EBITDA margin</div></div>
+<div class="stat"><div class="num">18%</div><div class="lbl">ROCE, target +1.5–2 pts/yr</div></div>
+</div>
+<div class="takeaway"><b>Run it through your gates before it runs through your head</b>This is a Strategy 1-shaped question — is it making weekly-close all-time highs above the 200-DMA, and does it pass the fundamental, trajectory, moat, integrity and margin gates? The deep-dive gives you the trajectory evidence and the exact numbers to verify (margin recovery, ROCE, VAP share beyond 29%). It does not give you governance evidence — pledge, auditor, cash conversion, related-party filings — which by your own small-cap rule decides the buy. Treat the piece as a candidate-generation document, not a verdict.</div>
+
+<hr class="sep"/>
+<div class="sec-label">From the Substacks · Contraptions</div>
+<h2 class="headline"><a href="https://contraptions.venkateshrao.com/p/tiger-in-the-thicket">The Tiger in the Thicket, and the Fifth Place</a></h2>
+<div class="byline">Venkatesh Rao, Contraptions · 12 December 2026 · Read in full</div>
+<p class="lede">On 11 December, near Chennai, a veterinary team darted a tiger named T37, and he ran into a thicket. Thermal drones and two kumki elephants, Bomman and Giri, went in after him. Venkatesh Rao's essay uses that hunt to trace two thousand years of the tiger in Indian culture — and lands on a sentence that belongs in this edition: the man with the gun is now a doctor.</p>
+<p>T37 had been caught in the Nilgiris in September after a twenty-nine-day search; two deaths were attributed to him. Examiners found an injured leg, worn claws, blunt fangs — Corbett's formula exactly: nine cases in ten, a man-eater is made by wounds, the tenth by old age. The authorities treated him at Vandalur instead of killing him; he escaped; the Madras High Court directed recapture alive; on 12 December he was. Rao's history runs from the Arthashastra's rewards for dangerous tigers, through the lion-dominated centuries — Ashoka's capital, Narasimha, Singh as a surname, lions in nineteen Jataka tales to the tiger's seven — to the Raj turning the man-eater into an administrative category: some 56,000 tigers recorded killed between 1875 and 1925. Then the reversal: hunting banned in 1970, the Wildlife (Protection) Act in 1972, Project Tiger in 1973, the tiger chosen over the lion as national animal on the prosaic ground that tigers lived in sixteen states and lions in one. Sariska lost every tiger to poachers by 2005 while the paperwork said sixteen to eighteen; tigers were reintroduced from Ranthambore in 2008. The counts since: about 1,411 in 2006, 2,967 in 2018, an estimated 3,682 in 2022, with occupied area up some 30% over two decades — into landscapes where sixty million people live.</p>
+<p>Rao's closing move is the one to keep. A man-eater used to live in two places: a terrified imagination, and dead at a shikari's feet. T37 has been in four places — enclosure, forest, imagination, hunted — and a fifth: rehabilitation. The essay is a reminder that categories are decisions. "Man-eater" was once a death sentence because the administrative imagination had no fifth box; building the box — a rescue centre, a court order, a doctor with a tranquilliser gun — changed what the same facts meant. It is the gentlest possible version of today's theme: the generation of options is easy; the judgement is in which category you build for them.</p>
+
+<hr class="sep"/>
+<div class="sec-label">Briefs · From Your Saves</div>
+<div class="brief">
+<h3 class="headline"><a href="https://x.com/numinousjournal/status/2133972690038047132">LinkedIn Is That Way</a></h3>
+<p>The carried-over image-only reply, read at last: Hades from Disney's Hercules, pointing with his thumb, captioned "LinkedIn is that way" — June's reply to Kushal Lodha's 2:30 AM Chennai flight post. A one-image editorial on professional-network earnestness, filed under the same ridicule economy as Dario's horse: the joke works because everyone reading it has wanted to say it.</p>
+</div>
+<div class="brief">
+<h3 class="headline"><a href="https://x.com/sterlinglabs/status/2134022267466285522">Held Over From Yesterday</a></h3>
+<p>Two saves from the pull were already covered in Edition 87 and are not repeated here: Sterling's launch film and Perplexity's coding-agent numbers, both transcribed yesterday. One new save is carried over unmarked: Yukta's twelve-second clip about DMs asking whether she knew of the Muse India launch — its Hindi audio could not be transcribed reliably today, so it stays new rather than being covered from its caption.</p>
+</div>
+
+<div class="footer-note">How this edition was built. X was reachable; eighteen new saves since yesterday's watermark were pulled, plus carried-over items resolved at their correct URLs. Every video covered was downloaded and transcribed in full before writing; articles were read in full (Anthropic's Conjectures announcement, Gwern's essay, the Ramp article). Three Substacks were read in full: Behind the Craft, The Loggical Investor and Contraptions. Still carried over, unmarked: the David Senra Bezos video and the Wall St Engine chart post, neither found despite profile and search checks, plus the older music-only and silent videos. Sources: X posts as linked; anthropic.com, gwern.net, creatoreconomy.so, theloggicalinvestor.substack.com and contraptions.venkateshrao.com as linked. The Unread Pile is built from Rakshit's likes and bookmarks, read in full. Edition 88 · Monday, 21 December 2026.</div>
+</div>
+</body>
+</html>
