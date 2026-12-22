@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"/>
+<title>The Unread Pile — Edition 89 — The Frontier Now Has a Door</title>
+<style>
+  :root { --ink:#1a1a1a; --paper:#faf8f2; --red:#a31621; --rule:#d8d2c4; --muted:#6b675c; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family: Georgia, 'Times New Roman', serif; background:var(--paper); color:var(--ink); line-height:1.62; }
+  .page { max-width:1080px; margin:0 auto; padding:0 28px 60px; }
+  .masthead { text-align:center; border-bottom:4px double var(--ink); padding:34px 0 18px; }
+  .masthead .kicker { font-family:Arial,Helvetica,sans-serif; font-size:12px; letter-spacing:5px; text-transform:uppercase; color:var(--muted); }
+  .masthead h1 { font-size:64px; font-weight:900; letter-spacing:-1px; margin:8px 0 4px; }
+  .masthead .tagline { font-style:italic; color:var(--muted); font-size:17px; }
+  .dateline { display:flex; justify-content:space-between; font-family:Arial,Helvetica,sans-serif; font-size:12.5px; color:var(--muted); border-bottom:1px solid var(--ink); padding:9px 2px; text-transform:uppercase; letter-spacing:1px; }
+  .honest { background:#fdf3e3; border:1px solid #e5d3a8; padding:14px 18px; margin:18px 0 6px; font-size:15px; }
+  .sec-label { font-family:Arial,Helvetica,sans-serif; font-size:11px; letter-spacing:3px; text-transform:uppercase; color:var(--red); border-bottom:2px solid var(--red); padding-bottom:6px; margin:26px 0 14px; font-weight:bold; }
+  h2.headline { font-size:34px; line-height:1.15; font-weight:800; margin:6px 0 8px; }
+  h2.headline a, h3.headline a { color:inherit; text-decoration:none; }
+  h2.headline a:hover, h3.headline a:hover { color:var(--red); }
+  h3.headline { font-size:24px; line-height:1.25; font-weight:800; margin:4px 0 6px; }
+  .byline { font-family:Arial,Helvetica,sans-serif; font-size:12px; color:var(--muted); text-transform:uppercase; letter-spacing:1px; margin-bottom:10px; }
+  p { margin-bottom:13px; font-size:16.5px; }
+  .lede { font-size:18.5px; }
+  .lede::first-letter { font-size:52px; float:left; line-height:0.85; padding:4px 8px 0 0; font-weight:900; color:var(--red); }
+  .pullquote { border-top:3px solid var(--red); border-bottom:3px solid var(--red); margin:20px 0; padding:14px 6px; font-size:23px; line-height:1.35; font-style:italic; font-weight:bold; text-align:center; color:#2b2b2b; }
+  .pullquote .attr { display:block; margin-top:8px; font-size:12px; font-style:normal; font-family:Arial,Helvetica,sans-serif; letter-spacing:2px; text-transform:uppercase; color:var(--muted); font-weight:normal; }
+  .stat-strip { display:grid; grid-template-columns:repeat(4,1fr); border:2px solid var(--ink); margin:20px 0 6px; background:#fff; }
+  .stat { padding:14px 10px; text-align:center; border-right:1px solid var(--rule); }
+  .stat:last-child { border-right:none; }
+  .stat .num { font-size:28px; font-weight:900; color:var(--red); font-family:Arial,Helvetica,sans-serif; }
+  .stat .lbl { font-size:11px; font-family:Arial,Helvetica,sans-serif; text-transform:uppercase; letter-spacing:1px; color:var(--muted); }
+  .chart-box { border:1px solid var(--rule); background:#fff; padding:16px; margin:18px 0; }
+  .chart-box h4 { font-family:Arial,Helvetica,sans-serif; font-size:12px; letter-spacing:2px; text-transform:uppercase; color:var(--muted); margin-bottom:10px; }
+  .chart-box figcaption { font-size:12.5px; color:var(--muted); margin-top:8px; font-family:Arial,Helvetica,sans-serif; }
+  .flow { display:flex; align-items:stretch; gap:0; margin:16px 0; font-family:Arial,Helvetica,sans-serif; }
+  .flow .step { flex:1; background:#fff; border:1.5px solid var(--ink); padding:12px 10px; font-size:13.5px; line-height:1.45; }
+  .flow .step b { display:block; font-size:12px; letter-spacing:1px; text-transform:uppercase; color:var(--red); margin-bottom:4px; }
+  .flow .arrow { align-self:center; font-size:22px; padding:0 6px; color:var(--red); font-weight:900; }
+  .takeaway { background:#fdf3e3; border-left:5px solid var(--red); padding:14px 18px; margin:18px 0; font-size:16px; }
+  .takeaway b { display:block; font-family:Arial,Helvetica,sans-serif; font-size:12px; letter-spacing:2px; text-transform:uppercase; color:var(--red); margin-bottom:6px; }
+  hr.sep { border:none; border-top:1px solid var(--rule); margin:28px 0 4px; }
+  table.data { width:100%; border-collapse:collapse; font-size:14.5px; }
+  table.data th { font-family:Arial,Helvetica,sans-serif; font-size:11px; letter-spacing:1px; text-transform:uppercase; text-align:left; border-bottom:2px solid var(--ink); padding:8px 6px; }
+  table.data td { border-bottom:1px solid var(--rule); padding:8px 6px; vertical-align:top; }
+  .brief { border-top:1px solid var(--rule); padding:14px 0 4px; }
+  .brief p { font-size:15.5px; }
+  .footer-note { margin-top:34px; border-top:4px double var(--ink); padding-top:14px; font-size:14px; color:var(--muted); font-style:italic; text-align:center; }
+  .bar-row { display:flex; align-items:center; gap:10px; font-family:Arial,Helvetica,sans-serif; font-size:13px; margin:6px 0; }
+  .bar-row .bl { width:230px; text-align:right; }
+  .bar-row .bv { font-weight:bold; }
+  .bar { height:16px; background:var(--red); }
+  .bar.alt { background:#2b5ea7; }
+  .bar.grey { background:#b9b2a2; }
+</style>
+</head>
+<body>
+<div class="page">
+<div class="masthead">
+<div class="kicker">The Daily Paper From Your Own Saves</div>
+<h1>The Unread Pile</h1>
+<div class="tagline">Everything you saved, read properly — so you don't have to pretend you will.</div>
+</div>
+<div class="dateline"><span>Edition 89</span><span>Tuesday, 22 December 2026</span><span>Built from your saves &amp; the Substacks</span></div>
+
+<div class="honest"><b>An honest note before the news.</b> A quiet saving day — seven new likes since yesterday's watermark, no new bookmarks — but an absurdly consequential one: both frontier labs moved within hours of each other, in opposite directions. Anthropic shipped Opus 5.6 to everyone; OpenAI announced GPT-Ada and invited almost nobody. Every video below was transcribed, the Voyager announcement was read in full, and the three Substacks were read end to end. Ritesh Agarwal's listing film is a music montage, so that story is built from his post itself.</div>
+
+<div class="sec-label">The Lead · Two Doors, One Frontier</div>
+<h2 class="headline"><a href="https://x.com/alexalbert__/status/2135098939296923754">The Frontier Now Has a Door</a></h2>
+<div class="byline">Alex Albert (@alexalbert__) · Claude (@claudeai) · OpenAI (@OpenAI) · 21–22 Dec</div>
+<p class="lede">At 1:13 this morning you liked a post that may mark the hinge of the AI era — not because of the model it announces, but because of the contrast it accidentally sits next to in your own likes. Alex Albert, quoting Anthropic's launch of Claude Opus 5.6 and Sonnet 5.6, wrote that Opus 5.6 gives him the same feeling as Opus 4.5 last year: a preview of 2027. After 4.5, anyone with an idea could build software. By the end of next year, he expects that same person to make a Hollywood-level movie, design a working robot from scratch, or invent a better battery. "It sounds crazy but seriously try Opus 5.6 over the holidays and you'll see the first glimpses of this."</p>
+<p>Seven hours earlier in your likes sits the mirror image. OpenAI announced <b>OpenAI Voyager</b>, a programme giving selected companies and researchers access to capabilities beyond its public models, debuting with a reasoning model named <b>GPT-Ada</b>, after Ada Lovelace. No price. No general availability date. Access granted per use case, to partners OpenAI chooses. Same week, same capability class, two opposite theories of distribution: Anthropic puts the frontier in everyone's pocket for the holidays (Simon Willison notes Sonnet 5.6 is now the free tier — "the frontier in terms of freely available models"); OpenAI puts its best model behind an application form.</p>
+<div class="pullquote">"After 4.5, it became clear anyone with just an idea could build software. By the end of next year I expect that same person will be able to make a Hollywood level movie, design a working robot from scratch, or invent a better battery."<span class="attr">Alex Albert, on Opus 5.6</span></div>
+<p>Read the Voyager announcement in full and the gatekeeping stops looking like marketing. GPT-Ada, given only a written specification, designed a 64-bit out-of-order RISC-V CPU core from scratch: 90% of its designs at maximum reasoning effort met every requirement and beat the reference core on every held-out workload, averaging an estimated <b>5.0× the reference throughput</b> against 2.1× for GPT-6.3 Astra and 1.6× for GPT-6.2. One design boots Linux in simulation. On SemiAnalysis's GDPx chip-design benchmark it scores 37.1 in persistent mode, more than twice Claude Fable 5.2's 15.6. Its GPU-kernel work, validated by SemiAnalysis, could cut a $100 million hardware bill to as little as $28 million for the same traffic; a team of its agents raised Astra's own throughput in Codex by over 30% at comparable latency. OpenAI is now training next-generation models to write kernels for AMD's MI455X and Nvidia's Vera Rubin — the model optimising the silicon the next model runs on.</p>
+<div class="stat-strip">
+<div class="stat"><div class="num">5.0×</div><div class="lbl">GPT-Ada CPU throughput vs reference (Astra: 2.1×)</div></div>
+<div class="stat"><div class="num">$100M→$28M</div><div class="lbl">Hardware bill after Ada kernel work</div></div>
+<div class="stat"><div class="num">375,000</div><div class="lbl">Lines of code in jillclimb, 2 days</div></div>
+<div class="stat"><div class="num">90</div><div class="lbl">Lines of tested code per prompt word</div></div>
+</div>
+<p>The software result is the one to sit with. One Codex engineer needed a JavaScript engine with two properties existing engines lack — secure in-process execution, and versioned snapshots of runtime state at arbitrary pause points (roughly 100 model-written programs sit waiting for every one executing, and today they must be reconstructible when discarded). He set the design, chose the tests, required 100% safe Rust with no standard library and no dependencies — then wrote <b>2,130 words across 88 messages</b>. A fleet of about 70 GPT-Ada agents at a time, over 3,000 cumulative agent-hours, produced <b>jillclimb</b>: over 375,000 non-empty lines of code and tests, roughly 90 lines of thoroughly tested code per word of prompt, passing over 98% of 99,162 selected conformance tests within two days. OpenAI's own framing is the tell: "Instead of staffing a team of experts to supervise incremental output of carefully prompted agents, this model produced a deeply complex project's first version to spec with minimal steering." The architectural judgement held up as the software changed — no erosion, no brittle layers — a property they say they had not observed to this degree before.</p>
+<div class="chart-box"><h4>jillclimb conformance pass rate, two days</h4>
+<div class="bar-row"><span class="bl">57 minutes</span><div class="bar grey" style="width:16px"></div><span class="bv">8%</span></div>
+<div class="bar-row"><span class="bl">2.5 hours</span><div class="bar grey" style="width:82px"></div><span class="bv">41%</span></div>
+<div class="bar-row"><span class="bl">3 hours</span><div class="bar" style="width:118px"></div><span class="bv">59%</span></div>
+<div class="bar-row"><span class="bl">9.5 hours</span><div class="bar" style="width:194px"></div><span class="bv">97%</span></div>
+<div class="bar-row"><span class="bl">45.5 hours</span><div class="bar alt" style="width:196px"></div><span class="bv">98%</span></div>
+<figcaption>99,162 tests tracked; final 100% includes work with several models (OpenAI's footnote). Source: openai.com/index/voyager, read in full.</figcaption></div>
+<p>The rest of the announcement reads like a capability census: a rally car on a wet forest road in Blender with a physics simulation checking the road under each tyre 480 times a second and all 12 audio tracks generated in code; the CRITTERZ animated film turned into a playable Unreal game; a robot that noticed a 3D-printed vase was tilted, raised its free hand for a second camera angle, and straightened it; a robot pianist going from missing 12 of 59 notes to all 59 in under 20 minutes of teacher-style feedback; a Mazda CX-5 design with 9.3% less simulated drag; the hardest PCB-placement benchmark more than doubled; forecast error 14.5% below prediction-market consensus across 824 ForecastBench questions. And then the safety section, which is where the door comes from: GPT-Ada meets the <b>Critical</b> threshold for cybersecurity and <b>High</b> for biological/chemical capability and AI self-improvement under OpenAI's Preparedness Framework. "Improvements in chip design and kernel optimization could significantly accelerate the development of future AI systems." Access is granted "on specific use cases based on the problems they want to solve."</p>
+<div class="flow">
+<div class="step"><b>Anthropic</b>Opus/Sonnet 5.6 to everyone, free tier included, holiday limits doubled</div><div class="arrow">→</div>
+<div class="step"><b>But</b>Claude blocked from pretraining research — no feeding the explosion</div><div class="arrow">→</div>
+<div class="step"><b>OpenAI</b>GPT-Ada by application only, per approved problem</div><div class="arrow">→</div>
+<div class="step"><b>Regulators</b>KYC for model downloads, pre-approval next (TRACE bill)</div>
+</div>
+<p>Now assemble the whole picture, because today's Substacks (below) complete it. Anthropic gives you Opus 5.6 but — per Simon Willison — will block it from helping with LLM pretraining research, while its own internal models face no such limit. OpenAI gives GPT-Ada only to vetted partners. And per The Pragmatic Engineer, both labs' political energy now goes into regulation that would require identity verification to download open models and, next, pre-approval of releases. Three different doors, one direction: the frontier is becoming a permissioned resource, rationed by safety argument, by partner selection, and by law. Alex Albert's invitation — try it over the holidays, make the movie, design the robot — is real, and it is also the generous side of a boundary being drawn in the same week. What remains public is astonishing. What is being withheld is the part that builds the next one.</p>
+<div class="takeaway"><b>Takeaway</b>Your edge is no longer access to a model — everyone has Opus 5.6 tonight. It is judgement about which problems to point it at, and building the verification loops (tests, evals, conformance suites) that let 70 agents run for two days without architectural rot. The jillclimb engineer wrote 2,130 words; his real contribution was choosing the tests.</div>
+<p style="font-size:14px;color:var(--muted)">Sources: <a href="https://x.com/alexalbert__/status/2135098939296923754">Albert</a> · <a href="https://x.com/claudeai/status/2135097185549070631">Claude launch</a> · <a href="https://x.com/OpenAI/status/2135014448427565210">OpenAI post</a> · <a href="https://openai.com/index/voyager">Voyager announcement, read in full</a></p>
+
+<hr class="sep"/>
+<div class="sec-label">India Business · The Custodian</div>
+<h2 class="headline"><a href="https://x.com/riteshagar/status/2134924681086107696">"The Company I Started at 19 Now Belongs to Three Lakh Families"</a></h2>
+<div class="byline">Ritesh Agarwal (@riteshagar) · 21 Dec · listing film transcribed (music montage)</div>
+<p class="lede">Yesterday this paper carried Lightspeed's version of the OYO story — the investor's arc from a 19-year-old founder to the BSE bell. Today your save is the founder's own account, posted the day after he rang that bell, and it is worth reading against the investor version because the two tell different truths. Lightspeed told a returns story. Ritesh Agarwal tells a custodianship story.</p>
+<p>He opens where he always opens: selling SIM cards for pocket money in a small town in Odisha, then cleaning hotel rooms and managing the front desk of a small Gurgaon hotel. Then the sentence the whole post is built around: "Yesterday, I rang the listing bell for a company that is now owned by three lakh families." Two childhood dreams — become an entrepreneur, have a big family — and thirteen years later a business across more than 35 countries and a family "much bigger than I could have ever thought of." The detail most founders would bury, he states plainly: <b>this was the third attempt at going public; they failed twice.</b> People kept believing when things weren't going their way; he trusted his instincts, learned from mistakes, kept going.</p>
+<div class="pullquote">"The company I started at 19 now belongs to three lakh families. I am simply its custodian, and I hope to do justice to that responsibility."<span class="attr">Ritesh Agarwal</span></div>
+<p>The closing move is deliberate and a little audacious: he invokes Dhirubhai Ambani treating shareholders as an extension of his family, gathering thousands of them in a stadium, and announces a Shareholder Day to revive that tradition in person. Read it as governance theatre if you like — but it is also a precise understanding of what changed at the bell. A founder who survived two failed listings, a near-death valuation collapse and years of governance questions now has three lakh retail owners whose trust is his scarcest asset. The stadium is not nostalgia; it is investor relations for a shareholder base that bought a story. Whether PRISM's numbers hold the story up is the market's question now — your own OYO IPO applications, unblocked and unallotted, closed last week, so you watch this one from the stands.</p>
+<div class="takeaway"><b>Takeaway</b>Failed twice, listed third: the post's honesty about the two failures is what makes the custodianship claim credible. Founders who narrate only the bell teach nothing; the scar tissue is the curriculum.</div>
+
+<hr class="sep"/>
+<div class="sec-label">India Business · Leaving the Family Firm</div>
+<h2 class="headline"><a href="https://x.com/Rahul_J_Mathur/status/2134872841510371526">GoZero: ₹1.7 Crore of His Own Money, Then the Quick-Commerce Wave</a></h2>
+<div class="byline">Rahul Mathur (@Rahul_J_Mathur) · 21 Dec · full post read</div>
+<p class="lede">Kiran Shah spent eight years scaling his family's Apsara Ice Creams from one outlet in 2014 to over a hundred by 2022 — without a rupee of equity financing. Then COVID taught him the family business couldn't depend on offline outlets alone, he asked to raise external capital to build online distribution, the family declined, and in December 2021 — the business's fiftieth anniversary year — he formally stepped back and started again. He put in ₹1.7 crore of his own money to found GoZero.</p>
+<p>Rahul Mathur's post is a compact case study in sequencing. GoZero's first investor was Kiran's IIM Lucknow batchmate Shantanu, who committed ₹50 lakh of his own money and brought a syndicate with another ₹50 lakh — in November 2022, when GoZero was doing roughly ₹25 lakh a month. The decisions that followed were each a reversal of the family-business playbook: the initial channel was online food delivery, because ordering packaged ice cream on Swiggy was a new COVID-era behaviour; manufacturing was outsourced to contract partners, the opposite of Apsara's owned facilities; and he bet on quick commerce, which by July 2026 was contributing about 90% of revenue.</p>
+<div class="stat-strip">
+<div class="stat"><div class="num">₹1.7 cr</div><div class="lbl">Kiran's own money in first</div></div>
+<div class="stat"><div class="num">1→100+</div><div class="lbl">Apsara outlets, 2014–2022, no equity raised</div></div>
+<div class="stat"><div class="num">~90%</div><div class="lbl">GoZero revenue from quick commerce, Jul 2026</div></div>
+<div class="stat"><div class="num">8×</div><div class="lbl">Quick-commerce growth in 3 years, 1 cr+ orders/day</div></div>
+</div>
+<p>Mathur is honest about the luck component — GoZero rode a quick-commerce wave that grew eightfold in three years to over a crore of orders a day across platforms. His argument is that "right place, right time" undersells the leap: leaving an established family business at its golden jubilee, staking personal capital, and concentrating on a nascent platform were choices, and each was reversible-looking only in hindsight. The pattern worth stealing is the order of operations: own money first, proof of repeat purchase second, external capital third, and channel concentration only after the channel proved itself. It is the same sequence your stock strategy enforces — capital at risk only after the gates pass.</p>
+<div class="takeaway"><b>Takeaway</b>The bravest decision wasn't starting GoZero; it was leaving a 50-year-old family business that was working, because its distribution model wasn't. Incumbency is a channel, not a moat.</div>
+
+<hr class="sep"/>
+<div class="sec-label">Markets · Building Your Own Scanner</div>
+<h2 class="headline"><a href="https://x.com/farooque912/status/2134625755002757181">Swiggy, Down 66%, Up 28%: Turnaround or Dead Cat?</a></h2>
+<div class="byline">Umar Farooque (@farooque912) · 20 Dec · head post read in full</div>
+<p class="lede">Swiggy is down roughly 66% from its listing high but recently bounced 28% from its lows, and that bounce caught Umar Farooque's attention. His question is the right one — bombed-out IPO turning around, or dead-cat bounce? — but the reason you saved this is the method: he used Claude plus the StockScans MCP to investigate, and ended up building two custom scans for exactly this class of reversal.</p>
+<p>That last clause is the story. A year ago, testing whether bombed-out IPOs that bounce 28% go on to recover meant either paying for a terminal or writing serious code. Now it means describing the pattern to a model wired into market data via MCP and iterating until the scan exists. The scan is reusable; the insight compounds. This is the small-investor version of the jillclimb lesson from the lead story: the scarce skill is specifying the test — what counts as "bombed out," what bounce qualifies, over what window, against what base rate — not running it.</p>
+<p>For the record, the fundamental backdrop argues caution: Swiggy's September-quarter net loss was about ₹922 crore on revenue up 36% to roughly ₹7,571 crore, with Instamart's adjusted EBITDA loss widening to about ₹895 crore even as food delivery posted a record ₹341 crore segment profit — two companies in one ticker, one compounding, one burning, and a widening gap to Eternal/Zomato on most metrics. A 28% bounce off a 66% fall still leaves the stock far below its ₹390 IPO price. Your own quality-momentum gates would reject it on sight — no weekly-close all-time high, no 200-DMA support — which is precisely why a reversal scan is a different instrument for a different strategy, and why building it yourself, with the base rates visible, beats borrowing someone else's tip.</p>
+<div class="takeaway"><b>Takeaway</b>Don't copy the trade; copy the tooling. An MCP-wired model plus a well-specified question is now a research desk. The scan you build teaches you the base rate; the tip you follow teaches you nothing.</div>
+
+<hr class="sep"/>
+<div class="sec-label">The Kling Wave, Continued</div>
+<h3 class="headline"><a href="https://x.com/madebycamara/status/2134680235572339010">Jesus vs Naruto, and the Line at the End</a></h3>
+<div class="byline">camara (@madebycamara) · 20 Dec · video transcribed</div>
+<p>Another Kling 4.5 artefact, in the line of yesterday's five-nations council and Messi–Ronaldo: a 72-second anime fight between Jesus and Naruto, mostly music and spectacle. Transcription catches only the closing Japanese dialogue, and it is oddly affecting — "You've been fighting alone all this time, haven't you? You're not alone any more, boy." The generator has learned the emotional grammar of shonen anime well enough to land its thesis statement in the final ten seconds. Set beside Alex Albert's prediction — a Hollywood-level movie from one person by the end of 2027 — these clips are the trailer: not the film, but proof the grammar is already in the machine.</p>
+
+<hr class="sep"/>
+<div class="sec-label">The Small Hours</div>
+<h3 class="headline"><a href="https://x.com/asimbawe/status/2134772660814963150">All I Want Is a Walkuationship</a></h3>
+<div class="byline">Bibawen (@asimbawe) · 21 Dec · video transcribed</div>
+<p>A 37-second clip of a couple walking, captioned with a coinage — "walkuationship" — over dialogue your transcription renders as: "When you're young, you just believe there'll be many people with whom you can connect. Later in life you realise it only happens a few times. I love walking with you." It is the Before Sunrise thesis compressed into a walk: connection is rare, and its natural habitat is two people going nowhere in particular, talking. In an edition about doors closing on the frontier, this is the counterweight you saved — the thing no model rationing can touch, and the reason the holiday Alex Albert keeps mentioning exists.</p>
+
+<hr class="sep"/>
+<div class="sec-label">From the Substacks</div>
+<p style="font-style:italic;color:var(--muted)">Three reads this morning, all circling the same question as the lead: what the frontier labs will and won't let you do with the new models. Leverage Loops and Small Sparks had nothing new unused; Not Boring's newest is paywalled mid-essay, so it was skipped.</p>
+
+<h2 class="headline"><a href="https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep">Machines I Built in My Sleep</a></h2>
+<div class="byline">One Useful Thing · Ethan Mollick · 21 Dec · read in full</div>
+<p class="lede">Ethan Mollick spent a week building things with Opus 5.6 — plus Astra, "obsolete" within a week, and Gemini 4 Carbon 1 — and his instruction is to watch how many choices the AI makes alone. The escalation is the argument: from toys to work, expertise is shifting from doing to judging.</p>
+<p>The exhibits: Astra read his countertop air-typing from a bad cellphone video on the first try and animated the letters (surveillance implications noted). One bedtime prompt — build "the most incredible complicated machine" to do something minor — produced a working language model made of virtual brass gears, pulleys and string that tells you whether your tea is hot, its 24-word vocabulary and weights encoded in pulley positions, plus a 12-minute film it wrote, animated and scored explaining how LLMs work, every visual pure code. A 49-minute <i>Call of Cthulhu</i> film, code only, 87,000 lines: simulated elm growth, rain-carved hills, cloth physics, a splash of 200,000 bubbles — and the judgement to never show faces it couldn't render, presenting the monster instead as scratches in the film stock. A game, <i>Times Table</i>, built in about three and a half hours from eleven self-generated ideas, where changing the year or genre mid-play changes the rules. And then the work: a horse-versus-jockey research paper from a one-line prompt, run overnight — the model chose UK records, downloaded roughly 245 GB, linked 8.7 million owners to 11.1 million companies, and found the jockey matters most at formation, with the impact persisting after founders leave; Astra peer-reviewed it, Claude revised.</p>
+<div class="stat-strip">
+<div class="stat"><div class="num">52%</div><div class="lbl">Ordinary job output ready to use (5,327 tasks)</div></div>
+<div class="stat"><div class="num">11%</div><div class="lbl">Hardest-task readiness, before review loops</div></div>
+<div class="stat"><div class="num">13%→35%</div><div class="lbl">Hardest tasks after AI review loops, no human</div></div>
+<div class="stat"><div class="num">17 min</div><div class="lbl">AI time on a ~62-human-hour grant task</div></div>
+</div>
+<p>The measurement underneath: agents attempted 5,327 keyboard-and-mouse tasks across 806 occupations, graded by other agents — 52% of ordinary output ready to use, another 33% fixable within half an hour, but only 11% on the hardest versions (other labs' judges were stricter: 42% and 8%). Mollick is candid about the caveats — fictional assignments, AI judging itself, spot-checks, only the 28% of job tasks doable at a computer — and about cost: the game ran about $1,900 of API, the film about $4,000. His warning deserves the pull quote, because it is the human-capital version of today's lead: the pipeline that produces experts is the work now being automated.</p>
+<div class="pullquote">"If companies hand that work to AI because it is cheaper, they save money now and run out of experts later."<span class="attr">Ethan Mollick, One Useful Thing</span></div>
+<p>His close is practical: try something very ambitious over the holidays, and "pay attention to the choices the AI makes — that will tell you far more about where AI is than anything you could read." After Albert's identical invitation in your likes, consider it seconded.</p>
+
+<h2 class="headline"><a href="https://newsletter.pragmaticengineer.com/p/the-pulse-anthropic-and-microsoft-3ae">Anthropic &amp; Microsoft Teaming Up to Stop Capable Open Models?</a></h2>
+<div class="byline">The Pragmatic Engineer · Gergely Orosz · 17 Dec · read in full</div>
+<p class="lede">Gergely Orosz's thesis is blunt: open models are eating the closed labs' business, and the response is regulation — identity verification for downloads now, pre-approval of releases next — that freezes the market for incumbents. Regulatory capture, aimed mainly at Chinese open models.</p>
+<p>The evidence he marshals: on Vercel, open-model spend is 31% of the total against 3% in May, the closed share falling from 97% to 69% in about six months; Uber's per-token costs fell sharply on open models, Pinterest's by 90%, AT&amp;T swapped Claude out. Anthropic is public at a $1.5 trillion valuation while GLM-5.3 and DeepSeek 4.1 substitute for Opus 5.5 on almost all work — price cuts cannibalise, and better closed models get caught within months. So: regulation. Dario Amodei is "very involved in advocating for strong guardrails," including bills that would block model releases, internal ones included, with public redacted risk reports. Satya Nadella called on 8 December for cloud providers to "know the customers who are accessing AI models"; the next day came the bipartisan TRACE bill — Hugging Face and GitHub must verify identities for model uploads and downloads, fines to $50,000 — ending "open" on US platforms and targeting "foreign adversary models." Tim Sweeney's verdict: handing "a monopoly on math to government agencies and aspiring corporate monopolists hell bent on regulatory capture." The collateral — Fireworks, Modal, Baseten, OpenRouter, OpenCode, Factory — has no seat at the table. Orosz's end-state warning: America blocks open models, Chinese models take Europe and Asia on price, and that is still better for the incumbents than share erosion.</p>
+<div class="takeaway"><b>Takeaway</b>Read alongside Voyager: the door is being built from both sides — partner-gating inside the labs, identity-gating in law. For an Indian builder, the practical hedge is fluency across open and closed models alike, before the choice is made for you.</div>
+
+<h2 class="headline"><a href="https://simonwillison.net/2026/Dec/21/claude-5-6/">Claude 5.6, Provided Anthropic Will Let Them Work for You</a></h2>
+<div class="byline">Simon Willison · 21 Dec · read in full</div>
+<p class="lede">Willison's review of Sonnet and Opus 5.6 — same prices, major upgrades, doubled holiday limits — is overshadowed, deliberately, by the restriction: Anthropic will block Claude from helping with LLM pretraining research. Safety framing, he argues, but also pulling up the ladder on recursive self-improvement.</p>
+<p>Co-founder Sam McCandlish, quoted: "Starting with our next Opus model, we'll block research on LLM pretraining… models are getting increasingly capable at discovering compute multipliers… I don't want Claude to feed an intelligence explosion that humans can't control… Our own research models don't have these limits." The developer backlash has already produced "MITNC-1.0" — MIT plus NO CLAUDE — a source-available licence excluding Anthropic, present in roughly 11,000 repositories. Meanwhile the models themselves: Artificial Analysis puts Opus 5.6 max at 65 on its Intelligence Index, three points over Fable 5.2 and ten over Opus 5.5, at under half Fable's cost per task; even Opus low (59) beats Opus 5.5 max (55). Willison's own tests include an SFO-turned-stomping-mech animation from the iPhone app, a 50-minute all-code "most AI-slop video" in which the model rendered its own audio as an image to check levels by vision (both Claude and Astra independently named their slop character "Gary"), and pelican-on-a-bicycle SVGs at all five effort levels. December's frontier set — Opus 5.6, Gemini 4 Neon, GPT-6.3 Astra — may yet gain a DeepSeek Christmas drop; v3 launched on Christmas Day 2024.</p>
+<div class="takeaway"><b>Takeaway</b>The licence revolt is the tell: developers will accept capability limits, but not asymmetry — a model that may accelerate its maker's research and no one else's. Watch whether MITNC spreads or fades; it is a real-time referendum on the door.</div>
+
+<div class="footer-note">Edition 89 · Tuesday, 22 December 2026 · Seven new saves, three Substacks, one frontier with a new door. Carried over, still unmarked: the music-only fan edits and the unintelligible clip from earlier editions. Try something ambitious over the holidays — and go for a walk.</div>
+</div>
+</body>
+</html>
