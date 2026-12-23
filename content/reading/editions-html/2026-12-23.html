@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"/>
+<title>The Unread Pile — Edition 90 — Make Something Agents Want</title>
+<style>
+  :root { --ink:#1a1a1a; --paper:#faf8f2; --red:#a31621; --rule:#d8d2c4; --muted:#6b675c; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family: Georgia, 'Times New Roman', serif; background:var(--paper); color:var(--ink); line-height:1.62; }
+  .page { max-width:1080px; margin:0 auto; padding:0 28px 60px; }
+  .masthead { text-align:center; border-bottom:4px double var(--ink); padding:34px 0 18px; }
+  .masthead .kicker { font-family:Arial,Helvetica,sans-serif; font-size:12px; letter-spacing:5px; text-transform:uppercase; color:var(--muted); }
+  .masthead h1 { font-size:64px; font-weight:900; letter-spacing:-1px; margin:8px 0 4px; }
+  .masthead .tagline { font-style:italic; color:var(--muted); font-size:17px; }
+  .dateline { display:flex; justify-content:space-between; font-family:Arial,Helvetica,sans-serif; font-size:12.5px; color:var(--muted); border-bottom:1px solid var(--ink); padding:9px 2px; text-transform:uppercase; letter-spacing:1px; }
+  .honest { background:#fdf3e3; border:1px solid #e5d3a8; padding:14px 18px; margin:18px 0 6px; font-size:15px; }
+  .sec-label { font-family:Arial,Helvetica,sans-serif; font-size:11px; letter-spacing:3px; text-transform:uppercase; color:var(--red); border-bottom:2px solid var(--red); padding-bottom:6px; margin:26px 0 14px; font-weight:bold; }
+  h2.headline { font-size:34px; line-height:1.15; font-weight:800; margin:6px 0 8px; }
+  h2.headline a, h3.headline a { color:inherit; text-decoration:none; }
+  h2.headline a:hover, h3.headline a:hover { color:var(--red); }
+  h3.headline { font-size:24px; line-height:1.25; font-weight:800; margin:4px 0 6px; }
+  .byline { font-family:Arial,Helvetica,sans-serif; font-size:12px; color:var(--muted); text-transform:uppercase; letter-spacing:1px; margin-bottom:10px; }
+  p { margin-bottom:13px; font-size:16.5px; }
+  .lede { font-size:18.5px; }
+  .lede::first-letter { font-size:52px; float:left; line-height:0.85; padding:4px 8px 0 0; font-weight:900; color:var(--red); }
+  .pullquote { border-top:3px solid var(--red); border-bottom:3px solid var(--red); margin:20px 0; padding:14px 6px; font-size:23px; line-height:1.35; font-style:italic; font-weight:bold; text-align:center; color:#2b2b2b; }
+  .pullquote .attr { display:block; margin-top:8px; font-size:12px; font-style:normal; font-family:Arial,Helvetica,sans-serif; letter-spacing:2px; text-transform:uppercase; color:var(--muted); font-weight:normal; }
+  .stat-strip { display:grid; grid-template-columns:repeat(4,1fr); border:2px solid var(--ink); margin:20px 0 6px; background:#fff; }
+  .stat { padding:14px 10px; text-align:center; border-right:1px solid var(--rule); }
+  .stat:last-child { border-right:none; }
+  .stat .num { font-size:28px; font-weight:900; color:var(--red); font-family:Arial,Helvetica,sans-serif; }
+  .stat .lbl { font-size:11px; font-family:Arial,Helvetica,sans-serif; text-transform:uppercase; letter-spacing:1px; color:var(--muted); }
+  .chart-box { border:1px solid var(--rule); background:#fff; padding:16px; margin:18px 0; }
+  .chart-box h4 { font-family:Arial,Helvetica,sans-serif; font-size:12px; letter-spacing:2px; text-transform:uppercase; color:var(--muted); margin-bottom:10px; }
+  .chart-box figcaption { font-size:12.5px; color:var(--muted); margin-top:8px; font-family:Arial,Helvetica,sans-serif; }
+  .flow { display:flex; align-items:stretch; gap:0; margin:16px 0; font-family:Arial,Helvetica,sans-serif; }
+  .flow .step { flex:1; background:#fff; border:1.5px solid var(--ink); padding:12px 10px; font-size:13.5px; line-height:1.45; }
+  .flow .step b { display:block; font-size:12px; letter-spacing:1px; text-transform:uppercase; color:var(--red); margin-bottom:4px; }
+  .flow .arrow { align-self:center; font-size:22px; padding:0 6px; color:var(--red); font-weight:900; }
+  .takeaway { background:#fdf3e3; border-left:5px solid var(--red); padding:14px 18px; margin:18px 0; font-size:16px; }
+  .takeaway b { display:block; font-family:Arial,Helvetica,sans-serif; font-size:12px; letter-spacing:2px; text-transform:uppercase; color:var(--red); margin-bottom:6px; }
+  hr.sep { border:none; border-top:1px solid var(--rule); margin:28px 0 4px; }
+  table.data { width:100%; border-collapse:collapse; font-size:14.5px; }
+  table.data th { font-family:Arial,Helvetica,sans-serif; font-size:11px; letter-spacing:1px; text-transform:uppercase; text-align:left; border-bottom:2px solid var(--ink); padding:8px 6px; }
+  table.data td { border-bottom:1px solid var(--rule); padding:8px 6px; vertical-align:top; }
+  .brief { border-top:1px solid var(--rule); padding:14px 0 4px; }
+  .brief p { font-size:15.5px; }
+  .footer-note { margin-top:34px; border-top:4px double var(--ink); padding-top:14px; font-size:14px; color:var(--muted); font-style:italic; text-align:center; }
+  .bar-row { display:flex; align-items:center; gap:10px; font-family:Arial,Helvetica,sans-serif; font-size:13px; margin:6px 0; }
+  .bar-row .bl { width:230px; text-align:right; }
+  .bar-row .bv { font-weight:bold; }
+  .bar { height:16px; background:var(--red); }
+  .bar.alt { background:#2b5ea7; }
+  .bar.grey { background:#b9b2a2; }
+</style>
+</head>
+<body>
+<div class="page">
+<div class="masthead">
+<div class="kicker">The Daily Paper From Your Own Saves</div>
+<h1>The Unread Pile</h1>
+<div class="tagline">Everything you saved, read properly — so you don't have to pretend you will.</div>
+</div>
+<div class="dateline"><span>Edition 90</span><span>Wednesday, 23 December 2026</span><span>Built from the Substacks · X blocked</span></div>
+
+<div class="honest"><b>An honest note before the news.</b> X refused this browser all morning — HTTP 403 on your Likes and Bookmarks, repeatedly, with no challenge to solve — so none of your new saves could be read, and none are marked used. They stay new and will be pulled on the next run that gets through, exactly as on the blocked mornings last week. So today's paper is carried by three Substacks, each read in full: Lenny's conversation with Suno's Jack Brody (the complete transcript), Latent Space on Y Combinator reinventing itself for AI, and The Pragmatic Engineer's essay-challenge winners. They turn out to be one argument in three rooms: building just got cheap, so the scarce thing moved — to taste, to guardrails, and to knowing what to point the machine at.</div>
+
+<div class="sec-label">The Lead · From the Substacks</div>
+<h2 class="headline"><a href="https://latent.space/p/yc-ai/">Make Something Agents Want</a></h2>
+<div class="byline">Latent Space · Jared Friedman, Y Combinator · 21 Dec</div>
+<p class="lede">Y Combinator's motto has been "make something people want" for twenty years. Jared Friedman, a YC partner and Scribd cofounder, told Latent Space that a growing share of the batch is now making something <i>agents</i> want — email inboxes for agents, phone numbers for agents, databases agents choose because they are easiest to spin up and don't block bots. That sentence is the smallest version of the biggest change in the piece. The larger version: YC companies now routinely go from zero to <b>$2 million in annual recurring revenue during the three-month batch</b>. Friedman doesn't think a single company ever did that before AI. Some reach $10 million ARR with four people. And YC itself — an accelerator, supposedly — wrote more code in nine months than in its first twenty years.</p>
+<p>The chart that started the conversation was mocked online as vibe-coded slop: YC's codebase, under a million lines from 2007 (when Paul Graham wrote Hacker News) to the end of 2025, then past <b>four million lines</b> in nine months after the team spent Christmas break building with Claude Code. Friedman's defence is not really about the lines. It is that YC has quietly been a software company all along — application review, Bookface, Work at a Startup, cofounder matching, Startup School — and always wanted to give founder software away free, Google-style, funded by the Airbnb-and-Stripe money printer in the basement. The binding constraint was a software team that grew by roughly one person a year to about a dozen. That constraint is gone. Now Bookface is becoming an operating stack for founders — sales CRM, marketing, customer research, fundraising, hiring, legal paperwork — plus the unglamorous automation of incorporating roughly 250 companies a batch, which Friedman calls the most automated back office of any venture firm. Public versions are planned over the next year, aimed at the two-founder companies ordinary SaaS vendors can't make money serving.</p>
+<div class="stat-strip">
+<div class="stat"><div class="num">$2M</div><div class="lbl">ARR reached inside one batch, now routine</div></div>
+<div class="stat"><div class="num">4M+</div><div class="lbl">Lines of YC code, from under 1M in 20 years</div></div>
+<div class="stat"><div class="num">4</div><div class="lbl">People on some $10M ARR teams</div></div>
+<div class="stat"><div class="num">2:1</div><div class="lbl">Salespeople to engineers on early teams</div></div>
+</div>
+<p>Three mechanisms underneath are worth stealing. First, <b>partners coding again</b>: most YC partners were founders who stopped programming as their companies grew; with coding agents most are building again, which Friedman says restores the empathy Paul Graham got from fixing Hacker News outages at night — and makes YC, now effectively a midsize software company, an ideal early customer for its own startups. Second, <b>post-training is back</b>: YC's Office Hours Simulator — a talking AI avatar of a YC partner, assembled from five portfolio companies' tools — runs on GLM, an open model. The Harvey-era lesson was that general models outran specialised ones; now open models are close enough that a little post-training wins a specific task, cheaply, with Claude Code or Codex doing the work. Third, <b>software has COGS again</b>: for decades serving another user cost almost nothing; now inference is a real per-user cost, consumer agents must cover their free users, and compute itself is rationed — YC's GPU cluster with Together AI booked out almost immediately, and Friedman has come around to data centres in space because governments keep making them unbuildable on Earth.</p>
+<div class="chart-box"><h4>YC's codebase: twenty years, then nine months</h4>
+<div class="bar-row"><span class="bl">2007–2025 (hand-typed era)</span><div class="bar grey" style="width:50px"></div><span class="bv">&lt;1M lines</span></div>
+<div class="bar-row"><span class="bl">Nine months of 2026</span><div class="bar" style="width:200px"></div><span class="bv">4M+ lines</span></div>
+<div class="bar-row"><span class="bl">Hard tech share of batch, before</span><div class="bar grey" style="width:25px"></div><span class="bv">5–10%</span></div>
+<div class="bar-row"><span class="bl">Hard tech share, latest batch</span><div class="bar alt" style="width:60px"></div><span class="bv">20%+</span></div>
+<figcaption>Source: Latent Space, "How Y Combinator Reinvented Itself for AI", read in full including the transcript. Figures are Friedman's.</figcaption></div>
+<p>The hiring inversion is the detail to sit with. Engineering teams are shrinking — an engineer with coding agents, Friedman says, would have been a 100x engineer three years ago — but enterprise sales teams are not, because buyers still want a human. Hence two salespeople per engineer, the reverse of the old ratio. And his moat heresy: founders obsess over moats far too early; anyone could have cloned Stripe from its public docs, Dropbox was dismissed as a thin layer over storage, and large software businesses turn out to be protected in ways invisible from outside. Even as copying gets easier, he thinks the worry is misplaced — the scarce thing is not defensibility on day one, it is finding the thing people (or agents) actually want, fast enough to pivot several times inside one batch.</p>
+<div class="pullquote">"Make something people want" is becoming "make something agents want" — and agents are already choosing your database for you.<span class="attr">After Jared Friedman, Latent Space</span></div>
+<div class="takeaway"><b>Takeaway</b>Two audits for your own work. One: where do agents already touch your product — and does it block bots, or is it the easiest thing for an agent to spin up? Supabase won that contest by accident; Amazon blocking agents is, per Friedman and Graham, an opening for a startup. Two: if your team's constraint was "how much can a dozen people build", that constraint just moved. What would you give away free if building were nearly free?</div>
+<p style="font-size:14px;color:var(--muted)">Source: <a href="https://latent.space/p/yc-ai/">Latent Space — How Y Combinator Reinvented Itself for AI</a></p>
+
+<hr class="sep"/>
+<div class="sec-label">From the Substacks · Product</div>
+<h3 class="headline"><a href="https://www.lennysnewsletter.com/p/why-ai-is-creating-a-boom-of-new">Suno's Answer to "Who Is This For?" Is "Yes"</a></h3>
+<div class="byline">Lenny's Newsletter · Jack Brody, CPO of Suno · 22 Dec · Full transcript read</div>
+<p class="lede">Jack Brody spent a decade at Snap, rising from designer to head of product, and now leads product, design, growth and data science at Suno, the AI music company Lenny calls one of the fastest-growing and most under-the-radar consumer businesses in AI. The product wisdom Brody took as gospel — define your audience tightly, pick a niche, focus relentlessly — is the first thing he says AI flipped. Candidates keep asking whether Suno is for consumers or pros. His answer: "yes". The same model serves someone who has never made music and a Grammy-winning producer, and both get the same magic moment. He gives three reasons, and only the first is about the model.</p>
+<p>One: foundation models naturally span use cases — the same technology identifies a rash on his two-year-old and builds a stem-splitting prototype against an internal API. Two: small teams can now build so much more that breadth is compulsory — if you don't, a rival will. Three, the Suno-specific one: the extremes reinforce each other. Nike puts shoes on Michael Jordan to sell shoes to everyone else; a favourite artist using your tool legitimises it for beginners, and pro adoption builds the industry legitimacy that won Suno its partnerships. On rights, Brody is careful: V6 was retrained from the ground up with Warner Music, BMG and Believe, revenue sharing with participating rights holders began at launch — Warner's CEO called it a watershed, the first AI company paying royalties — with opt-in consent, and artist remixing with clear attribution coming next. He does not resolve what earlier models trained on; the transcript leaves that exactly where Lenny put it, as the elephant in the room.</p>
+<div class="flow">
+<div class="step"><b>Create</b>Type a few words, get two songs back</div><div class="arrow">→</div>
+<div class="step"><b>Return</b>Come back to listen to what you made</div><div class="arrow">→</div>
+<div class="step"><b>Remix</b>Listening sparks the next idea</div><div class="arrow">→</div>
+<div class="step"><b>Publish</b>Others hear it, learn, become creators</div>
+</div>
+<p>The design detail that carries the whole strategy: <b>every prompt returns two songs</b>. It teaches non-determinism (same prompt, a hundred different outputs), it gives the user agency — creativity as a stack of choices — and it harvests preference data, the flywheel that keeps Suno's model ahead. With a warning attached: over-tune to aggregate preference and you get only pop; taste has to be defended against your own data. Retention, Brody says, is the hardest metric to move because a product's nature sets its ceiling; step changes need a second layer of product-market fit, lightning striking again on top of the first. Suno's most retention-correlated behaviour is not the viral birthday song — infrequent, unretentive — but making a song you're proud of and coming back to listen to it: creation as frictionless as consumption, an hour of making instead of an hour of doom-scrolling. The durable use cases are the unobvious ones: daily journaling, faith, songs for toddlers. And the PM heresy that rhymes with Friedman's sales ratio: AI means <i>more</i> PMs per engineer, not fewer — a PM never managed eight engineers, they managed the output of eight engineers, and that output just quintupled.</p>
+<div class="pullquote">"The only people who are definitely wrong are the people who think they are definitely right. The right posture is aggressive curiosity, not complete conviction."<span class="attr">Jack Brody, on hiring and strategy</span></div>
+<p>His strategy method is worth the price alone: hold the North Star loosely, then think in flywheels rather than lines — find the loop where one behaviour makes the next more likely, know which part of it matters most (for Suno, all roads lead back to creation), and accelerate that. Emergent behaviour is the expansion map: users were already setting their songs to visuals with other tools, so Suno's move into video starts from strength and solves generative video's blank-canvas problem — you're making a music video for your song. Even the failure story is instructive: Snap's 2018 redesign, ranking your messaging feed algorithmically, was the right TikTok insight applied to the wrong surface; what actually reignited growth was rebuilding Android to be fast. He is a sceptic of learning from failures — a failure has a million possible causes, a success has a specific one you can double down on.</p>
+<div class="takeaway"><b>Takeaway</b>Ask of your own product what Brody asks of Suno: what is the behaviour most correlated with retained users, and is it the viral one or the quiet one? Then check your two-output equivalent — the small design choice that teaches the technology, gives agency, and generates preference data at once. If you don't have one, that's the feature.</div>
+<p style="font-size:14px;color:var(--muted)">Source: <a href="https://www.lennysnewsletter.com/p/why-ai-is-creating-a-boom-of-new">Lenny's Newsletter — Why AI is creating a boom of new artists</a></p>
+
+<hr class="sep"/>
+<div class="sec-label">From the Substacks · Engineering</div>
+<h3 class="headline"><a href="https://newsletter.pragmaticengineer.com/p/essay-challenge-part-2">A Third of the Factory Is Guardrails</a></h3>
+<div class="byline">The Pragmatic Engineer · Essay challenge winners, Part 2 · 22 Dec</div>
+<p class="lede">Gergely Orosz marked five years of The Pragmatic Engineer with an essay contest — nearly a hundred engineers writing about how AI tools changed their work since 2024 — and Part 2 covers the last three categories: building the software factory, organisational change from the inside, and veteran reflections. Read together, the winners describe the same job from three altitudes. Cate Huston, CTO of Twill, building the factory. Brittany Ellich, moving from GitHub to Bluesky, living inside the org change. Adam Tornhill, forty years a programmer, deciding what to stop doing. The through-line is not speed. It is what speed costs, and who pays.</p>
+<p>Huston's winning essay starts with Meta's own numbers: code changes to internal platforms up 220%, changes reaching users up only 36%, major incidents up 40%, firefighting time up 70%. Output is not the problem; turning output into business value is. Her definition is deliberately plain — "a guardrail is a way to prevent problems" — and her discipline changed in one sentence: competent humans rarely make the same mistake twice, AI will make it endlessly, so every bug now spawns the question "how do we guard against this <i>class</i> of problem?", sometimes five follow-ups of increasing complexity. Her measured answer to how much output should be guardrails: <b>around a third</b> of merged PRs, intuition confirmed by data. In September her CI spend exceeded her AI spend — the factory runs overnight and on weekends, CI standing guard while humans rest — and she splits costs into base (paid either way) and velocity (a function of output, judged against what it delivered).</p>
+<div class="chart-box"><h4>Meta's AI output paradox (via Huston, Reuters)</h4>
+<div class="bar-row"><span class="bl">Internal code changes</span><div class="bar" style="width:220px"></div><span class="bv">+220%</span></div>
+<div class="bar-row"><span class="bl">Changes reaching users</span><div class="bar alt" style="width:36px"></div><span class="bv">+36%</span></div>
+<div class="bar-row"><span class="bl">Major incidents</span><div class="bar grey" style="width:40px"></div><span class="bv">+40%</span></div>
+<div class="bar-row"><span class="bl">Firefighting time</span><div class="bar grey" style="width:70px"></div><span class="bv">+70%</span></div>
+<figcaption>And at Twill: ~1/3 of merged PRs are guardrails; September CI spend &gt; AI spend. Source: The Pragmatic Engineer, Part 2, read in full.</figcaption></div>
+<p>Ellich's winner is the human version of the same ledger. Leaving GitHub's billing team — one of thirty engineers — for Bluesky, she learned trust-and-safety work she'd never done, with AI-generated data and experiments, and concludes generalists will outnumber specialists: expand your skillset so no single skill can be replaced overnight, get involved in infrastructure, product, marketing, sales. Large teams, she says flatly, no longer make sense — and she hates what that implies for workforce cuts, while hoping latent demand for software means more, smaller companies rather than fewer jobs. Then the honest cost: being AI-pilled is exhausting. Constantly re-rolling her setup, context-switching, security guardrails she never wanted to learn, an always-on culture she hasn't mastered, a workday that swings from features to comms to user interviews. Her advice to her kids: do lots of different things, follow what sparks joy.</p>
+<p>Tornhill, the veteran winner, wrote his final hand-typed line in September 2025 and isn't going back: 2–3x average speedup, TDD abandoned after 25 years because one agentic iteration now spans tens of red-green-refactor cycles. His replacement discipline is the one to copy: <b>enforce what you don't inspect</b>. He never reads all AI-generated code; he spends 90% of review time on high-level tests that form the human/agent abstraction boundary, with maintainability checked by deterministic tools — linters, code-health checks via MCP — because "we don't want to bet the future of our codebase on Claude having a good day". Uncertainty sets the autonomy dial: a local bug fix needs only evidence (a failing test first — though agents have responded by deleting the test), while research-grade features keep the human in the loop, because inspecting an LLM summary is not learning. And the unsolved problem is developer experience: decision fatigue. Agents compress the timeline and remove manual coding's natural pacing, so he caps himself at one focus task plus one background agent, and rarely sustains agentic coding beyond a couple of hours without a long break.</p>
+<table class="data">
+<tr><th>Winner</th><th>Altitude</th><th>The rule</th></tr>
+<tr><td>Cate Huston, Twill</td><td>The factory</td><td>~1/3 of output is guardrails; guard the class, not the bug</td></tr>
+<tr><td>Brittany Ellich, Bluesky</td><td>The org</td><td>Generalists over specialists; large teams no longer make sense</td></tr>
+<tr><td>Adam Tornhill, CodeScene</td><td>The craft</td><td>Enforce what you don't inspect; review the tests, not the lines</td></tr>
+</table>
+<p>Orosz's own synthesis across 82 spotlighted essays from 27 countries: 2026 was about figuring out agents; non-tech companies got far more ambitious (one senior engineer replacing agency teams); career changes everywhere; writing is thinking again because agents need documentation; more change than ever, including long-postponed refactors finally getting done; blurred roles, PMs prototyping and engineers mocking up UI; and top-down AI mandates were unexpectedly rare. Note how that last one rhymes with yesterday's Mollick: the gains are bottom-up and single-player until someone builds the multiplayer layer.</p>
+<div class="takeaway"><b>Takeaway</b>Budget the third. If your agent workflow has no line item for guardrails — tests as the abstraction boundary, deterministic checks, CI running while you sleep — you are running Meta's numbers: output up, incidents up faster. And cap the human: one focus task, one background agent, real breaks. Decision fatigue is now an engineering constraint, not a mood.</div>
+<p style="font-size:14px;color:var(--muted)">Source: <a href="https://newsletter.pragmaticengineer.com/p/essay-challenge-part-2">The Pragmatic Engineer — Essay challenge, Part 2</a></p>
+
+<hr class="sep"/>
+<div class="sec-label">The Argument, Assembled</div>
+<h3 class="headline">Cheap Building, Expensive Judgement</h3>
+<p>Put the three rooms together and a single economy appears. Friedman: a dozen people can now build what needed five hundred, companies hit $2 million ARR inside a batch, and the customer is increasingly an agent. Brody: when the model serves everyone, focus stops meaning a narrow audience and starts meaning a flywheel — and taste must be defended against your own preference data, or everything collapses to pop. Huston, Ellich and Tornhill: a third of the factory's output is guardrails, the generalist outlives the specialist, and the veteran reviews tests instead of lines because attention, not typing, is the constraint. Nobody in today's paper is short of building capacity. Everybody is short of the same three things: knowing what to build, knowing whether it's good, and knowing when to stop. That is the job now — for the founder, the PM, and the engineer alike. Which is also, not coincidentally, the one part none of them could delegate.</p>
+<div class="footer-note">How this edition was built. X blocked this browser all morning (HTTP 403 on Likes and Bookmarks, no challenge offered), so no new saves could be read and none are marked used — they stay new for the next run. Three Substacks were read in full: Lenny's Suno conversation from its complete transcript, Latent Space on YC including its write-up and transcript, and The Pragmatic Engineer's essay-challenge Part 2. Sources as linked. The Unread Pile is built from Rakshit's likes and bookmarks, read in full. Edition 90 · Wednesday, 23 December 2026.</div>
+
+</div>
+</body>
+</html>
