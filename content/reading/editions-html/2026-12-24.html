@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"/>
+<title>The Unread Pile — Edition 91 — 2.3 Million Leads, 270 Conjectures</title>
+<style>
+  :root { --ink:#1a1a1a; --paper:#faf8f2; --red:#a31621; --rule:#d8d2c4; --muted:#6b675c; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family: Georgia, 'Times New Roman', serif; background:var(--paper); color:var(--ink); line-height:1.62; }
+  .page { max-width:1080px; margin:0 auto; padding:0 28px 60px; }
+  .masthead { text-align:center; border-bottom:4px double var(--ink); padding:34px 0 18px; }
+  .masthead .kicker { font-family:Arial,Helvetica,sans-serif; font-size:12px; letter-spacing:5px; text-transform:uppercase; color:var(--muted); }
+  .masthead h1 { font-size:64px; font-weight:900; letter-spacing:-1px; margin:8px 0 4px; }
+  .masthead .tagline { font-style:italic; color:var(--muted); font-size:17px; }
+  .dateline { display:flex; justify-content:space-between; font-family:Arial,Helvetica,sans-serif; font-size:12.5px; color:var(--muted); border-bottom:1px solid var(--ink); padding:9px 2px; text-transform:uppercase; letter-spacing:1px; }
+  .honest { background:#fdf3e3; border:1px solid #e5d3a8; padding:14px 18px; margin:18px 0 6px; font-size:15px; }
+  .sec-label { font-family:Arial,Helvetica,sans-serif; font-size:11px; letter-spacing:3px; text-transform:uppercase; color:var(--red); border-bottom:2px solid var(--red); padding-bottom:6px; margin:26px 0 14px; font-weight:bold; }
+  h2.headline { font-size:34px; line-height:1.15; font-weight:800; margin:6px 0 8px; }
+  h2.headline a, h3.headline a { color:inherit; text-decoration:none; }
+  h2.headline a:hover, h3.headline a:hover { color:var(--red); }
+  h3.headline { font-size:24px; line-height:1.25; font-weight:800; margin:4px 0 6px; }
+  .byline { font-family:Arial,Helvetica,sans-serif; font-size:12px; color:var(--muted); text-transform:uppercase; letter-spacing:1px; margin-bottom:10px; }
+  p { margin-bottom:13px; font-size:16.5px; }
+  .lede { font-size:18.5px; }
+  .lede::first-letter { font-size:52px; float:left; line-height:0.85; padding:4px 8px 0 0; font-weight:900; color:var(--red); }
+  .pullquote { border-top:3px solid var(--red); border-bottom:3px solid var(--red); margin:20px 0; padding:14px 6px; font-size:23px; line-height:1.35; font-style:italic; font-weight:bold; text-align:center; color:#2b2b2b; }
+  .pullquote .attr { display:block; margin-top:8px; font-size:12px; font-style:normal; font-family:Arial,Helvetica,sans-serif; letter-spacing:2px; text-transform:uppercase; color:var(--muted); font-weight:normal; }
+  .stat-strip { display:grid; grid-template-columns:repeat(4,1fr); border:2px solid var(--ink); margin:20px 0 6px; background:#fff; }
+  .stat { padding:14px 10px; text-align:center; border-right:1px solid var(--rule); }
+  .stat:last-child { border-right:none; }
+  .stat .num { font-size:28px; font-weight:900; color:var(--red); font-family:Arial,Helvetica,sans-serif; }
+  .stat .lbl { font-size:11px; font-family:Arial,Helvetica,sans-serif; text-transform:uppercase; letter-spacing:1px; color:var(--muted); }
+  .chart-box { border:1px solid var(--rule); background:#fff; padding:16px; margin:18px 0; }
+  .chart-box h4 { font-family:Arial,Helvetica,sans-serif; font-size:12px; letter-spacing:2px; text-transform:uppercase; color:var(--muted); margin-bottom:10px; }
+  .chart-box figcaption { font-size:12.5px; color:var(--muted); margin-top:8px; font-family:Arial,Helvetica,sans-serif; }
+  .flow { display:flex; align-items:stretch; gap:0; margin:16px 0; font-family:Arial,Helvetica,sans-serif; }
+  .flow .step { flex:1; background:#fff; border:1.5px solid var(--ink); padding:12px 10px; font-size:13.5px; line-height:1.45; }
+  .flow .step b { display:block; font-size:12px; letter-spacing:1px; text-transform:uppercase; color:var(--red); margin-bottom:4px; }
+  .flow .arrow { align-self:center; font-size:22px; padding:0 6px; color:var(--red); font-weight:900; }
+  .takeaway { background:#fdf3e3; border-left:5px solid var(--red); padding:14px 18px; margin:18px 0; font-size:16px; }
+  .takeaway b { display:block; font-family:Arial,Helvetica,sans-serif; font-size:12px; letter-spacing:2px; text-transform:uppercase; color:var(--red); margin-bottom:6px; }
+  hr.sep { border:none; border-top:1px solid var(--rule); margin:28px 0 4px; }
+  table.data { width:100%; border-collapse:collapse; font-size:14.5px; }
+  table.data th { font-family:Arial,Helvetica,sans-serif; font-size:11px; letter-spacing:1px; text-transform:uppercase; text-align:left; border-bottom:2px solid var(--ink); padding:8px 6px; }
+  table.data td { border-bottom:1px solid var(--rule); padding:8px 6px; vertical-align:top; }
+  .brief { border-top:1px solid var(--rule); padding:14px 0 4px; }
+  .brief p { font-size:15.5px; }
+  .footer-note { margin-top:34px; border-top:4px double var(--ink); padding-top:14px; font-size:14px; color:var(--muted); font-style:italic; text-align:center; }
+  .bar-row { display:flex; align-items:center; gap:10px; font-family:Arial,Helvetica,sans-serif; font-size:13px; margin:6px 0; }
+  .bar-row .bl { width:230px; text-align:right; }
+  .bar-row .bv { font-weight:bold; }
+  .bar { height:16px; background:var(--red); }
+  .bar.alt { background:#2b5ea7; }
+  .bar.grey { background:#b9b2a2; }
+</style>
+</head>
+<body>
+<div class="page">
+<header class="masthead">
+<div class="kicker">Your saves, read properly &middot; plus the Substacks</div>
+<h1>The Unread Pile</h1>
+<div class="tagline">Generation is cheap now. Verification is the bottleneck — in science, in agent work, and in a pharma plant in Ambernath.</div>
+</header>
+<div class="dateline"><span>Edition 91</span><span>Thursday, 24 December 2026</span><span>Bengaluru</span></div>
+
+<div class="honest"><b>An honest note before the news.</b> X blocked your Likes and Bookmarks again this morning — both pages returned HTTP 403, the same wall as yesterday. No saves were read, none were marked used, and your watermark is unchanged, so everything you saved stays new for tomorrow's run. Today's paper is therefore carried by three pieces from your Substack pool, each read in full: Latent Space on Anthropic's Claude Conjectures, Leverage Loops on the control loop as the real AI skill, and The Loggical Investor's deep dive on Supriya Lifescience. One through-line runs through all three: producing candidates — hypotheses, agent output, factory capacity — has become the easy part. Proving they are worth something is where the work now sits.</div>
+
+<div class="sec-label">From the Substacks &middot; Lead story &middot; Latent Space</div>
+<h2 class="headline"><a href="https://latent.space/p/ainews-claude-conjectures/">2.3 Million Leads, 270 Conjectures</a></h2>
+<div class="byline">Latent Space &middot; AI News &middot; 17 December 2026 &middot; Read in full</div>
+
+<p class="lede">Anthropic let Claude agents loose on public genomic and protein data for eleven weeks, and the agents did what agents now do best: they produced an avalanche. An estimated 2.3 million unique research leads. Then came the part that should interest anyone who builds with these systems — the funnel that turned an avalanche into something a scientist could actually use. Other agents investigated 331,000 flagged leads. Sixty thousand were posted to a forum for human review, and scientists engaged with about 2,000 of them. Seventeen scientists reviewed 690 highly ranked leads. Two hundred and seventy survived manual curation — roughly one hundredth of one per cent of where the process started. That catalogue, published openly with evidence, limitations and references for each entry, is Claude Conjectures. And Anthropic is putting up to a hundred million dollars behind testing whether any of it is true.</p>
+
+<img src="https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/3505f849-9d3a-4d54-ad32-4e6b77acfb3c/image.png?t=1797564645" alt="Latent Space illustration for Claude Conjectures" style="width:100%;border:1px solid #d8d2c4;margin:10px 0;"/>
+
+<div class="stat-strip">
+<div class="stat"><div class="num">2.3M</div><div class="lbl">Research leads generated</div></div>
+<div class="stat"><div class="num">270</div><div class="lbl">Curated conjectures published</div></div>
+<div class="stat"><div class="num">0.012%</div><div class="lbl">Survival rate through the funnel</div></div>
+<div class="stat"><div class="num">$100M</div><div class="lbl">On offer to test them</div></div>
+</div>
+
+<p>Read the funnel as an engineering diagram, not a publicity number. At every stage, a different kind of judgement does the filtering. Agents check the literature, look for supporting data and narrow each claim to what the evidence actually supports. Claude and the scientists rank what remains on impact, likelihood of being true, novelty and quality. Humans engage where engagement is scarcest — a forum where sixty thousand leads competed for the attention of scientists who touched about two thousand. The final cut is manual. This is the honest architecture of agent work at scale: generation is nearly free, so the system is mostly a series of sieves, and the scarcest sieve is expert human attention.</p>
+
+<figure class="chart-box">
+<h4>The conjectures funnel — log scale, because linear would be invisible</h4>
+<svg viewBox="0 0 900 240" width="100%" role="img" aria-label="Funnel from 2.3 million leads to 270 conjectures">
+<rect x="10" y="10" width="860" height="34" fill="#a31621"/><text x="20" y="32" fill="#fff" font-family="Arial" font-size="15" font-weight="bold">2,300,000 leads generated by Claude agents</text>
+<rect x="10" y="52" width="680" height="34" fill="#c14a52"/><text x="20" y="74" fill="#fff" font-family="Arial" font-size="15" font-weight="bold">331,000 flagged and investigated by other agents</text>
+<rect x="10" y="94" width="520" height="34" fill="#2b5ea7"/><text x="20" y="116" fill="#fff" font-family="Arial" font-size="15" font-weight="bold">60,000 posted for human review (~2,000 engaged)</text>
+<rect x="10" y="136" width="330" height="34" fill="#5b84bd"/><text x="20" y="158" fill="#fff" font-family="Arial" font-size="15" font-weight="bold">690 reviewed by 17 scientists</text>
+<rect x="10" y="178" width="200" height="34" fill="#1a1a1a"/><text x="20" y="200" fill="#fff" font-family="Arial" font-size="15" font-weight="bold">270 published</text>
+</svg>
+<figcaption>Widths are illustrative on a compressed scale. The point is the shape: each stage is a different judge, and the last judges are people.</figcaption>
+</figure>
+
+<p>What is in the catalogue? Forty-four conjectures concern genetic codes alone. The most consequential suggests a possible twenty-third genetically encoded amino acid in soil bacteria, beyond the twenty-two known. Latent Space is careful here, and the catalogue itself is too: several blind tests fell short of their thresholds, and a modification to the protein after it was made could explain the observation. It remains an open conjecture, labelled as one. That labelling matters. Each entry carries its potential significance, its supporting evidence, its limitations and its references — the artefact is designed to be checked, not admired. Anthropic reports experimental evidence for four selected early examples. The overall experimental success rate of the catalogue is, as yet, unknown. Anyone quoting the 270 as 270 discoveries is misreading the paper; they are 270 well-formed questions.</p>
+
+<p>Then there is the detail buried in a figure that tells you where model capability is heading. In a twenty-four-hour test, a single agent built on an unreleased internal model — called Model 7 in the paper — generated more top-rated leads than a hundred Opus 5.5 agents working together. Ten Model 7 agents roughly matched a hundred Mythos 5.2 agents. Top-rated has a precise meaning here: leads were scored blind, two or three times each, on a five-point rubric from minor observations up to discoveries with implications across biology, guided by around fifty scientist-assessed examples; scores of four or five count. Note what the rubric measures — impact <i>if the claim is true</i>. It does not measure truth. In a separate rederivation test, where models were given the underlying evidence with species names hidden, Model 7 recovered the central claim in 99.7 per cent of attempts, against 97 per cent for Model 4 and 91 per cent for Mythos 5.2. Without the data, it recovered almost nothing. That is a clean result about inference from evidence, and it is not a result about experimental validity. The experiments still have to be run, in wet labs, by people.</p>
+
+<div class="pullquote">Generation is nearly free. The system is mostly sieves — and the scarcest sieve is expert attention.<span class="attr">The through-line of this edition</span></div>
+
+<p>Which is why the grant programme is the cleverest part of the design. Each conjecture can attract one initial grant: a hundred and twenty thousand dollars in cash, including up to twenty thousand of institutional overhead, plus a hundred thousand dollars in Claude credits valid for twelve months. Universities and nonprofits worldwide can apply, including postdocs and students with a principal investigator's approval; rolling reviews start in January 2027. Claude assists the application review, but Anthropic's scientists decide, on rigour, feasibility, expertise, commitment to open results and biosecurity. Grantees are asked to publish within six months, including inconclusive findings. Their institutions keep the results and the intellectual property, and Anthropic takes no publication-approval rights. In other words, Anthropic has crowdsourced the verification step it cannot parallelise itself, and paid for the negative results too — which is exactly the part academic incentives usually punish.</p>
+
+<p>Latent Space places this against Dario Amodei's 2024 argument that powerful AI could compress fifty to a hundred years of biological progress into five to ten, with the latency of physical experiments as the binding constraint even under massive parallelism. Anthropic opened its own biology lab in September to start testing Claude's ideas. The grant programme is the same insight at larger scale: if hypotheses are abundant and experiments are slow, you buy experiments. The open question the piece ends on is the right one — what does science as a human pursuit look like when the hypothesis supply is effectively unlimited and the human job becomes picking winners from a machine-generated pile? For a product builder, the translation is direct. Your agents will generate more candidate features, analyses, support resolutions and growth experiments than your team can evaluate. The moat moves to the funnel: the rubric, the blind scoring, the cheap test that kills most candidates early, and the willingness to publish — at least internally — the inconclusive results so the next run starts smarter.</p>
+
+<div class="takeaway"><b>Takeaway for you</b>When you design an agent workflow, budget for the sieves, not the generator. A rubric scored blind, a cheap falsification step, and a rule that negative results get written down will do more for quality than a better prompt. Anthropic just spent up to $100M learning that in public.</div>
+<p><a href="https://latent.space/p/ainews-claude-conjectures/">Read the original at Latent Space</a></p>
+
+<hr class="sep"/>
+<div class="sec-label">From the Substacks &middot; Leverage Loops</div>
+<h2 class="headline"><a href="https://leverageloops.substack.com/p/the-control-loop-is-the-skill">The Control Loop Is the Skill</a></h2>
+<div class="byline">Brandon Galang &middot; Leverage Loops &middot; Read in full</div>
+
+<p class="lede">Brandon Galang went back to his five-year Yale MBA reunion and noticed the conversation had moved. A year earlier, classmates reacted to a Deep Research demo with disbelief. This year, the AI conversations were already running before he joined them — a former banker with a working app prototype and real buyer interest, a marketer analysing sentiment at a scale that would have been infeasible by hand, a go-to-market strategist iterating slides with an agent, an animator pushing Claude Code into a complex interactive front end. Everyone was more bullish. And Galang came away more convinced that the hard part is not what people expect. It is not prompting. It is task and environment design: what context the agent sees, what state it can trust, how quickly you can inspect the output, and how easily you recover from a bad step.</p>
+
+<p>The four reunion stories are really one story told four ways, and the differences are the lesson. The banker's prototype worked because the task was friendly: a simple CRUD-style app, no multi-tenancy, no production deployment, no permissions model, no compliance surface. That is not a criticism — it is why it worked. The artefact only had to make an idea tangible enough for a buyer to react to. The prototype created feedback, and feedback was the product. The marketer's sentiment analysis had the same shape: the model can inspect, cluster and summarise; the work tolerates exploration; value arrives before any clean production pipeline exists. In both cases, the human chose work that already fits what models and harnesses are good at. Galang calls that the easiest win, and for most non-technical users it is the right starting point.</p>
+
+<p>The strategist's workflow is the instructive middle case. She delegated to AI the way she once delegated to a junior analyst: make a version of this slide, try a different phrasing, duplicate first and keep the original, compare, reject the bad ones, apply my comments. The loop was tight, the output visible, the original preserved, the cost of a bad suggestion low. She approved everything and never trusted the agent across a long chain of invisible decisions. Galang's judgement is balanced: her caution helped her, and it also left upside on the table, because the same loop could support more ambitious work. But she had the essential thing. She had a loop.</p>
+
+<div class="flow">
+<div class="step"><b>Prototype</b>Enough structure to create feedback. Perfection not required.</div><div class="arrow">&rarr;</div>
+<div class="step"><b>Analysis</b>Source material the agent can inspect and cluster.</div><div class="arrow">&rarr;</div>
+<div class="step"><b>Slides</b>Visible reversibility. Original preserved, bad options cheap.</div><div class="arrow">&rarr;</div>
+<div class="step"><b>Animation</b>Intent preserved over time; refactor when structure is wrong.</div>
+</div>
+
+<p>The animator is the cautionary tale, and it is the most valuable part of the piece. He was technical, he had taste, he had a real project, and he was literally coding — the domain where agents should shine. But the task had a nasty shape: multiple interactive components and motion states layered into one screen, where the static structure must be designed around the intended movement from the start. Incremental edits get you far on a static screen; motion changes the constraints. So the workflow spiralled. He added comments to files, wrote more instructions, told Claude to save meticulous notes, fed annotated screenshots back in. Every move makes sense in isolation. Together, they made it worse: the comments preserved stale reasoning inside the codebase, some of it wrong, and now the agent was reading old assumptions as current source of truth. The files got heavier, the context noisier, and the screenshots likely lacked the fidelity to map a subtle animation fault to the exact code that needed to change. The screen needed a structural refactor. The agent kept being asked for tweaks.</p>
+
+<div class="pullquote">AI makes the first version easier. It also makes the wrong path feel productive for longer.<span class="attr">After Brandon Galang, Leverage Loops</span></div>
+
+<p>That sentence deserves to be pinned above every agent workflow you run. When a task is shaped well, the tool feels like magic. When it is shaped poorly, people prompt harder — more detail, more context, more rules, more screenshots — and stack band-aid on band-aid until the underlying files are jumbled beyond repair. Often, Galang says, the setup is the problem. A simple prompt works beautifully when the agent is grounded in the project; a detailed prompt fails when the environment fights the work. The ceiling comes from the setup: state you can trust, outputs that show whether they worked, a feedback loop tight enough for the precision of the task.</p>
+
+<p>He ends with four questions that amount to a design checklist for knowledge work with agents. When can the agent explore? When does it need a plan? When should you preserve the original? When should you stop tweaking and change the structure? Notice how these map onto the lead story. Anthropic's conjectures funnel is a control loop at institutional scale: exploration is unbounded, the plan is the rubric, the original evidence is preserved in each catalogue entry, and the structure — grants for independent testing — changes when tweaking the generator stops being the bottleneck. The same questions apply to your own stack, from the morning newspaper pipeline to the stock scans: where is state trusted, where is output inspectable, and where are you prompting harder at a problem that is actually structural?</p>
+
+<div class="takeaway"><b>Takeaway for you</b>Audit one workflow this week against the four questions. If you find yourself adding instructions to compensate for stale state or invisible output, stop tweaking and fix the loop — preserve originals, make results checkable, and give the agent a structure that matches the work.</div>
+<p><a href="https://leverageloops.substack.com/p/the-control-loop-is-the-skill">Read the original at Leverage Loops</a></p>
+
+<hr class="sep"/>
+<div class="sec-label">From the Substacks &middot; The Loggical Investor</div>
+<h2 class="headline"><a href="https://theloggicalinvestor.substack.com/p/supriya-lifescience-the-growth-story">Capacity Is Not Value: Supriya Lifescience Beyond the Core API</a></h2>
+<div class="byline">The Loggical Investor &middot; Christmas deep dive &middot; Read in full &middot; Author holds no position</div>
+
+<p class="lede">The Loggical Investor opens with a bakery. Buying a new oven gives a bakery the ability to produce more cakes; unless customers order more and the extra sales justify the investment, the oven alone does not make it a better business. Supriya Lifescience — a maker of active pharmaceutical ingredients, the active substances inside tablets, capsules and injections — is his case study in that distinction. The established API business, specialised across anaesthetics, antihistamines, vitamins and other niches, remains the core. Around it, the company is building formulation development, exploring GLP-1 opportunities, expanding manufacturing and growing a contract development and manufacturing business. The question the piece asks, patiently and in stages, is which of those initiatives have crossed from capability into commercial value — and what the crossing costs while you wait.</p>
+
+<div class="stat-strip">
+<div class="stat"><div class="num">~₹1,000 cr</div><div class="lbl">FY27 revenue aspiration, retained</div></div>
+<div class="stat"><div class="num">23–25%</div><div class="lbl">Revised FY27 EBITDA margin guide</div></div>
+<div class="stat"><div class="num">32–35%</div><div class="lbl">Earlier margin target, now dropped</div></div>
+<div class="stat"><div class="num">~₹60 cr</div><div class="lbl">Ambernath FY27 expense impact</div></div>
+</div>
+
+<p>The near-term facts are sobering, and the piece does not flinch from them. The second quarter of FY27 brought regulatory disruptions across Latin American markets, delays in commercialising the new Ambernath formulation facility, and pressure from raw-material and solvent costs; the stock corrected sharply, by more than twenty to forty per cent over a few sessions. Quarterly EBITDA margin fell to about twenty-two per cent. Management kept the roughly one-thousand-crore revenue aspiration for FY27 but cut the margin guidance from thirty-two to thirty-five per cent down to twenty-three to twenty-five. Ambernath, commissioned and capitalised during FY26, is currently incurring substantial operating expenses with negligible revenue — an estimated sixty-crore impact in FY27, around six percentage points of margin pressure — and a delayed European audit makes a meaningful FY27 contribution unlikely. Management's longer-term markers are a revenue breakeven around a hundred and sixty to two hundred crore for the plant, with potential of four hundred and fifty to five hundred crore once approvals land and it scales. Those are possibilities, the author stresses, not established business.</p>
+
+<figure class="chart-box">
+<h4>Four stages every initiative must cross</h4>
+<div class="flow">
+<div class="step"><b>1. Capability</b>Develop the molecule, build the plant, hire the scientists.</div><div class="arrow">&rarr;</div>
+<div class="step"><b>2. Commercialisation</b>Regulatory clearance, customer qualification, first orders.</div><div class="arrow">&rarr;</div>
+<div class="step"><b>3. Utilisation</b>Volumes rise; fixed costs spread across more units.</div><div class="arrow">&rarr;</div>
+<div class="step"><b>4. Returns</b>Incremental profit justifies the capital committed.</div>
+</div>
+<figcaption>The piece's framework. Most growth stories are sold at stage one and judged, eventually, at stage four.</figcaption>
+</figure>
+
+<p>Against that, the evidence of genuine progress is specific. Research headcount is up to ninety scientists across three centres — two for APIs, one for formulations — from sixty-plus a year earlier, and permanent employees rose about eighteen per cent to 607. Four new APIs were developed and commercialised in FY26, with technology transfer done under a first-time-right validation approach, and process patents filed on two of them. The pipeline ambition is four to five new APIs and ten to fifteen formulations a year — targets, not guarantees. In formulations, twelve were developed in FY26 with around thirty finished-dosage products under development. The eye-catching item is a novel semaglutide tablet formulation, patent filed, with a different binding agent and claimed better absorption; management has approached Novo Nordisk to explore it. The author is explicit: approaching an innovator is not a partnership, the claims are unvalidated, and the programme belongs in the optionality column until regulatory milestones and customer commitments exist. A separate GLP-1 development and supply discussion with a leading Indian generics company sits in the same column.</p>
+
+<p>The strongest commercial evidence sits in contract manufacturing. One CMO project has entered the commercial phase with committed production volumes extending over the next decade; two more are at advanced stages of finalisation. A liquid anaesthetic product has been commercialised and receives regular monthly supplies, with a related CMO arrangement still awaiting a formal term sheet — two developments the author warns not to conflate. And the ten-year exclusive supply agreement with DSM-Firmenich for riboflavin, vitamin B2, signed in May 2023, has grown from an initial peak estimate of about forty crore to thirty to thirty-five crore in FY26, with management expecting it to approach sixty crore in FY27. Its larger value may be as a reference: serving a demanding global customer demonstrates quality, documentation and regulatory reliability in a way that opens doors — management says it already has, into discussions with other large companies for APIs and advanced intermediates. But a ten-year term is not a minimum purchase commitment, and each new customer still requires audits, qualification and contracts.</p>
+
+<table class="data">
+<tr><th>Initiative</th><th>Stage today</th><th>What would prove it</th></tr>
+<tr><td>New APIs</td><td>Commercialised; four in FY26</td><td>Repeatable sales and contribution margins</td></tr>
+<tr><td>CMO / CDMO</td><td>One project commercial, decade-long volumes; two near finalisation</td><td>Signed contracts, disclosed economics</td></tr>
+<tr><td>Ambernath formulations</td><td>Commissioned; negligible revenue; EU audit delayed</td><td>Regulated-market access, utilisation, mix</td></tr>
+<tr><td>GLP-1 formulations</td><td>Patent filed; innovator approached</td><td>Validation, customer commitment, launch</td></tr>
+<tr><td>Lote / Patalganga capacity</td><td>Lote expanded; Patalganga cleared for phased build</td><td>Utilisation and return on capital employed</td></tr>
+</table>
+
+<p>Regulatory credentials underpin all of it: twenty-one US Drug Master Files, eleven Certificates of Suitability, registrations across Brazil, Korea and China, more than five hundred customer audit approvals, and a surprise USFDA inspection of the Lote plant in February 2026 that closed with one minor observation, addressed, and an Establishment Inspection Report issued. The author adds the necessary caution — credentials are facility- and product-specific. Lote's clean inspection does not approve Ambernath, and registrations create the ability to compete, not orders. There is even a small data-quality flag of the kind you would want in a small-cap file: installed capacity figures differ between the annual report and quarterly materials — 1,050 kilolitres against 934 — possibly different reporting bases, but worth reconciling. Capacity at Lote rose from 597 to 932 kilolitres per day with a new module, utilisation is reported at seventy-four per cent, two more production blocks are being planned, and FY26 capital expenditure was a hundred and fifty-two crore, largely Ambernath.</p>
+
+<p>The verdict is a tracking brief, not a tip — the author discloses he holds no shares. Do not dismiss the business for a difficult quarter; do not value the options as if they were earnings either. Watch new-API sales, conversion of the two CMO projects, Ambernath's regulatory and customer-conversion timelines — two separate clocks, neither fully in the company's control — resolution of the Latin American disruptions, utilisation, and above all the returns on the capital now employed. It is the bakery test, applied quarterly. For your own small-cap work, where governance evidence decides, this is a useful template: stage every claim, separate credentials from conversion, and make management's guidance carry its own revision history in plain sight.</p>
+
+<div class="takeaway"><b>Takeaway for you</b>Steal the four-stage test for any capacity story — capability, commercialisation, utilisation, returns — and refuse to pay stage-four prices for stage-one evidence. Supriya's next proof points are CMO contract conversion and Ambernath utilisation, not announcements.</div>
+<p><a href="https://theloggicalinvestor.substack.com/p/supriya-lifescience-the-growth-story">Read the original at The Loggical Investor</a></p>
+
+<div class="footer-note">Edition 91 &middot; Thursday, 24 December 2026 &middot; X was unreachable this morning (HTTP 403 on Likes and Bookmarks); no saves were read or marked used, and they carry over to tomorrow. Today's three stories are from your Substack pool — Latent Space, Leverage Loops and The Loggical Investor — each read in full. Merry Christmas Eve.</div>
+</div>
+
+</body>
+</html>
