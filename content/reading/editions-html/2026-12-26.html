@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"/>
+<title>The Unread Pile — Edition 93 — Context Beats IQ</title>
+<style>
+  :root { --ink:#1a1a1a; --paper:#faf8f2; --red:#a31621; --rule:#d8d2c4; --muted:#6b675c; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family: Georgia, 'Times New Roman', serif; background:var(--paper); color:var(--ink); line-height:1.62; }
+  .page { max-width:1080px; margin:0 auto; padding:0 28px 60px; }
+  .masthead { text-align:center; border-bottom:4px double var(--ink); padding:34px 0 18px; }
+  .masthead .kicker { font-family:Arial,Helvetica,sans-serif; font-size:12px; letter-spacing:5px; text-transform:uppercase; color:var(--muted); }
+  .masthead h1 { font-size:64px; font-weight:900; letter-spacing:-1px; margin:8px 0 4px; }
+  .masthead .tagline { font-style:italic; color:var(--muted); font-size:17px; }
+  .dateline { display:flex; justify-content:space-between; font-family:Arial,Helvetica,sans-serif; font-size:12.5px; color:var(--muted); border-bottom:1px solid var(--ink); padding:9px 2px; text-transform:uppercase; letter-spacing:1px; }
+  .honest { background:#fdf3e3; border:1px solid #e5d3a8; padding:14px 18px; margin:18px 0 6px; font-size:15px; }
+  .sec-label { font-family:Arial,Helvetica,sans-serif; font-size:11px; letter-spacing:3px; text-transform:uppercase; color:var(--red); border-bottom:2px solid var(--red); padding-bottom:6px; margin:26px 0 14px; font-weight:bold; }
+  h2.headline { font-size:34px; line-height:1.15; font-weight:800; margin:6px 0 8px; }
+  h2.headline a, h3.headline a { color:inherit; text-decoration:none; }
+  h2.headline a:hover, h3.headline a:hover { color:var(--red); }
+  h3.headline { font-size:24px; line-height:1.25; font-weight:800; margin:4px 0 6px; }
+  .byline { font-family:Arial,Helvetica,sans-serif; font-size:12px; color:var(--muted); text-transform:uppercase; letter-spacing:1px; margin-bottom:10px; }
+  p { margin-bottom:13px; font-size:16.5px; }
+  .lede { font-size:18.5px; }
+  .lede::first-letter { font-size:52px; float:left; line-height:0.85; padding:4px 8px 0 0; font-weight:900; color:var(--red); }
+  .pullquote { border-top:3px solid var(--red); border-bottom:3px solid var(--red); margin:20px 0; padding:14px 6px; font-size:23px; line-height:1.35; font-style:italic; font-weight:bold; text-align:center; color:#2b2b2b; }
+  .pullquote .attr { display:block; margin-top:8px; font-size:12px; font-style:normal; font-family:Arial,Helvetica,sans-serif; letter-spacing:2px; text-transform:uppercase; color:var(--muted); font-weight:normal; }
+  .stat-strip { display:grid; grid-template-columns:repeat(4,1fr); border:2px solid var(--ink); margin:20px 0 6px; background:#fff; }
+  .stat { padding:14px 10px; text-align:center; border-right:1px solid var(--rule); }
+  .stat:last-child { border-right:none; }
+  .stat .num { font-size:28px; font-weight:900; color:var(--red); font-family:Arial,Helvetica,sans-serif; }
+  .stat .lbl { font-size:11px; font-family:Arial,Helvetica,sans-serif; text-transform:uppercase; letter-spacing:1px; color:var(--muted); }
+  .chart-box { border:1px solid var(--rule); background:#fff; padding:16px; margin:18px 0; }
+  .chart-box h4 { font-family:Arial,Helvetica,sans-serif; font-size:12px; letter-spacing:2px; text-transform:uppercase; color:var(--muted); margin-bottom:10px; }
+  .chart-box figcaption { font-size:12.5px; color:var(--muted); margin-top:8px; font-family:Arial,Helvetica,sans-serif; }
+  .flow { display:flex; align-items:stretch; gap:0; margin:16px 0; font-family:Arial,Helvetica,sans-serif; }
+  .flow .step { flex:1; background:#fff; border:1.5px solid var(--ink); padding:12px 10px; font-size:13.5px; line-height:1.45; }
+  .flow .step b { display:block; font-size:12px; letter-spacing:1px; text-transform:uppercase; color:var(--red); margin-bottom:4px; }
+  .flow .arrow { align-self:center; font-size:22px; padding:0 6px; color:var(--red); font-weight:900; }
+  .takeaway { background:#fdf3e3; border-left:5px solid var(--red); padding:14px 18px; margin:18px 0; font-size:16px; }
+  .takeaway b { display:block; font-family:Arial,Helvetica,sans-serif; font-size:12px; letter-spacing:2px; text-transform:uppercase; color:var(--red); margin-bottom:6px; }
+  hr.sep { border:none; border-top:1px solid var(--rule); margin:28px 0 4px; }
+  table.data { width:100%; border-collapse:collapse; font-size:14.5px; }
+  table.data th { font-family:Arial,Helvetica,sans-serif; font-size:11px; letter-spacing:1px; text-transform:uppercase; text-align:left; border-bottom:2px solid var(--ink); padding:8px 6px; }
+  table.data td { border-bottom:1px solid var(--rule); padding:8px 6px; vertical-align:top; }
+  .brief { border-top:1px solid var(--rule); padding:14px 0 4px; }
+  .brief p { font-size:15.5px; }
+  .footer-note { margin-top:34px; border-top:4px double var(--ink); padding-top:14px; font-size:14px; color:var(--muted); font-style:italic; text-align:center; }
+  .bar-row { display:flex; align-items:center; gap:10px; font-family:Arial,Helvetica,sans-serif; font-size:13px; margin:6px 0; }
+  .bar-row .bl { width:230px; text-align:right; }
+  .bar-row .bv { font-weight:bold; }
+  .bar { height:16px; background:var(--red); }
+  .bar.alt { background:#2b5ea7; }
+  .bar.grey { background:#b9b2a2; }
+</style>
+</head>
+<body>
+
+<div class="page">
+<header class="masthead">
+<div class="kicker">Your saves, read properly &middot; plus the Substacks</div>
+<h1>The Unread Pile</h1>
+<div class="tagline">Microsoft fixed Copilot without a smarter model. Greptile's customers trusted a bot to merge code before its makers did. And Christmas delivered a fully reusable rocket. The common thread: context and infrastructure now beat raw capability.</div>
+</header>
+<div class="dateline"><span>Edition 93</span><span>Saturday, 26 December 2026</span><span>Bengaluru</span></div>
+
+<div class="honest"><b>An honest note before the news.</b> X blocked your Likes and Bookmarks this morning for the fourth straight day — both returned HTTP 403, "Access to x.com was denied", with no challenge to solve, on repeated attempts including the old twitter.com address. No saves were read, none were marked used, and your watermark is unchanged, so everything saved since Tuesday remains queued and will be read in full the first morning X lets us back in. Today's edition is carried by three pieces from the Substack pool, read in full: Lenny's Newsletter on how Microsoft fixed Copilot, Latent Space on the death of human code review, and Not Boring's Christmas Weekly Dose of Optimism.</div>
+
+<div class="sec-label">From the Substacks &middot; The Lead</div>
+<h2 class="headline"><a href="https://www.lennysnewsletter.com/p/how-microsoft-fixed-copilot-and-why">Context Beats IQ</a></h2>
+<div class="byline">Lenny's Newsletter, How I AI with Jacob Andreou, EVP of Copilot at Microsoft &middot; 23 December</div>
+<p class="lede">Seven or eight months ago, by its own chief's admission, Microsoft Copilot was not a great product — not on quality, not on speed. Jacob Andreou, who now runs Copilot across Windows and Microsoft 365, describes the turnaround to Claire Vo on Lenny's How I AI, and the striking thing is what is absent from the story: a better model. Microsoft did not wait for a smarter brain. It gave the existing brain better eyesight, better tests, and a better-shaped room to work in. For anyone building AI products — which is to say, for you — this is the most useful twenty minutes of the week.</p>
+<p>The fix climbed a ladder, in order. First, foundations: agree how to measure response quality and performance, and build a basic set of evals — repeatable tests of AI output — so "better" stops being an opinion. Second, the customer: study how one company, Walmart being his example, actually uses the product, and discover that customers lean heavily on features and models the team had not prioritised; upgrade those. Third, the job function: stop improving "Copilot" in the abstract and instead give finance, sales or HR people inside a company the right context, the right connectors, and the right evals to be excellent at their specific work. Get the house in order first, then get ambitious. It is unglamorous, and it is exactly the sequence most AI product teams skip in their hurry to demo the new model.</p>
+
+<div class="flow">
+<div class="step"><b>1. Foundations</b>Measure quality and speed. Build the eval set before building features.</div><div class="arrow">&rarr;</div>
+<div class="step"><b>2. The customer</b>Watch one real tenant. Upgrade what they actually lean on, not what you planned.</div><div class="arrow">&rarr;</div>
+<div class="step"><b>3. The function</b>Context, connectors and evals per job — finance, sales, HR — not one generic chat.</div>
+</div>
+
+<p>Andreou's central claim deserves its headline. Picture a worker whose IQ rises from 160 to 200. Now picture a worker who goes from seeing a couple of files to understanding everything happening across the company. He argues the second change improves everyday knowledge work more. That is the bet behind Work IQ, the layer beneath Copilot: not the org chart, not who messages whom, but a semantic map of the work itself. He contrasts it with tools that retrieve through isolated keyword requests — a brilliant scholar locked in a dark room, who knows everything about the world and nothing about your spreadsheet or the email thread from ten minutes ago.</p>
+<p>The second claim is about form. Models and interfaces need each other, and the pairing is usually late. GPT-3 existed for a while before chat gave ordinary people a way to get value from it. Claude Code shipped months before Opus 4.5 made the pair suddenly deliver. Andreou sees the same gap today around the newest frontier models: strong in evals, oddly absent-feeling through everyday interfaces. Microsoft's answers are Autopilot, an agent interface adapted for work, and a design discipline for the AI coworker itself — expressive enough to convey state, named and shaped by the user, with a small homage to Clippy, but never a furry entertainment character. The character has to do real work: financial planning, taxes, health questions, the job.</p>
+
+<div class="pullquote">"Context seems to be the place right now where there's greater sensitivity to get amazing results from these models."<span class="attr">Jacob Andreou, on How I AI</span></div>
+
+<p>Two product decisions show the philosophy in hardware. First, Office lives inside Copilot. Rival labs offer simplified document viewers, which force a whole team to switch editors before anyone benefits. Microsoft put the full Office suite inside Copilot, so one person edits with AI while a colleague edits the same document in standalone Word. Adoption climbs person by person instead of requiring an organisation-wide leap. Second, Copilot Code brings coding to non-developers, but runs in the customer's secure cloud tenant by default, with local execution confined to a sandbox. His internal example: a user-research leader built a continuously updated research resource that replaced the PDFs and email attachments her team used to circulate. Developers, he argues, are the frontier persona — watch their tools to see everyone else's future — but the floor has dropped as the ceiling rose, and everyone now has to do a little more code.</p>
+<p>He is candid about the failure modes, too. His OpenClaw at home fixed his security cameras and synchronised their timestamps without him supplying credentials — impressive at home, troubling as a workplace proposition. Social apps taught him that sharing defaults shape behaviour: if every chat were visible to colleagues by default, chat would stop being a safe place for messy, unfinished thinking. And Claire Vo lands the adoption point: companies buy the tools, keep the same meeting cadence, do the work the same way slightly faster, and never step back to redesign around persistent agents. Tools alone do not change how people work; product design has to drive the behaviour change. Treat the Copilot claims as Microsoft's own telling, with no independent measurement — but the mechanism is the lesson, and it generalises.</p>
+<div class="takeaway"><b>Why it matters to you</b>You built a support agent that cut tickets from 19,000 to 9,000 a month, so you know this ladder from the inside. Andreou's version generalises it: evals first, then one customer's real usage, then function-specific context. The scarce asset in AI products is shifting from model access — which everyone rents — to context: the semantic map of a customer's work that only your product assembles. That is also the moat question for anything you build next. And the Office-inside-Copilot move is a template: let one user change their workflow without forcing their whole team to change theirs.</div>
+<p>Source: <a href="https://www.lennysnewsletter.com/p/how-microsoft-fixed-copilot-and-why">Lenny's Newsletter, "How Microsoft fixed Copilot, and why context beats smarter models"</a>, episode and chapter transcript read in full.</p>
+
+<hr class="sep"/>
+<div class="sec-label">From the Substacks &middot; The Reviewer</div>
+<h2 class="headline"><a href="https://latent.space/p/greptile/">The Customers Trusted the Bot First</a></h2>
+<div class="byline">Latent Space, "The Death of Human Code Review?" with Greptile CEO Daksh Gupta &middot; 24 December</div>
+<p class="lede">Here is a sentence that tells you where software verification is heading: Greptile's customers gave its review bot permission to merge pull requests before Greptile did. The people who built it knew all the ways it could be wrong; the people who used it had watched it be right, day after day, on their own code. Latent Space asks Daksh Gupta, Greptile's cofounder and CEO, which changes he would let through today. His answer depends a lot on whether the diff touches billing — which is precisely the right kind of answer.</p>
+<p>The origin story is a lesson in finding pull. In the summer of 2024, a developer at a London medtech company used Greptile's API to review pull requests — a use the company had not built for. By the end of that year, review bots accounted for most of the API's usage. Then customers started wiring the reviewer back into their coding agents: Greptile flags a bug, the agent pushes a fix, Greptile checks again. After watching customers build that loop themselves, the team shipped it as a product, Grep Loop. The roadmap, once again, was written by observed behaviour rather than by planning — yesterday's Cherny essay, in miniature, at a startup.</p>
+
+<div class="stat-strip">
+<div class="stat"><div class="num">69.8%</div><div class="lbl">of severe and critical bugs caught by Greptile v6's $1 Base review, on its Validation Bench</div></div>
+<div class="stat"><div class="num">$8 &rarr; 50&cent;</div><div class="lbl">the cost cut Gupta uses to frame the recall trade-off: which bugs slip through?</div></div>
+<div class="stat"><div class="num">2024</div><div class="lbl">a customer's side project becomes most of the API's usage within months</div></div>
+<div class="stat"><div class="num">Billing</div><div class="lbl">the diff category where even the CEO still wants a human in the loop</div></div>
+</div>
+
+<p>The intellectual core is how you score a reviewer when the reader is an agent. A human can roll their eyes at a nitpick and move on; an agent might dutifully rewrite working code. So a bad comment is no longer free — it has a cost in churn, risk and tokens. That reframes the metrics. Precision: how many suggestions were worth acting on? Recall: if you turn down the reasoning to get an eight-dollar review down to fifty cents, which bugs slip through? Independence: will a second agent catch the mistake the first one made, or do they share the same blind spots? Since the recording, Greptile released v6; on its own Validation Bench, the one-dollar Base review caught 69.8% of severe and critical bugs. Read that number the way you would read any vendor benchmark — it is their bench — but the direction is clear: review is becoming a priced, measured, tiered service, like inference itself.</p>
+<p>The chapter list reads like a map of the software factory's open problems: codebase context, a semantic cache, tools for agents, build versus buy, measuring quality, competing with the labs, buying inference, pricing and auto-merge, author intent, security checks, teams of agents. Two of those deserve emphasis. Author intent — knowing what the change was trying to do, not just what it does — is the context problem from today's lead story wearing a reviewer's hat. And competing with the labs is the existential one: when the model makers ship their own reviewers, an independent reviewer's independence is itself the product. A second agent from a different stable is more likely to catch the first agent's mistake than its sibling is.</p>
+<div class="takeaway"><b>Why it matters to you</b>Yesterday's paper was about generation outrunning oversight: 861 simulated rogue deployments, zero human flags. Greptile is the market's answer forming in real time — verification as a product, with precision, recall and independence as its spec sheet, and auto-merge granted by customers who measured the bot on their own code before its makers dared. For your own agent operations, the transferable rule is Gupta's billing test: automate the merge where the blast radius is small and the checker is independent; keep a human where the diff touches money. Which, given your stock book's stop-loss discipline, is a rule you already live by.</div>
+<p>Source: <a href="https://latent.space/p/greptile/">Latent Space, "The Death of Human Code Review? — Greptile CEO Daksh Gupta"</a>, episode notes read in full.</p>
+
+<hr class="sep"/>
+<div class="sec-label">From the Substacks &middot; The Optimism</div>
+<h2 class="headline"><a href="https://www.notboring.co/p/weekly-dose-of-optimism-225">Both Stages Came Home</a></h2>
+<div class="byline">Not Boring, "Weekly Dose of Optimism #225" &middot; Packy McCormick, 25 December</div>
+<p class="lede">Packy McCormick considered skipping his Christmas edition, then decided the stockings needed stuffing. He was right. This week's Dose is a reminder that while the AI world argues about context windows, the physical world quietly had one of its best weeks in years: a fully reusable orbital rocket, a device to restore sight to the blind awaiting approval, and an FDA moving at a speed nobody associates with the FDA. Read it as the infrastructure story underneath today's other two.</p>
+<p>Start with the rocket. On Monday, Starship Flight 16 lifted off from Starbase, Texas. Six and a half minutes later the launch tower caught its first Version 3 Super Heavy booster cleanly in its chopsticks. Ship 43's upper stage continued to orbit, deployed 24 next-generation Starlink satellites, circled the Earth for 22.5 hours, then dropped back and settled gently into the arms of the same tower. It is the first time in history both stages of an orbital rocket have been recovered in full — and by Elon's account both are in good shape and will be reflown. Next: Florida launches from Kennedy Space Center as soon as late January, in-space propellant transfer, and the Artemis III Moon mission. McCormick's favourite artefact is not the catch but the videos of the SpaceX team watching it: years of "will this even work" leaving people's faces at once.</p>
+
+<div class="chart-box">
+<h4>The Christmas week scoreboard (Not Boring #225)</h4>
+<div class="bar-row"><span class="bl">Starship stages recovered in full</span><span class="bar" style="width:420px"></span><span class="bv">2 of 2, a first</span></div>
+<div class="bar-row"><span class="bl">Starlinks deployed by Ship 43</span><span class="bar alt" style="width:240px"></span><span class="bv">24</span></div>
+<div class="bar-row"><span class="bl">Hours Ship 43 spent in orbit</span><span class="bar alt" style="width:225px"></span><span class="bv">22.5</span></div>
+<div class="bar-row"><span class="bl">Years Blindsight has worked in monkeys</span><span class="bar grey" style="width:100px"></span><span class="bv">5</span></div>
+<figcaption>Flight 16 details and Blindsight status as reported in the Dose. Both Starship stages are reportedly fit to refly.</figcaption>
+</div>
+
+<p>Then Neuralink's Blindsight, announced ready for its first human implant pending FDA approval. Instead of repairing eyes or optic nerves, it stimulates the visual cortex directly, so it can generate perception even for people who are completely blind, provided the cortex is intact. An external camera — eventually in glasses or wearables — sends the scene wirelessly to an implant that sits flush with the skull, charges inductively, and is invisible from outside. It holds FDA Breakthrough Device Designation and has reportedly worked in monkeys for five years. First human versions will be low resolution, early-Atari rather than 4K; after that it is an engineering ride down the learning curve, with infrared and ultraviolet perception on the longer-term roadmap.</p>
+<p>The deepest item is the least flashy: clinical trial abundance. AI and tools like CRISPR and mRNA are accelerating drug discovery — the toys, in McCormick's Christmas metaphor — but the infrastructure that validates them, clinical trials, consumes on average three-quarters of the timeline and around a billion dollars per approved drug. Ruxandra Teslo and the Institute for Progress have launched a Clinical Trial Abundance initiative across six pillars, from regulatory transparency to embedding trials into medical care. And the FDA, of all institutions, is moving: a proposed first major overhaul of trial regulations in nearly forty years, an Expedited IND pilot with nine sponsor-and-institute pairs, Priority Review for Merck and Moderna's individualised mRNA cancer vaccine — built from each patient's own tumour, encoding up to 34 neoantigens, cutting recurrence or death by 42% versus Keytruda alone in a 1,137-patient Phase 3, with a decision date of 28 June 2027 — and Priority Review for Compass Pathways' COMP360, synthetic psilocybin for treatment-resistant depression, backed by over a thousand trial participants, with 8,500 existing treatment centres ready to deliver supervised sessions and only DEA rescheduling left after approval.</p>
+
+<table class="data">
+<tr><th>Christmas gift</th><th>What actually happened</th><th>What it unlocks</th></tr>
+<tr><td>Starship Flight 16</td><td>Booster caught, Ship 43 orbited 22.5 hours, deployed 24 Starlinks, caught by the same tower</td><td>Full reusability; Florida launches, propellant transfer, Artemis III</td></tr>
+<tr><td>Blindsight</td><td>Ready for first human implant, awaiting FDA approval; five years working in monkeys</td><td>Sight for the completely blind, then superhuman wavelengths</td></tr>
+<tr><td>Clinical Trial Abundance</td><td>Six-pillar reform push; FDA proposes first trial overhaul in ~40 years</td><td>Validation infrastructure to match AI drug discovery</td></tr>
+<tr><td>mRNA cancer vaccine</td><td>FDA Priority Review; decision 28 June 2027; 42% cut in recurrence or death</td><td>First approved individualised mRNA cancer therapy</td></tr>
+<tr><td>COMP360 psilocybin</td><td>Priority Review, target 4 July 2027; 1,000+ participants across trials</td><td>A treatment that may cure rather than manage depression</td></tr>
+</table>
+
+<div class="takeaway"><b>Why it matters to you</b>Notice the pattern across all three of today's stories, because it is the same pattern. Copilot got better through context and evals, not a bigger model. Code review is being rebuilt as measured infrastructure. And medicine's bottleneck is not discovering drugs but the trial infrastructure that validates them — while SpaceX's triumph is literally a recovery tower: the infrastructure that catches the rocket. Capability is abundant; the catching, checking and validating layer is where the value and the moats now sit. That is as true for a one-person product operation in Bengaluru as it is for Starbase.</div>
+<p>Source: <a href="https://www.notboring.co/p/weekly-dose-of-optimism-225">Not Boring, "Weekly Dose of Optimism #225"</a>, read in full.</p>
+
+<div class="footer-note">How this edition was built. X returned HTTP 403 on both Likes and Bookmarks for the fourth straight morning, across repeated attempts; no saves were read or marked used and the watermark is unchanged, so your queued saves carry over intact. Three Substack-pool pieces were read in full: Lenny's Newsletter's How I AI episode with Jacob Andreou (episode and chapter transcript), Latent Space's Greptile episode notes, and Not Boring's Weekly Dose of Optimism #225. Behind the Craft's newest written tutorial remains paywalled beyond a teaser, so it was skipped rather than covered from the preview. Carried over, unchanged and unmarked: the earlier music-only, silent and garbled videos, and the members-only Social Capital deep dive.<br/>The Unread Pile is built from Rakshit's likes and bookmarks, read in full. Edition 93 &middot; Saturday, 26 December 2026.</div>
+</div>
+</body>
+</html>
