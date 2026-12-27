@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"/>
+<title>The Unread Pile — Edition 94 — Delegate the Ambiguity</title>
+<style>
+  :root { --ink:#1a1a1a; --paper:#faf8f2; --red:#a31621; --rule:#d8d2c4; --muted:#6b675c; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family: Georgia, 'Times New Roman', serif; background:var(--paper); color:var(--ink); line-height:1.62; }
+  .page { max-width:1080px; margin:0 auto; padding:0 28px 60px; }
+  .masthead { text-align:center; border-bottom:4px double var(--ink); padding:34px 0 18px; }
+  .masthead .kicker { font-family:Arial,Helvetica,sans-serif; font-size:12px; letter-spacing:5px; text-transform:uppercase; color:var(--muted); }
+  .masthead h1 { font-size:64px; font-weight:900; letter-spacing:-1px; margin:8px 0 4px; }
+  .masthead .tagline { font-style:italic; color:var(--muted); font-size:17px; }
+  .dateline { display:flex; justify-content:space-between; font-family:Arial,Helvetica,sans-serif; font-size:12.5px; color:var(--muted); border-bottom:1px solid var(--ink); padding:9px 2px; text-transform:uppercase; letter-spacing:1px; }
+  .honest { background:#fdf3e3; border:1px solid #e5d3a8; padding:14px 18px; margin:18px 0 6px; font-size:15px; }
+  .sec-label { font-family:Arial,Helvetica,sans-serif; font-size:11px; letter-spacing:3px; text-transform:uppercase; color:var(--red); border-bottom:2px solid var(--red); padding-bottom:6px; margin:26px 0 14px; font-weight:bold; }
+  h2.headline { font-size:34px; line-height:1.15; font-weight:800; margin:6px 0 8px; }
+  h2.headline a, h3.headline a { color:inherit; text-decoration:none; }
+  h2.headline a:hover, h3.headline a:hover { color:var(--red); }
+  h3.headline { font-size:24px; line-height:1.25; font-weight:800; margin:4px 0 6px; }
+  .byline { font-family:Arial,Helvetica,sans-serif; font-size:12px; color:var(--muted); text-transform:uppercase; letter-spacing:1px; margin-bottom:10px; }
+  p { margin-bottom:13px; font-size:16.5px; }
+  .lede { font-size:18.5px; }
+  .lede::first-letter { font-size:52px; float:left; line-height:0.85; padding:4px 8px 0 0; font-weight:900; color:var(--red); }
+  .pullquote { border-top:3px solid var(--red); border-bottom:3px solid var(--red); margin:20px 0; padding:14px 6px; font-size:23px; line-height:1.35; font-style:italic; font-weight:bold; text-align:center; color:#2b2b2b; }
+  .pullquote .attr { display:block; margin-top:8px; font-size:12px; font-style:normal; font-family:Arial,Helvetica,sans-serif; letter-spacing:2px; text-transform:uppercase; color:var(--muted); font-weight:normal; }
+  .stat-strip { display:grid; grid-template-columns:repeat(4,1fr); border:2px solid var(--ink); margin:20px 0 6px; background:#fff; }
+  .stat { padding:14px 10px; text-align:center; border-right:1px solid var(--rule); }
+  .stat:last-child { border-right:none; }
+  .stat .num { font-size:28px; font-weight:900; color:var(--red); font-family:Arial,Helvetica,sans-serif; }
+  .stat .lbl { font-size:11px; font-family:Arial,Helvetica,sans-serif; text-transform:uppercase; letter-spacing:1px; color:var(--muted); }
+  .chart-box { border:1px solid var(--rule); background:#fff; padding:16px; margin:18px 0; }
+  .chart-box h4 { font-family:Arial,Helvetica,sans-serif; font-size:12px; letter-spacing:2px; text-transform:uppercase; color:var(--muted); margin-bottom:10px; }
+  .chart-box figcaption { font-size:12.5px; color:var(--muted); margin-top:8px; font-family:Arial,Helvetica,sans-serif; }
+  .flow { display:flex; align-items:stretch; gap:0; margin:16px 0; font-family:Arial,Helvetica,sans-serif; }
+  .flow .step { flex:1; background:#fff; border:1.5px solid var(--ink); padding:12px 10px; font-size:13.5px; line-height:1.45; }
+  .flow .step b { display:block; font-size:12px; letter-spacing:1px; text-transform:uppercase; color:var(--red); margin-bottom:4px; }
+  .flow .arrow { align-self:center; font-size:22px; padding:0 6px; color:var(--red); font-weight:900; }
+  .takeaway { background:#fdf3e3; border-left:5px solid var(--red); padding:14px 18px; margin:18px 0; font-size:16px; }
+  .takeaway b { display:block; font-family:Arial,Helvetica,sans-serif; font-size:12px; letter-spacing:2px; text-transform:uppercase; color:var(--red); margin-bottom:6px; }
+  hr.sep { border:none; border-top:1px solid var(--rule); margin:28px 0 4px; }
+  table.data { width:100%; border-collapse:collapse; font-size:14.5px; }
+  table.data th { font-family:Arial,Helvetica,sans-serif; font-size:11px; letter-spacing:1px; text-transform:uppercase; text-align:left; border-bottom:2px solid var(--ink); padding:8px 6px; }
+  table.data td { border-bottom:1px solid var(--rule); padding:8px 6px; vertical-align:top; }
+  .brief { border-top:1px solid var(--rule); padding:14px 0 4px; }
+  .brief p { font-size:15.5px; }
+  .footer-note { margin-top:34px; border-top:4px double var(--ink); padding-top:14px; font-size:14px; color:var(--muted); font-style:italic; text-align:center; }
+  .bar-row { display:flex; align-items:center; gap:10px; font-family:Arial,Helvetica,sans-serif; font-size:13px; margin:6px 0; }
+  .bar-row .bl { width:230px; text-align:right; }
+  .bar-row .bv { font-weight:bold; }
+  .bar { height:16px; background:var(--red); }
+  .bar.alt { background:#2b5ea7; }
+  .bar.grey { background:#b9b2a2; }
+</style>
+</head>
+<body>
+<div class="page">
+<header class="masthead">
+<div class="kicker">Your saves, read properly &middot; plus the Substacks</div>
+<h1>The Unread Pile</h1>
+<div class="tagline">Pushing a model harder means handing it your ambiguity, not a longer prompt. A single intelligence score now steers a trillion-dollar market. And thirty-five per cent growth can mean nine very different things. The thread: never trust the headline number — ask what is doing the work underneath.</div>
+</header>
+<div class="dateline"><span>Edition 94</span><span>Sunday, 27 December 2026</span><span>Bengaluru</span></div>
+
+<div class="honest"><b>An honest note before the news.</b> X blocked your Likes and Bookmarks this morning for the fifth straight day — both returned HTTP 403, “Access to x.com was denied.” No saves were read and none were marked used, so your watermark is unchanged and everything you have saved since 22 December stays new for the next run that gets through. As on the last four mornings, three Substacks read in full carry the edition. A second honesty note: the newest December pieces in the pool were mostly already used in recent editions or cut off behind a paywall after the introduction, so today’s three are older, evergreen pieces chosen because they could be read end to end — which is the rule that matters.</div>
+
+<div class="sec-label">From the Substacks &middot; Lead story</div>
+<h2 class="headline"><a href="https://leverageloops.substack.com/p/how-do-i-push-models-harder">Delegate the Ambiguity</a></h2>
+<div class="byline">Leverage Loops &middot; Brandon Galang &middot; 3 August 2026, with an 18 December note</div>
+
+<p class="lede">Every task you hand to a model is full of gaps — decisions you never specified, context that lives in your head and never reached the prompt. Brandon Galang’s argument, in the Leverage Loops essay you picked for this pool yourself, is that those gaps do not vanish when you press send. The ambiguity in a task must be resolved in exactly one of three places: the environment, you, or the model. Almost everything confusing about working with agents — why one setup feels like leverage and another feels like babysitting, why the same model is brilliant for one person and useless for another — falls out of that triangle.</p>
+
+<p>Start with the environment. In a codebase, the tests pass or fail, the compiler accepts or rejects, the app runs or it does not. An agent can try something, watch it break, and fix it without asking you anything. A sloppy, underspecified prompt works there not because the prompt was secretly good, but because the specification was sitting in the environment all along. Now take a memo, or a contract analysis. There is no test suite for “correct.” The only verifier is you, reading. The agent still helps — it can synthesise far more material underneath a deliverable that looks the same size — but every unit of output passes through your attention. You are the bottleneck, and whatever the environment cannot absorb lands on your desk.</p>
+
+<p>The third corner is the model itself, resolving gaps by inference from your phrasing, the context, and patterns in its training. Every reasonable unspecified call it makes is the model absorbing ambiguity on your behalf. But Galang’s sharper point is that the model also decides how much the other two corners get pulled in. A strong model exploits a grounded environment: it reads the existing code, runs the tests, checks its own assumptions. A weaker model in the identical environment may never run the tests that were sitting there. On the human side, a good model surfaces its reasoning, asks the one question that matters before running off, and hands back something structured to judge rather than a plausible wall of text. The model sits in the middle of the triangle, routing ambiguity either into the environment or back to you — and in doing so it sets the price of checking its work.</p>
+
+<div class="chart-box"><h4>The ambiguity triangle</h4>
+<svg viewBox="0 0 640 300" width="100%" role="img" aria-label="Triangle diagram: task ambiguity resolved by environment, you, or the model">
+<polygon points="320,30 90,260 550,260" fill="#fdf3e3" stroke="#1a1a1a" stroke-width="2"/>
+<circle cx="320" cy="30" r="34" fill="#a31621"/><text x="320" y="26" text-anchor="middle" fill="#fff" font-family="Arial" font-size="13" font-weight="bold">MODEL</text><text x="320" y="42" text-anchor="middle" fill="#fff" font-family="Arial" font-size="10">infers, routes</text>
+<circle cx="90" cy="260" r="38" fill="#2b5ea7"/><text x="90" y="256" text-anchor="middle" fill="#fff" font-family="Arial" font-size="12" font-weight="bold">ENVIRONMENT</text><text x="90" y="272" text-anchor="middle" fill="#fff" font-family="Arial" font-size="10">tests, tickets, notes</text>
+<circle cx="550" cy="260" r="38" fill="#1a1a1a"/><text x="550" y="256" text-anchor="middle" fill="#fff" font-family="Arial" font-size="13" font-weight="bold">YOU</text><text x="550" y="272" text-anchor="middle" fill="#fff" font-family="Arial" font-size="10">the verifier</text>
+<text x="320" y="170" text-anchor="middle" font-family="Georgia" font-size="17" font-style="italic">every unspecified decision</text>
+<text x="320" y="194" text-anchor="middle" font-family="Georgia" font-size="17" font-style="italic">is resolved somewhere</text>
+</svg>
+<figcaption>Galang’s mechanism: pushing a model harder means moving resolution from the “you” corner into the environment corner, with the model as router.</figcaption></div>
+
+<p>That reframes what “pushing models harder” even means. It is not longer, more elaborate prompts — it is almost the opposite. It means handing the model more of the ambiguity: giving it work you could do yourself, in a place where the environment has enough grounding for it to resolve the gaps alone, sometimes faster and better than you would. His examples are tracing a bug through a data pipeline and reworking a classification system — days of work by hand, roughly thirty minutes now, because the agent checks its work against what is already there and closes most of the loop without him.</p>
+
+<div class="pullquote">A prompt is spent the moment you send it. An environment compounds.<span class="attr">The Leverage Loops distinction, paraphrased</span></div>
+
+<p>The common failure follows directly. People hand over a bigger, vaguer task — the right instinct — without giving the agent tools or systems to resolve the ambiguity, so it confidently builds on guesses and leaves a mess to unwind. The grounding does not need to be sophisticated: a codebase with tests, or markdown files describing how you work and what “done” looks like. Somewhere to look besides its own imagination. And here is the asymmetry that makes this an investment rather than a tip. A prompt is authored fresh each time from whatever is in your head that day, and it is spent the moment you send it. An environment is the output of prior work — tickets filed, tests written, code shipped, notes left — and it compounds passively. It often holds more context than you do. So the prompt only has to carry what only it can carry: what you want. Specifying carefully up front is still useful; it is just not the compounding asset.</p>
+
+<p>Strong models, on this account, build grounding rather than merely consuming it. Set loose in a rich environment they write their own tests, check against what exists, and return an artefact that takes thirty seconds to judge instead of an hour to audit. A weak setup leaves all verification on you; a strong setup drains your verification queue. That is the extreme worth aiming at: a setup where the model resolves the ambiguity you delegated and makes its own output cheap to trust.</p>
+
+<div class="stat-strip">
+<div class="stat"><div class="num">3</div><div class="lbl">Places ambiguity can go</div></div>
+<div class="stat"><div class="num">30 min</div><div class="lbl">Pipeline bug trace, was days</div></div>
+<div class="stat"><div class="num">30 sec</div><div class="lbl">To judge a grounded artefact</div></div>
+<div class="stat"><div class="num">1 hr</div><div class="lbl">To audit an ungrounded one</div></div>
+</div>
+
+<p>Before any of that, though, Galang insists on an anti-hype frame, and it is worth taking seriously precisely because it comes from someone who pushes models as hard as anyone. None of this is necessary. AI writing usually carries an implicit accusation that you are falling behind; he rejects it. Models, agents and multi-model setups serve one purpose — delegating work to something that is not you, scaling yourself — and scaling only matters if the work has something to scale. He sorts work into three buckets: work that scales in volume, where you ship more; work that scales in quality, where the deliverable looks the same but far more data was synthesised and more alternatives considered underneath; and work that barely scales because every output must pass through one careful human read. For that third bucket, one model from one family is a practical simplification, not a failure. Most people being fine with one or two platforms is right. The useful question is <i>why</i> — because that tells you when it stops being right.</p>
+
+<p>Which brings us to model choice, where his answer is that there is no best model, only a best fit for your constraints, along three axes. First, behaviour. In his experience the GPT models are diligent to the point of obsession: they follow instructions like a bulldog, explore widely, ground aggressively, and compact context well — strikingly clear to him in long, messy agent runs. Anthropic’s Opus and Fable are less diligent in that way but better at inferring what you <i>meant</i>, reaching the goal by a different path, so sloppier use still lands. He argues these are the same trait seen from two sides: leaping to intent trades against care for what is literally there. Second, what the model has seen. Each model is a training snapshot; the overlaps are huge but the differences bite — stuck for an hour with one, another just works. Front-end design is his example: poor from GPT out of the box, sensible from Claude, GLM or Kimi with far less effort. None of that texture shows cleanly on leaderboards; it is learned by switching. Third, size. Larger models know and connect more, and it shows in synthesis, but the trade-off is latency — and when the ambiguity lives in <i>your</i> head, a faster, lesser model wins, because rapid back-and-forth builds your understanding faster than waiting for a smarter, perfect answer.</p>
+
+<div class="flow">
+<div class="step"><b>Step 1</b>Notice where verification lands. If every output needs your careful read, you are the environment.</div><div class="arrow">&rarr;</div>
+<div class="step"><b>Step 2</b>Build grounding: tests, tickets, notes, a written definition of done.</div><div class="arrow">&rarr;</div>
+<div class="step"><b>Step 3</b>Delegate bigger, vaguer tasks into that grounding.</div><div class="arrow">&rarr;</div>
+<div class="step"><b>Step 4</b>Choose the model whose failure mode your work punishes least.</div>
+</div>
+
+<p>His own receipt is the most convincing part. He has favoured GPT models for months because of his setup, not because of a leaderboard: his agents are always grounded in prior sessions, Linear tickets and GitHub pull requests, almost never a blank page, and his work — root-cause analysis, data pipelines, classification systems — punishes small misalignments hard, so aggressive grounding is a lifesaver. Invert the situation, net-new work with thin context, and Claude’s gap-filling wins. Same families, opposite conclusions; the difference is environment and practice. Model fit is personal, and it shifts as your setup matures.</p>
+
+<div class="takeaway"><b>Why this matters to you</b>Your support agent at ET Money and this very newspaper are both ambiguity-routing systems. The seen-state file, the memory notes, the rule that unreadable saves are never marked used — that is environment, compounding quietly, so each morning’s prompt can be short. The verification-queue test is the one to apply to any agent you build next: does it hand back something thirty seconds to judge, or an hour to audit? And when you choose a model for a job, ask which failure your work punishes — a missed literal detail, or a missed intent — rather than which model tops a chart. <a href="https://leverageloops.substack.com/p/how-do-i-push-models-harder">Read the original at Leverage Loops</a>.</div>
+
+<hr class="sep"/>
+<div class="sec-label">From the Substacks &middot; Evals</div>
+<h2 class="headline"><a href="https://www.interconnects.ai/p/artificial-analysis-v5-and-the-benchmarkers">Who Benchmarks the Benchmarkers?</a></h2>
+<div class="byline">Interconnects &middot; Nathan Lambert &middot; 28 October 2026</div>
+
+<p class="lede">Hill-climbing is easy; knowing what to hill-climb is hard. That is Nathan Lambert’s opening move in Interconnects, and it is the right frame for the release of version five of the Artificial Analysis Intelligence Index — probably the most prominent independent score in AI, with Epoch AI’s Capabilities Index a distant second. Making scores go up is expensive, but it has a clearer playbook than creating a meaningful frontier benchmark in the first place.</p>
+
+<p>The difficulty is under-appreciated because it is not really technical. Certifying a score is routine. The hard part is producing a single number that represents current models — that matches vibe checks, community sentiment and scientific analysis — and stays forward-looking enough not to be outdated in three months, at the current pace of progress. A benchmark must reduce to one discussable, comparable number, yet every aggregation method has meaningful trade-offs. The best scientists included, everyone builds the aggregation they think is fairest, knowing the imperfections remain. And the stakes are not academic: with today’s AI money, independent evaluation effectively dictates winners and losers in a trillion-dollar market and steers the shape of progress itself.</p>
+
+<p>Version five splits its weight evenly across four quarters: knowledge work, coding, science and general ability, twenty-five per cent each — described by Artificial Analysis as reflecting real-world usage. Lambert’s rejoinder is that real-world usage is extremely jagged, like the models themselves. Coding is the proven use case, where open models are far more competitive and likely to keep up. Knowledge work is where he is less confident in open models. Science is where they lag most. An even split is a worldview disguised as arithmetic, and the aggregate ranking already shows strain — his example is a GPT variant outranking a Claude Fable variant in a way that sits oddly against lived experience.</p>
+
+<div class="chart-box"><h4>Artificial Analysis Index v5 — where the weight sits</h4>
+<div class="bar-row"><span class="bl">Knowledge work</span><div class="bar" style="width:46%"></div><span class="bv">25%</span></div>
+<div class="bar-row"><span class="bl">Coding</span><div class="bar alt" style="width:46%"></div><span class="bv">25%</span></div>
+<div class="bar-row"><span class="bl">Science</span><div class="bar grey" style="width:46%"></div><span class="bv">25%</span></div>
+<div class="bar-row"><span class="bl">General</span><div class="bar" style="width:46%;background:#7a5c2e"></div><span class="bv">25%</span></div>
+<figcaption>Within the quarters: knowledge work leans on a briefcase-style task; coding on FrontierCode and Terminal-Bench; science on terminal-bench-science and CritPt; general on omniscience (accuracy minus hallucination) and a hard-questions set. The even split is itself an editorial choice.</figcaption></div>
+
+<p>The open-versus-closed picture is where the index’s editorial choice bites hardest. Eight closed models sit ahead of the best to-be-open-weight model, Kimi K3.1 Pro. The benchmark has taken the opinion of measuring where frontier models are heading, which mechanically grows the open gap. That is defensible, Lambert says, but it risks missing where the core economic engine ends up, as open-model workflows become key economic factors. His verdict on open models is that their demise is greatly exaggerated — though the previous index flattered them too strongly. Their value proposition was never frontier competition. The open economy, as he sees it, will be built on reducing high-inference-demand domains to commodity hardware prices, and on ownership of intelligence: specialising to internal data and controlling internal agents across many companies. Both take a very long time, and compute supply is currently so tight that open providers still earn solid margins. When those margins shrink, the system is starting to work.</p>
+
+<p>He also predicts the cycle will embarrass everyone again: at the next major model cycle in two to three months, leading open labs will make substantial index steps and surprise observers, as they have for years. His standing summary is worth keeping: the best open models benchmax a little, the worst benchmax a lot but get little attention, and the best open models are narrower in capability coverage — the science gap — which open labs are addressing but might be making a strategic error not to focus on. Underneath sits a mechanism: training gains increasingly come from reinforcement-learning environments whose distributions sit close to the evaluations, so keeping up across domains requires a sophisticated RL stack that not all open labs possess.</p>
+
+<div class="pullquote">Private benchmarks trade resistance to gaming for trust — and you lose the community bug-finding that makes benchmarks better.<span class="attr">The Interconnects trade-off, paraphrased</span></div>
+
+<p>Version five also shifts towards non-public prompts and environments, on the theory that open labs train to the test. Lambert calls the direction defensible but not unanimous. Hidden data makes training to the test harder, not impossible, and the cost is complete trust in the private builder plus the loss of community bug-finding, which improves benchmarks a great deal. With this much money on the line, he prefers transparency and many eyes.</p>
+
+<p>Meanwhile, the frontier labs have simply left the room. Anthropic and OpenAI moved on from these indices months or years ago; their focus is internal uses such as automating AI research and development, and customers spending billions. Hill-climbing for new markets, driven by public benchmarks, is a minority activity. For small and medium labs, by contrast, index standing is existential branding — proof of catching the frontier. So the cat-and-mouse game persists, played hardest by those with the most to prove.</p>
+
+<p>His proposed solution is not a better single number but more numbers: more intelligence indices with other biases, such as a coding-only benchmark, so no one worldview monopolises the conversation. Every benchmark creator has a worldview, and numbers can be shifted to match a narrative — it is the old science problem of how much to tune a training baseline, where more tuning means more trustworthy results and often less apparent success. In evaluation it becomes which benchmarks to include, and it is easy to include a lower-quality benchmark that supports your narrative over a rigorous one that conflicts with it.</p>
+
+<div class="takeaway"><b>The fair-versus-accurate split</b>Lambert’s closing distinction is the portable one. The entities he trusts most to be <i>fair</i> are non-profits, academics and government evaluators; the ones he trusts most to be <i>accurate</i> on the frontier are startups such as Artificial Analysis and Arena, whose business model is labs paying to verify results. Fair and accurate are different virtues, and no single evaluator maxes both. That maps directly onto eval design for a support agent: a private, hidden test set resists gaming but asks everyone to trust the builder; a public one gets bug-found by many eyes but gets trained to. Choose consciously, and say which virtue you bought. <a href="https://www.interconnects.ai/p/artificial-analysis-v5-and-the-benchmarkers">Read the original at Interconnects</a>.</div>
+
+<hr class="sep"/>
+<div class="sec-label">From the Substacks &middot; Investing</div>
+<h2 class="headline"><a href="https://theloggicalinvestor.substack.com/p/the-anatomy-of-revenue-growth-a-whitepaper">Thirty-Five Per Cent Growth, Nine Different Stories</a></h2>
+<div class="byline">The Loggical Investor &middot; 11 October 2026 &middot; Part 1 of a whitepaper</div>
+
+<p class="lede">Finding a number is now trivial; understanding what it means is still hard. The Loggical Investor’s whitepaper on revenue growth opens by pushing against the most popular slogan in retail investing — that high sales growth is all that matters. Sales growth does matter: a business that cannot grow for years may struggle to create shareholder value. But one metric is not a philosophy, and two to four years across a few cycles teaches that high-growth names disappoint while ordinary businesses compound. The same thirty-five per cent growth can mean selling more and gaining share, or an acquisition, or price hikes to offset input costs, or a temporary upcycle. Tools should speed up research, not outsource the questioning: where did the growth come from, at what cost, did profitability improve, can it continue for four to six quarters, and is the business stronger?</p>
+
+<p>The paper works through nine drivers, each with an everyday example before the listed-company mapping. It is a taxonomy worth stealing whole, because it converts a headline into a checklist.</p>
+
+<table class="data">
+<tr><th>Driver</th><th>The everyday version</th><th>The question it forces</th></tr>
+<tr><td><b>Volume</b></td><td>A medical store sells 1,300 packs instead of 1,000 at the same ₹100: revenue up 30%, purely more customers.</td><td>Genuinely sold more — or discounting and channel-stuffing at quarter-end? What is the profit on the extra units?</td></tr>
+<tr><td><b>Price</b></td><td>Same 1,000 packs at ₹130: up 30% with zero extra units. A trusted salon raises a haircut from ₹200 to ₹240 and keeps customers; an undifferentiated one loses them.</td><td>Pricing power, or forced pass-through of costs? Read price and volume together.</td></tr>
+<tr><td><b>Product mix</b></td><td>Two restaurants, 1,000 customers each; average bill ₹150 versus ₹200. Flat footfall, revenue up a third.</td><td>Charging more for the same thing, or selling a richer mix — and does the mix actually improve economics after its extra costs and risks?</td></tr>
+<tr><td><b>Acquisition</b></td><td>A ₹1,000 crore company grows its own business 8% to ₹1,080 crore, buys ₹320 crore of revenue, and reports ₹1,400 crore: up 40% consolidated.</td><td>What is organic growth, what was paid, what debt was taken, and what return does the acquired revenue earn?</td></tr>
+<tr><td><b>Currency</b></td><td>An exporter sells ten million dollars both years; at ₹80 to the dollar that is ₹80 crore, at ₹88 it is ₹88 crore — up 10% with no extra product.</td><td>What is constant-currency growth, and did margins improve or did imported inputs absorb the gain?</td></tr>
+<tr><td><b>Raw-material pass-through</b></td><td>Wood per table rises ₹4,000 to ₹5,000; price rises ₹6,000 to ₹7,000; units flat. Revenue per table up 16.7%, spread over wood unchanged.</td><td>Demand, or input inflation wearing a growth costume? Read volumes, prices and gross margins together.</td></tr>
+<tr><td><b>Inflation</b></td><td>A canteen sells 1,000 plates at ₹100, then ₹110 as vegetables, oil and wages rise: up 10%, same customers, costs up similarly.</td><td>Split growth into units versus price, and price versus the company’s own cost inflation. Real scale, or nominal?</td></tr>
+<tr><td><b>Expansion</b></td><td>A diagnostic lab’s ₹50 lakh centre plus two new ones at ₹15 lakh each: ₹80 lakh, up 60%, original centre no more productive.</td><td>Same-store growth? Time for new units to turn profitable? Returns on the capital spent?</td></tr>
+<tr><td><b>One-time contract</b></td><td>A contractor’s normal ₹100 crore becomes ₹160 crore on one large order: up 60%, not repeatable by default.</td><td>What replaces this revenue when the project ends? Order book, replenishment, cash collection — visibility is not profitable execution.</td></tr>
+</table>
+
+<p>Two of the nine deserve a slower read because they are the ones that most often flatter the kind of stocks a momentum screen surfaces. Acquisition-led growth is the classic: consolidated growth describes group expansion, organic growth describes the owned business, and repeated deals can mask a stagnant core for years. Acquisitions can be excellent — a regional snacks brand buying customers, distributors and markets that would take years to build — but the price paid, the target’s profitability, the debt taken and the cash generated against the purchase price decide whether it was. Buying revenue is not buying attractive-return revenue.</p>
+
+<p>Expansion-led growth is the quieter trap. Retail, hospitals, diagnostics, hotels and restaurants all replicate the diagnostic-lab arithmetic, and manufacturing capacity is the same logic in a different costume. Twenty-five per cent growth from new stores while existing-store sales decline is a deteriorating business reporting a growing number. Same-store sales growth — checking how the company defines it — new-unit contribution, time to profitability, and capital intensity separate the compounders from the treadmills. A new factory running under-utilised still carries depreciation, salaries and fixed costs. Capacity to grow is not shareholder value; returns on invested capital are.</p>
+
+<div class="chart-box"><h4>Same headline, different business — reported growth decomposed</h4>
+<div class="bar-row"><span class="bl">Consolidated (reported)</span><div class="bar" style="width:72%"></div><span class="bv">+40%</span></div>
+<div class="bar-row"><span class="bl">Organic (owned business)</span><div class="bar alt" style="width:15%"></div><span class="bv">+8%</span></div>
+<div class="bar-row"><span class="bl">Currency tailwind alone</span><div class="bar grey" style="width:18%"></div><span class="bv">+10%</span></div>
+<div class="bar-row"><span class="bl">Pass-through, units flat</span><div class="bar" style="width:30%;background:#7a5c2e"></div><span class="bv">+16.7%</span></div>
+<figcaption>The whitepaper’s worked examples: an acquisition year, a rupee-depreciation year, and a furniture maker passing through wood costs. All three print as “growth.”</figcaption></div>
+
+<p>The synthesis is deliberately undogmatic: none of the nine drivers is inherently good or bad. Volume can be unprofitable, price can be genuine power, acquisitions can create enormous value, expansion can strengthen a business for years — and each can disappoint. The standing question is three-part: what is driving the growth, what is the company earning from it, and how likely is it to continue? A promised Part 2 would cover accounting, business-model and distribution-channel drivers. One flag, in fairness: the piece carries mid-article pitches for a paid research playbook and a mentorship community. That is promotion, not analysis, and it is worth reading the taxonomy with that in mind — the framework stands or falls on the worked examples, which are sound.</p>
+
+<div class="takeaway"><b>A screen for your book</b>Your quality-momentum system buys weekly-close all-time highs above the 200-day average, gated on fundamentals, moat, integrity and margins. This taxonomy is the missing decomposition step before the signal: for any candidate — especially a small cap, where corporate governance is your stated first concern — split reported growth into these nine buckets and ask what the company earns from the dominant one and whether it can continue four to six quarters. A new high built on volume and pricing power is a different security from the same high built on an acquisition and a weak rupee. <a href="https://theloggicalinvestor.substack.com/p/the-anatomy-of-revenue-growth-a-whitepaper">Read the original at The Loggical Investor</a>.</div>
+
+<div class="footer-note">Edition 94 &middot; Sunday, 27 December 2026 &middot; X was blocked for a fifth straight day, so no saves were read or marked used; three Substacks read in full carry the paper. The audio briefing with Arjun and Priya is embedded above. Sources: Leverage Loops, Interconnects, The Loggical Investor — originals linked in each story.</div>
+</div>
+</body>
+</html>
