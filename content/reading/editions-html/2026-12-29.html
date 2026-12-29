@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"/>
+<title>The Unread Pile — Edition 96 — The Flood Found an Audience</title>
+<style>
+  :root { --ink:#1a1a1a; --paper:#faf8f2; --red:#a31621; --rule:#d8d2c4; --muted:#6b675c; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family: Georgia, 'Times New Roman', serif; background:var(--paper); color:var(--ink); line-height:1.62; }
+  .page { max-width:1080px; margin:0 auto; padding:0 28px 60px; }
+  .masthead { text-align:center; border-bottom:4px double var(--ink); padding:34px 0 18px; }
+  .masthead .kicker { font-family:Arial,Helvetica,sans-serif; font-size:12px; letter-spacing:5px; text-transform:uppercase; color:var(--muted); }
+  .masthead h1 { font-size:64px; font-weight:900; letter-spacing:-1px; margin:8px 0 4px; }
+  .masthead .tagline { font-style:italic; color:var(--muted); font-size:17px; }
+  .dateline { display:flex; justify-content:space-between; font-family:Arial,Helvetica,sans-serif; font-size:12.5px; color:var(--muted); border-bottom:1px solid var(--ink); padding:9px 2px; text-transform:uppercase; letter-spacing:1px; }
+  .honest { background:#fdf3e3; border:1px solid #e5d3a8; padding:14px 18px; margin:18px 0 6px; font-size:15px; }
+  .sec-label { font-family:Arial,Helvetica,sans-serif; font-size:11px; letter-spacing:3px; text-transform:uppercase; color:var(--red); border-bottom:2px solid var(--red); padding-bottom:6px; margin:26px 0 14px; font-weight:bold; }
+  h2.headline { font-size:34px; line-height:1.15; font-weight:800; margin:6px 0 8px; }
+  h2.headline a, h3.headline a { color:inherit; text-decoration:none; }
+  h2.headline a:hover, h3.headline a:hover { color:var(--red); }
+  h3.headline { font-size:24px; line-height:1.25; font-weight:800; margin:4px 0 6px; }
+  .byline { font-family:Arial,Helvetica,sans-serif; font-size:12px; color:var(--muted); text-transform:uppercase; letter-spacing:1px; margin-bottom:10px; }
+  p { margin-bottom:13px; font-size:16.5px; }
+  .lede { font-size:18.5px; }
+  .lede::first-letter { font-size:52px; float:left; line-height:0.85; padding:4px 8px 0 0; font-weight:900; color:var(--red); }
+  .pullquote { border-top:3px solid var(--red); border-bottom:3px solid var(--red); margin:20px 0; padding:14px 6px; font-size:23px; line-height:1.35; font-style:italic; font-weight:bold; text-align:center; color:#2b2b2b; }
+  .pullquote .attr { display:block; margin-top:8px; font-size:12px; font-style:normal; font-family:Arial,Helvetica,sans-serif; letter-spacing:2px; text-transform:uppercase; color:var(--muted); font-weight:normal; }
+  .stat-strip { display:grid; grid-template-columns:repeat(4,1fr); border:2px solid var(--ink); margin:20px 0 6px; background:#fff; }
+  .stat { padding:14px 10px; text-align:center; border-right:1px solid var(--rule); }
+  .stat:last-child { border-right:none; }
+  .stat .num { font-size:28px; font-weight:900; color:var(--red); font-family:Arial,Helvetica,sans-serif; }
+  .stat .lbl { font-size:11px; font-family:Arial,Helvetica,sans-serif; text-transform:uppercase; letter-spacing:1px; color:var(--muted); }
+  .chart-box { border:1px solid var(--rule); background:#fff; padding:16px; margin:18px 0; }
+  .chart-box h4 { font-family:Arial,Helvetica,sans-serif; font-size:12px; letter-spacing:2px; text-transform:uppercase; color:var(--muted); margin-bottom:10px; }
+  .chart-box figcaption { font-size:12.5px; color:var(--muted); margin-top:8px; font-family:Arial,Helvetica,sans-serif; }
+  .flow { display:flex; align-items:stretch; gap:0; margin:16px 0; font-family:Arial,Helvetica,sans-serif; }
+  .flow .step { flex:1; background:#fff; border:1.5px solid var(--ink); padding:12px 10px; font-size:13.5px; line-height:1.45; }
+  .flow .step b { display:block; font-size:12px; letter-spacing:1px; text-transform:uppercase; color:var(--red); margin-bottom:4px; }
+  .flow .arrow { align-self:center; font-size:22px; padding:0 6px; color:var(--red); font-weight:900; }
+  .takeaway { background:#fdf3e3; border-left:5px solid var(--red); padding:14px 18px; margin:18px 0; font-size:16px; }
+  .takeaway b { display:block; font-family:Arial,Helvetica,sans-serif; font-size:12px; letter-spacing:2px; text-transform:uppercase; color:var(--red); margin-bottom:6px; }
+  hr.sep { border:none; border-top:1px solid var(--rule); margin:28px 0 4px; }
+  table.data { width:100%; border-collapse:collapse; font-size:14.5px; }
+  table.data th { font-family:Arial,Helvetica,sans-serif; font-size:11px; letter-spacing:1px; text-transform:uppercase; text-align:left; border-bottom:2px solid var(--ink); padding:8px 6px; }
+  table.data td { border-bottom:1px solid var(--rule); padding:8px 6px; vertical-align:top; }
+  .brief { border-top:1px solid var(--rule); padding:14px 0 4px; }
+  .brief p { font-size:15.5px; }
+  .footer-note { margin-top:34px; border-top:4px double var(--ink); padding-top:14px; font-size:14px; color:var(--muted); font-style:italic; text-align:center; }
+  .bar-row { display:flex; align-items:center; gap:10px; font-family:Arial,Helvetica,sans-serif; font-size:13px; margin:6px 0; }
+  .bar-row .bl { width:230px; text-align:right; }
+  .bar-row .bv { font-weight:bold; }
+  .bar { height:16px; background:var(--red); }
+  .bar.alt { background:#2b5ea7; }
+  .bar.grey { background:#b9b2a2; }
+</style>
+</head>
+<body>
+<div class="page">
+<header class="masthead">
+<div class="kicker">Your saves, read properly &middot; plus the Substacks</div>
+<h1>The Unread Pile</h1>
+<div class="tagline">AI songs chart, AI microdramas top the viewing tables, and a 1.5-million-line programming language ships in two months. Creation has never been cheaper. Yet in the same week, platforms filter the flood, lawmakers propose identity checks for open models, and the people who built open source are walking away from the conversation. The thread: abundance at the point of making, scarcity at the point of being let in.</div>
+</header>
+<div class="dateline"><span>Edition 96</span><span>Tuesday, 29 December 2026</span><span>Bengaluru</span></div>
+
+<div class="honest"><b>An honest note before the news.</b> X blocked your Likes and Bookmarks again this morning — access denied, HTTP 403 on both pages, unchanged after a reload. That is the seventh straight day. No saves were read and none were marked as used, so everything you have saved since 22 December stays new and will be picked up by the first run that gets through. Today&rsquo;s edition is carried by three pieces from your Substack pool, each read in full: Latent Space on AI media&rsquo;s commercial year, Simon Willison pointing at Armin Ronacher&rsquo;s year-end reckoning with agentic engineering, and Interconnects on open models shipping into a regulatory headwind. Two other candidates were set aside honestly: Behind the Craft&rsquo;s personal-agents episode and Lenny&rsquo;s Loom playbook are podcast show notes rather than readable full text, so they were not covered from their summaries.</div>
+
+<div class="sec-label">From the Substacks &middot; Lead story &middot; Latent Space</div>
+<h2 class="headline"><a href="https://latent.space/p/ai-media-2026/">The Flood Found an Audience</a></h2>
+<div class="byline">Latent Space &middot; Meg Tanaka &middot; 28 December 2026 &middot; AI Media in 2026</div>
+
+<p class="lede">Generative media stopped being a demo this year and became an entertainment business with its own charts, its own hits and its own bouncers. Latent Space&rsquo;s year-end review opens with three facts that would have sounded like satire eighteen months ago: one of 2026&rsquo;s viral music hits was AI-generated, 18 of the 20 most-watched titles on paid microdrama apps in the third quarter were AI-generated, and Netflix spent a reported $587 million acquiring an AI filmmaking startup. The interesting question is no longer whether machines can make things people watch. It is which formats reward machine production, and who controls the doorway once supply becomes infinite.</p>
+
+<p>The pattern in the winners is consistent: short-form, serialised and remix-driven. Microdramas are the cleanest case. After ByteDance&rsquo;s Seedance 2.0 shipped in February, Chinese studios scaled AI video production fast, and Owl &amp; Co&rsquo;s research shows AI-generated content rising from 3% of new releases across 16 leading microdrama apps outside China in the first quarter to 67% by the third. In China the figure reached 91% for January to August releases. Music tells the same story at the level of the individual track: IngaRose&rsquo;s &ldquo;Celebrate Me&rdquo; topped iTunes charts in five countries in April, Fenix Flexin&rsquo;s &ldquo;RUBBERZ&rdquo; put AI-assisted music on the Billboard Hot 100, and Suno expanded into generating music videos conditioned on lyrics and song structure. Even fan fiction went serialised, with character-consistent AI influencers running interconnected storylines.</p>
+
+<div class="stat-strip">
+<div class="stat"><div class="num">18 / 20</div><div class="lbl">Top paid-microdrama titles AI-generated, Q3</div></div>
+<div class="stat"><div class="num">3% &rarr; 67%</div><div class="lbl">AI share of new microdrama releases, Q1 to Q3</div></div>
+<div class="stat"><div class="num">90,000</div><div class="lbl">Fully AI tracks arriving at Deezer per day by November</div></div>
+<div class="stat"><div class="num">$587M</div><div class="lbl">Reported Netflix price for InterPositive, 16 people</div></div>
+</div>
+
+<div class="chart-box">
+<h4>The takeover, in one slope — AI share of new microdrama releases</h4>
+<div class="bar-row"><span class="bl">Outside China, Q1</span><div class="bar grey" style="width:24px"></div><span class="bv">3%</span></div>
+<div class="bar-row"><span class="bl">Outside China, Q3</span><div class="bar" style="width:536px"></div><span class="bv">67%</span></div>
+<div class="bar-row"><span class="bl">China, Jan–Aug</span><div class="bar alt" style="width:728px"></div><span class="bv">91%</span></div>
+<figcaption>Source: Owl &amp; Co research via Latent Space. Sixteen leading microdrama apps outside China; China figure covers January–August releases. One caveat from the same data: live-action productions on ReelShort were more likely to sustain popularity over time — volume wins the chart, durability is a separate contest.</figcaption>
+</div>
+
+<p>Then comes the counter-move, and it is the part that matters for anyone building on top of generated supply. Platforms became filters. Deezer, receiving roughly 90,000 fully AI-generated tracks a day by November, built detection technology, excluded detected AI music from algorithmic recommendations and offered listener-facing AI filters. Spotify introduced AI Credits in April and AI Persona badges in September, excluded AI-identity artists from recommendations by default, and by October had removed more than 50 million low-quality AI or spam tracks from its recommendations. Apple Music added transparency tags; Bandcamp simply banned substantially AI-generated music in January. Four platforms, four different doors: detect and demote, label and exclude, disclose, or refuse entry. When production costs collapse, distribution policy becomes the product.</p>
+
+<p>Hollywood&rsquo;s response was to buy the means of production rather than fight it. Netflix&rsquo;s reported $587 million acquisition of Ben Affleck&rsquo;s InterPositive — sixteen people building production-specific models trained on footage captured during filming, for relighting, reframing and background replacement — is a bet that the valuable layer is not generic generation but models fitted to your own catalogue and workflow. Higgsfield releasing a 95-minute AI film reportedly made for $500,000, prompts and assets included, points the same way: the pipeline is becoming the asset.</p>
+
+<p>The second half of the review is where entertainment quietly turns into infrastructure. Competition among image and video models shifted from raw fidelity to editability, speed, resolution and consistency: Google&rsquo;s Nano Banana line went from Pro to a faster second generation to December&rsquo;s third, with object-level editing and layer extraction; OpenAI kept the text-to-image lead while Nano Banana 3 sat fifth at roughly a sixth of the price per image; Kling 4.5 Preview generates up to 45 seconds in a single pass with dialogue and sound. And then the models walked out of the cinema. Runway&rsquo;s GWM Worlds 2 generates interactive 720p video at 24 frames per second; Google DeepMind&rsquo;s Genie 4 puts Gemini inside the simulation as a reasoning layer that steers it; AMD paid $8.2 billion for World Labs, whose Atlas model unifies generation with 3D reconstruction; Black Forest Labs turned its video backbone into FLUX-mimic for robotic manipulation and bought a robotics company in December. A video model, it turns out, is a physics simulator that has not yet been told what it is for.</p>
+
+<div class="pullquote">&ldquo;Generative media is starting to become an entertainment business in its own right.&rdquo;<span class="attr">Latent Space, 28 December 2026</span></div>
+
+<div class="takeaway"><b>What to take from it</b>Two lessons travel well beyond media. First, when supply explodes, value migrates to the filter — whoever ranks, labels or admits becomes the business, which is as true for agent-built software and AI-written research as for songs. Second, the winning formats are the ones built for iteration: short, serial, remixable. If you are designing anything AI produces — a dashboard, a digest, a support answer — design the format for the production economics you actually have, not the ones you grew up with.</div>
+
+<hr class="sep"/>
+<div class="sec-label">From the Substacks &middot; Simon Willison&rsquo;s Newsletter</div>
+<h3 class="headline"><a href="https://simonwillison.net/2026/Dec/27/endings-and-beginnings/">The People Who Left the Room</a></h3>
+<div class="byline">Simon Willison pointing at Armin Ronacher &middot; 27 December 2026 &middot; Endings and Beginnings, read in full</div>
+
+<p class="lede">Simon Willison&rsquo;s pick of the week is Armin Ronacher&rsquo;s end-of-year review of agentic engineering, and Willison&rsquo;s reason for flagging it is the sharpest line in either piece: the people who have opted out of this new world are the people whose voices and experience are most needed to guide it. Ronacher, who created Flask and has spent decades in open source, begins by admitting he was very wrong. In January he believed models had peaked. By December he is describing an event horizon.</p>
+
+<p>The mechanism he traces is a bottleneck moving. At the start of the year, humans were the bottleneck in software. By year-end, he argues, we are increasingly leaving the loop, and the constraint is now our inefficient systems — verification that takes minutes where it should take milliseconds, MacBook fans spinning in every room. The response is already visible: languages and environments designed to be fast for agents rather than legible for people. Blood, a programming language of 1.5 million lines written in two months, is his exhibit. Compiler output that is minimal and largely human-unreadable but perfect for an agent. Documentation hill-climbed for agent efficiency until it turns terse and unreadable. None of this was designed to exclude anyone, Ronacher writes, but it will by necessity: these tools are no longer meant for us.</p>
+
+<div class="flow">
+<div class="step"><b>Then</b>Humans write and read the code; humans are the bottleneck.</div><div class="arrow">&rarr;</div>
+<div class="step"><b>Now</b>Agents write; verification systems are the bottleneck.</div><div class="arrow">&rarr;</div>
+<div class="step"><b>Next</b>Languages, docs and tooling optimised for agents; humans who will not use agents are shut out.</div>
+</div>
+
+<p>What makes the essay more than a capability report is its honesty about the social cost. Some of his former colleagues will leave the industry rather than adopt these tools, and he understands why: the argument about whether the technology works is settled, so the remaining argument is moral — what it does to communities, to sanity, to the commons. There are now projects entirely made with agents that are impenetrable to people without them; some developers cannot contribute to their own codebases unaided. Rust is his hard case: most of rustc&rsquo;s long-complained-about performance could probably be fixed quickly with agents, but the project runs on extensive review, consensus and responsibility, and neither the project nor its community is ready to switch. It cannot avoid the question forever.</p>
+
+<p>And then the abundance paradox, which rhymes with the Latent Space story above. In three months, alongside his day job, Ronacher built new implementations of Python and JavaScript, designed several programming languages, replaced his router firmware, made 3D games with his kids, got Linux running on an old iPhone and wrote an operating system. Almost none of it moved the needle, because when everyone can build impressive things in a weekend, impressive stops impressing. He no longer puts most of it on GitHub. The scarce resource is no longer creation; it is audience, collaboration and care — the things he actually got from Pi and Roam, the projects with people attached.</p>
+
+<div class="pullquote">&ldquo;We can now all create software that is better than anything else we have built before, in record time, but since everyone can do it, it hardly impresses.&rdquo;<span class="attr">Armin Ronacher, Endings and Beginnings</span></div>
+
+<p>His closing argument is political in the best sense. Open source won its fight for freely available software, and now the doors are closing behind the companies that trained on the open commons first. Access is skewed towards people who can pay 200 dollars a month for the token game. The counterweights he names are open-weight models, rapidly falling token prices, and laws that protect the commons rather than destroy it — which sets up the third story in today&rsquo;s paper almost too neatly. And his final appeal is to the friends who reject his position: spend the holidays considering whether this deserves genuine engagement, because the next generation is growing up with a search engine that programs for them, and they should not have to find a reasonable relationship with it without the adults in the room.</p>
+
+<div class="takeaway"><b>What to take from it</b>For a product builder, the operational line is the moving bottleneck: when generation is cheap, verification speed and review quality become the product surface. The strategic line is the audience paradox — building is no longer the moat, distribution and community are. And the human line is worth keeping on the wall: the sceptics you are tempted to route around are often the people whose judgement the system most needs.</div>
+
+<hr class="sep"/>
+<div class="sec-label">From the Substacks &middot; Interconnects</div>
+<h3 class="headline"><a href="https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek">Open Weights, Closing Doors</a></h3>
+<div class="byline">Interconnects &middot; Nathan Lambert &amp; Florian Brand &middot; 14 December 2026 &middot; Latest Open Artifacts #26</div>
+
+<p class="lede">If Ronacher worries that the doors are closing behind the frontier labs, Interconnects brings the paperwork. Its latest open-artifacts roundup — the twenty-sixth — opens not with a model but with legislation: 155 days after Nathan Lambert warned that open models had six months to live, he counts the biggest wave of anti-open-source AI regulation in years. Two federal proposals lead. The SAFE AI Act, still a discussion draft, would push liability for finetunes and modifications back onto the original model developer for models above a training-compute threshold, alongside a mandatory safety framework that could harden into a licensing regime. The TRACE Act, formally introduced in the House, would require know-your-customer checks for open-weight models downloaded from Hugging Face and GitHub, with models from China and other countries of concern slotted into that regime automatically.</p>
+
+<p>Lambert&rsquo;s judgement is blunt: both are bad, early attempts that do not engage with the trade-offs inherent to open models, and the SAFE AI Act is the more direct attack because open model makers have neither the Washington presence nor the option of simply raising safety standards the way a closed lab can. His one consolation is that both are very unlikely to pass under the current administration — tempered immediately by the observation that controlling AI is bipartisan, states may follow the federal lead, and opinion among prominent political observers has soured on open weights faster than he expected. Meanwhile the administrative route is already moving: DeepSeek models are banned for Department of Defense contractors, and the thing to watch is whether that expands to all Chinese models and then to all federal agencies.</p>
+
+<div class="chart-box">
+<h4>What shipped into the headwind — the roundup at a glance</h4>
+<table class="data">
+<tr><th>Model</th><th>From</th><th>Why it matters</th></tr>
+<tr><td>DeepSeek-V4.1-Flash-1214</td><td>DeepSeek</td><td>550B-parameter MoE, MIT licence; likely second or third smartest open model while meaningfully smaller; coding gains outpacing science</td></tr>
+<tr><td>Inkling-2-Small</td><td>Thinking Machines</td><td>594B total, 17B active, Apache 2.0 — strongest American open model with a non-restrictive licence</td></tr>
+<tr><td>Inkling-2-Mini</td><td>Thinking Machines</td><td>26.4B looped transformer for home devices; base model released too, a gift to researchers</td></tr>
+<tr><td>Qwen4-35B-A3B</td><td>Qwen</td><td>Fast on VRAM-constrained machines; its GGUF variant is the fastest-growing model of all time</td></tr>
+<tr><td>Kimi-K3.1-Pro</td><td>Moonshot</td><td>Still the top open model on most benchmarks; cyber data deliberately removed from training</td></tr>
+<tr><td>Iris-Cyber-Probe</td><td>Reflection</td><td>First safety probe released by a model creator itself — a classifier over activations</td></tr>
+</table>
+<figcaption>Source: Interconnects, Latest Open Artifacts #26, 14 December 2026. Ripple-65B-Preview from newcomer ricursiveAI also features; MiniMax M4&rsquo;s promised open weights still have no timeline.</figcaption>
+</div>
+
+<p>The releases themselves refuse to cooperate with the obituary. DeepSeek&rsquo;s new Flash model dropped the day the post was being prepared, MIT-licensed as usual, improving moderately across benchmarks with notably faster gains on coding than on science — exactly what you would expect, Lambert notes, when frontier labs pour data and people into scientific tasks. Thinking Machines released both a flagship-class open model and a tiny looped transformer whose middle layers run repeatedly at inference, an architecture many labs are converging on, plus the pre-training checkpoint for researchers. Qwen&rsquo;s small model is being downloaded at record speed by people who want to run models locally. And Kimi&rsquo;s K3.1-Pro remains the open frontier while demonstrating a new kind of control: Moonshot traced how cyber capability was entering through mid-training data and RL task mixes, removed that data at both stages, and kept general coding intact — capability subtraction as a release feature.</p>
+
+<p>Read against Ronacher&rsquo;s essay, the through-line sharpens. He asks for open weights, cheaper tokens and laws that protect the commons. Interconnects shows the first two arriving on schedule and the third going the other way. Lambert&rsquo;s prescription for 2027 is proactive rather than defensive: telling lawmakers to carve out open models will not work, because new lawmakers feel an urgency to do something; the open ecosystem has to show how open models can be made safely and make the wider ecosystem safer. The Iris-Cyber-Probe — a creator releasing its own activation classifier for offensive cyber behaviour — is a small early example of exactly that argument made in artefacts rather than press releases.</p>
+
+<div class="takeaway"><b>What to take from it</b>For anyone building on open models — and for a payments-data product that may one day run local models over sensitive data — the risk to price in is not capability, it is permission: liability rules and identity checks can change the economics of self-hosting faster than any benchmark. Watch the state-level follow-on bills and the scope of the DeepSeek ban; those are the leading indicators, not the federal drafts.</div>
+
+<hr class="sep"/>
+<div class="sec-label">The Editor&rsquo;s Synthesis</div>
+<h3 class="headline">Abundance Is Not the Same as Access</h3>
+<p>Three pieces, one shape. In media, supply exploded and platforms became gatekeepers. In software, creation exploded and the gate moved to verification, audience and community — while the people whose judgement built the commons consider leaving. In open models, capability keeps arriving in the open while liability and identity rules are drafted to decide who may download it. In each case the scarce thing is no longer making. It is being admitted, being believed and being found.</p>
+<p>That is a useful lens for your own stack. PaisaRadar&rsquo;s edge was never going to be generating analysis — anyone can generate analysis now — it is the verified data underneath and the trust that lets a reader act on it. This newspaper&rsquo;s edge is the same shape: not more summaries, but reading the thing in full and saying plainly what could not be read. And the personal version of the lesson is Ronacher&rsquo;s: when building is cheap, spend the saved effort on the people and the verification. The flood is not going to slow down. The doors are the design problem now.</p>
+
+<div class="footer-note">How this edition was built. X Likes and Bookmarks both returned access denied (HTTP 403) this morning, the seventh straight day; no saves were read, none marked used, and the watermark is unchanged, so your saves since 22 December remain queued for the next run that gets through. Three Substack-pool pieces were read in full: Latent Space on AI media in 2026, Simon Willison&rsquo;s pointer to Armin Ronacher&rsquo;s Endings and Beginnings (the essay itself read end to end), and Interconnects&rsquo; open-artifacts roundup. Behind the Craft and Lenny&rsquo;s Loom episode were skipped because only podcast show notes were readable, not the full piece. Sources are linked in the headlines. Edition 96 &middot; Tuesday, 29 December 2026.</div>
+</div>
+</body>
+</html>
