@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"/>
+<title>The Unread Pile — Edition 97 — Direction Is Cheap. Verification Is the Job.</title>
+<style>
+  :root { --ink:#1a1a1a; --paper:#faf8f2; --red:#a31621; --rule:#d8d2c4; --muted:#6b675c; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family: Georgia, 'Times New Roman', serif; background:var(--paper); color:var(--ink); line-height:1.62; }
+  .page { max-width:1080px; margin:0 auto; padding:0 28px 60px; }
+  .masthead { text-align:center; border-bottom:4px double var(--ink); padding:34px 0 18px; }
+  .masthead .kicker { font-family:Arial,Helvetica,sans-serif; font-size:12px; letter-spacing:5px; text-transform:uppercase; color:var(--muted); }
+  .masthead h1 { font-size:64px; font-weight:900; letter-spacing:-1px; margin:8px 0 4px; }
+  .masthead .tagline { font-style:italic; color:var(--muted); font-size:17px; }
+  .dateline { display:flex; justify-content:space-between; font-family:Arial,Helvetica,sans-serif; font-size:12.5px; color:var(--muted); border-bottom:1px solid var(--ink); padding:9px 2px; text-transform:uppercase; letter-spacing:1px; }
+  .honest { background:#fdf3e3; border:1px solid #e5d3a8; padding:14px 18px; margin:18px 0 6px; font-size:15px; }
+  .sec-label { font-family:Arial,Helvetica,sans-serif; font-size:11px; letter-spacing:3px; text-transform:uppercase; color:var(--red); border-bottom:2px solid var(--red); padding-bottom:6px; margin:26px 0 14px; font-weight:bold; }
+  h2.headline { font-size:34px; line-height:1.15; font-weight:800; margin:6px 0 8px; }
+  h2.headline a, h3.headline a { color:inherit; text-decoration:none; }
+  h2.headline a:hover, h3.headline a:hover { color:var(--red); }
+  h3.headline { font-size:24px; line-height:1.25; font-weight:800; margin:4px 0 6px; }
+  .byline { font-family:Arial,Helvetica,sans-serif; font-size:12px; color:var(--muted); text-transform:uppercase; letter-spacing:1px; margin-bottom:10px; }
+  p { margin-bottom:13px; font-size:16.5px; }
+  .lede { font-size:18.5px; }
+  .lede::first-letter { font-size:52px; float:left; line-height:0.85; padding:4px 8px 0 0; font-weight:900; color:var(--red); }
+  .pullquote { border-top:3px solid var(--red); border-bottom:3px solid var(--red); margin:20px 0; padding:14px 6px; font-size:23px; line-height:1.35; font-style:italic; font-weight:bold; text-align:center; color:#2b2b2b; }
+  .pullquote .attr { display:block; margin-top:8px; font-size:12px; font-style:normal; font-family:Arial,Helvetica,sans-serif; letter-spacing:2px; text-transform:uppercase; color:var(--muted); font-weight:normal; }
+  .stat-strip { display:grid; grid-template-columns:repeat(4,1fr); border:2px solid var(--ink); margin:20px 0 6px; background:#fff; }
+  .stat { padding:14px 10px; text-align:center; border-right:1px solid var(--rule); }
+  .stat:last-child { border-right:none; }
+  .stat .num { font-size:28px; font-weight:900; color:var(--red); font-family:Arial,Helvetica,sans-serif; }
+  .stat .lbl { font-size:11px; font-family:Arial,Helvetica,sans-serif; text-transform:uppercase; letter-spacing:1px; color:var(--muted); }
+  .chart-box { border:1px solid var(--rule); background:#fff; padding:16px; margin:18px 0; }
+  .chart-box h4 { font-family:Arial,Helvetica,sans-serif; font-size:12px; letter-spacing:2px; text-transform:uppercase; color:var(--muted); margin-bottom:10px; }
+  .chart-box figcaption { font-size:12.5px; color:var(--muted); margin-top:8px; font-family:Arial,Helvetica,sans-serif; }
+  .flow { display:flex; align-items:stretch; gap:0; margin:16px 0; font-family:Arial,Helvetica,sans-serif; }
+  .flow .step { flex:1; background:#fff; border:1.5px solid var(--ink); padding:12px 10px; font-size:13.5px; line-height:1.45; }
+  .flow .step b { display:block; font-size:12px; letter-spacing:1px; text-transform:uppercase; color:var(--red); margin-bottom:4px; }
+  .flow .arrow { align-self:center; font-size:22px; padding:0 6px; color:var(--red); font-weight:900; }
+  .takeaway { background:#fdf3e3; border-left:5px solid var(--red); padding:14px 18px; margin:18px 0; font-size:16px; }
+  .takeaway b { display:block; font-family:Arial,Helvetica,sans-serif; font-size:12px; letter-spacing:2px; text-transform:uppercase; color:var(--red); margin-bottom:6px; }
+  hr.sep { border:none; border-top:1px solid var(--rule); margin:28px 0 4px; }
+  table.data { width:100%; border-collapse:collapse; font-size:14.5px; }
+  table.data th { font-family:Arial,Helvetica,sans-serif; font-size:11px; letter-spacing:1px; text-transform:uppercase; text-align:left; border-bottom:2px solid var(--ink); padding:8px 6px; }
+  table.data td { border-bottom:1px solid var(--rule); padding:8px 6px; vertical-align:top; }
+  .brief { border-top:1px solid var(--rule); padding:14px 0 4px; }
+  .brief p { font-size:15.5px; }
+  .footer-note { margin-top:34px; border-top:4px double var(--ink); padding-top:14px; font-size:14px; color:var(--muted); font-style:italic; text-align:center; }
+  .bar-row { display:flex; align-items:center; gap:10px; font-family:Arial,Helvetica,sans-serif; font-size:13px; margin:6px 0; }
+  .bar-row .bl { width:230px; text-align:right; }
+  .bar-row .bv { font-weight:bold; }
+  .bar { height:16px; background:var(--red); }
+  .bar.alt { background:#2b5ea7; }
+  .bar.grey { background:#b9b2a2; }
+</style>
+</head>
+<body>
+<div class="page">
+<header class="masthead">
+<div class="kicker">Your saves, read properly &middot; plus the Substacks</div>
+<h1>The Unread Pile</h1>
+<div class="tagline">A product manager becomes a system designer when he can verify what agents build. A hose-maker becomes an AI-infrastructure story only if execution verifies the narrative. And a biologist&rsquo;s frame says humans stay in the loop as the source of stakes. Three pieces, one scarce input: judgement.</div>
+</header>
+<div class="dateline"><span>Edition 97</span><span>Wednesday, 30 December 2026</span><span>Bengaluru</span></div>
+
+<div class="honest"><b>The honest note.</b> X blocked your Likes and Bookmarks again this morning — access denied on both pages, unchanged after a reload. That is the <b>eighth straight day</b>. No saves were read and none were marked as used; everything saved since 22 December stays new and queued for the first run that gets through. Today&rsquo;s paper is carried by three pieces from the Substack pool, each read in full. A note on vintage: the freshest pieces in several pool publications this week are paywalled teasers or podcast show notes, so two of today&rsquo;s picks are older essays that are complete and free — their dates are on the bylines, and the argument is why they are here.</div>
+
+<div class="sec-label">From the Substacks &middot; The Lead</div>
+<h2 class="headline"><a href="https://leverageloops.substack.com/p/from-product-management-to-applied">Direction Is Cheap. Verification Is the Job.</a></h2>
+<div class="byline">Leverage Loops &middot; Brandon Galang &middot; 19 August 2026 (edited 18 December) &middot; read in full</div>
+
+<p class="lede">Brandon Galang moved from product management into a go-to-market engineering role, and his report from the other side is disarmingly simple: the job did not change, the loop compressed. Direction, context, trade-offs, delegation, inspection, iteration — that was always the work. What changed is that the other end of the loop now answers in minutes instead of tomorrow.</p>
+
+<p>Galang had accidental training for this. His engineering team sat in Xiamen, China, so a gap in a ticket cost a twelve-to-twenty-four-hour round trip across time zones. Writing direction that survives an async handoff — specifying intent, constraints and edge cases up front, because clarification is expensive — turns out to be exactly the skill agents reward. After roughly eighteen months of prototyping internal tools and agents with early models, he made the move formal. The hypotheses that once waited for a sprint can now be tested immediately, and ambition gets cheaper.</p>
+
+<div class="chart-box">
+<h4>The loop did not change. The clock did.</h4>
+<div class="flow">
+<div class="step"><b>1 &middot; Direction</b>State intent and constraints so they survive the handoff</div><div class="arrow">&rarr;</div>
+<div class="step"><b>2 &middot; Delegate</b>Team in Xiamen, or an agent in the cloud</div><div class="arrow">&rarr;</div>
+<div class="step"><b>3 &middot; Inspect</b>Check the result against what correct looks like</div><div class="arrow">&rarr;</div>
+<div class="step"><b>4 &middot; Iterate</b>Fix the gap, tighten the spec, go again</div>
+</div>
+<figcaption>Same five moves Galang ran as a PM. The round trip fell from 12&ndash;24 hours to minutes — which moves the constraint from waiting to judging.</figcaption>
+</div>
+
+<p>The sharpest claim in the piece is about ownership. The boundary of what one person can own is no longer set by what they can implement; it is set by what they can <i>verify</i>. Galang runs a three-zone rule, and it is worth stealing whole:</p>
+
+<table class="data">
+<tr><th>Zone</th><th>The test</th><th>What you do</th></tr>
+<tr><td><b>Verify</b></td><td>You can define what correct looks like and test it</td><td>Define constraints, direct agents, probe edge cases, own the result</td></tr>
+<tr><td><b>Spot, not judge</b></td><td>You can see issues but lack the domain depth</td><td>Bring in a tech lead, staff engineer or designer to set the architecture</td></tr>
+<tr><td><b>Cannot evaluate</b></td><td>You would not know a wrong answer if you saw one</td><td>You are not the right owner — unverifiable output becomes fragile prototypes</td></tr>
+</table>
+
+<p>The habit to unlearn, he writes, is trusting plausible output. Agreeable agents produce clean-looking code that quietly misses the business logic. He rarely reads generated code line by line, sometimes not at all; instead he tests runtime behaviour rigorously, leaning on the PM&rsquo;s map of user intent, runtime constraints and downstream failure modes. The accountability that used to sit with teammates now sits with him — which is the honest price of the compressed loop.</p>
+
+<div class="pullquote">&ldquo;My scope is decided by where I can define and verify what correct looks like.&rdquo;<span class="attr">Brandon Galang, Leverage Loops</span></div>
+
+<p>The second mechanism is quieter and more durable: operational reasoning becomes programmable. Explore a bottleneck interactively with an agent — his example is evaluating and routing complex inbound enterprise leads, where static rules miss the nuance and humans triage too slowly — verify the evaluation logic, then freeze it into a repeatable system instead of re-running a prompt every morning. His own pipeline: a webhook captures an open draft pull request, a cloud agent checks the review bot&rsquo;s feedback, fixes the simple mechanical issues itself, flags the decisions that need larger trade-offs, and he returns to pull requests that are either merge-ready or carrying clear next steps. Verified loops scale horizontally, in parallel passes, and vertically, chained into pipelines.</p>
+
+<div class="stat-strip">
+<div class="stat"><div class="num">12&ndash;24h</div><div class="lbl">Old async round trip</div></div>
+<div class="stat"><div class="num">Minutes</div><div class="lbl">Agent loop, same steps</div></div>
+<div class="stat"><div class="num">18 mo</div><div class="lbl">Prototyping before the move</div></div>
+<div class="stat"><div class="num">3 zones</div><div class="lbl">Verify / spot / cannot judge</div></div>
+</div>
+
+<div class="takeaway"><b>Why this is your story</b>This is almost your exact arc. The ET Money support agent cut tickets from roughly 19,000 to 9,000 a month, and the verification boundary — what it could resolve alone versus what it had to escalate — was the product. It maps just as cleanly onto PaisaRadar: NPCI datasets plus AI insights become a product only where correctness can be checked against the raw data. And onto the ASP, where the same three zones decide what can be delegated to an agent and what needs a mentor&rsquo;s sign-off. Direction was never your constraint. Verification is the job description now.</div>
+
+<hr class="sep"/>
+<div class="sec-label">From the Substacks &middot; India Business</div>
+<h2 class="headline"><a href="https://theloggicalinvestor.substack.com/p/this-company-is-entering-ai-infrastructure">The Hose-Maker at the Data Centre Door</a></h2>
+<div class="byline">The Loggical Investor &middot; 24 March 2026 &middot; read in full &middot; figures are the article&rsquo;s, not current</div>
+
+<p class="lede">Aeroflex Industries looks like a pipe-and-hose maker. The Loggical Investor&rsquo;s deep dive argues it is better read as a seller of mission-critical flow components — flexible stainless hoses, assemblies, metal bellows — that are a tiny share of any project&rsquo;s cost, so customers buy reliability rather than price. That is a sticky, export-led business across more than ninety countries. The question the piece asks is whether its newest identity, AI-infrastructure supplier, is priced in before it is proven.</p>
+
+<p>The margin engine is mix. Roughly 46 per cent of revenue is hoses; 54 per cent is assemblies and other value-added products. Every point of shift from commodity to engineered solutions lifts the blend. Bellows — industrial shock absorbers for thermal expansion and vibration — make the point at small scale: high-precision miniature bellows earn four to five hundred basis points above standard ones, with ASME certification as the entry barrier competitors cannot casually cross.</p>
+
+<div class="chart-box">
+<h4>Where the margin lives: revenue mix</h4>
+<div class="bar-row"><span class="bl">Hoses (volume)</span><div class="bar grey" style="width:230px"></div><span class="bv">~46%</span></div>
+<div class="bar-row"><span class="bl">Assemblies &amp; value-added (margin)</span><div class="bar" style="width:270px"></div><span class="bv">~54%</span></div>
+<figcaption>The mix shift from commodity to engineered product is the whole margin story; liquid cooling is a bet on extending it.</figcaption>
+</div>
+
+<p>The AI angle is liquid cooling. As GPU heat outgrows air cooling, data centres need coolant piped from central units to racks — the secondary fluid network — and prefabricated skids carrying pumps, manifolds, piping and flow control. Aeroflex holds a five-year exclusive India agreement with an unnamed US listed player for joint development and supply, and is expanding skid capacity from 2,000 to 15,000 units a year at a new Chakan plant near Pune. At roughly three lakh rupees of realisation per skid and 80 per cent utilisation, management sees three hundred to three hundred and fifty crore of annual revenue by FY29 at 25 to 30 per cent EBITDA margin.</p>
+
+<p>Capital allocation is the tell the author likes most. Miniature-bellows capex was cut from 23 crore to 10.5 crore and redirected to liquid cooling — demand visibility over speculation. The Hyd-Air Engineering acquisition adds valves, flanges and hydraulic connectors, plus access to railways, shipbuilding and defence. Funding is zero-debt: internal accruals plus a preferential equity raise. The roadmap totals over a thousand crore of revenue by FY28&ndash;29.</p>
+
+<div class="chart-box">
+<h4>The FY29 roadmap the price is asked to believe (₹ crore, article&rsquo;s figures)</h4>
+<div class="bar-row"><span class="bl">Core hoses &amp; assemblies</span><div class="bar" style="width:325px"></div><span class="bv">650&ndash;675</span></div>
+<div class="bar-row"><span class="bl">Liquid cooling</span><div class="bar alt" style="width:163px"></div><span class="bv">300&ndash;350</span></div>
+<div class="bar-row"><span class="bl">Bellows</span><div class="bar grey" style="width:43px"></div><span class="bv">~85</span></div>
+<div class="bar-row"><span class="bl">Hyd-Air</span><div class="bar grey" style="width:24px"></div><span class="bv">45&ndash;50</span></div>
+<div class="bar-row"><span class="bl">Miniature bellows</span><div class="bar grey" style="width:6px"></div><span class="bv">8&ndash;9</span></div>
+<figcaption>Total: ₹1,000+ crore by FY28&ndash;29, blended EBITDA margin targeted around 25 per cent. A third of the story is a segment that barely exists yet.</figcaption>
+</div>
+
+<p>Then the risks, which the author weights heavily. The US takes about 55 per cent of exports, and a 50 per cent tariff in some segments forced an 8 per cent price discount and slowed new-customer onboarding. Liquid cooling depends on a single customer, with confidential unit margins — so the capacity build rests on one partner&rsquo;s forecasts. Stainless steel is 50 to 60 per cent of core cost. Bellows are behind schedule. And slower liquid-cooling adoption could strand a 15,000-unit plant built for a forecast.</p>
+
+<div class="pullquote">&ldquo;The business excites me more than the valuation does.&rdquo;<span class="attr">The Loggical Investor on Aeroflex</span></div>
+
+<div class="takeaway"><b>Read it as a framework, not a tip</b>This is a live test of your small-cap rule: governance and execution evidence over narrative. Real moat — certifications, switching costs, disciplined capex, zero debt — against single-customer concentration and tariff exposure, with the price already discounting near-flawless FY29 execution. Your Strategy 1 gates exist precisely for this shape: the weekly close confirms, the story alone does not. Nothing here is a recommendation; the article&rsquo;s own data vintage is part of the lesson.</div>
+
+<hr class="sep"/>
+<div class="sec-label">From the Substacks &middot; The Closing Argument</div>
+<h2 class="headline"><a href="https://contraptions.venkateshrao.com/p/our-eukaryotic-moment">We Are the Mitochondria</a></h2>
+<div class="byline">Contraptions &middot; Venkatesh Rao &middot; 12 September 2026 &middot; read in full</div>
+
+<p class="lede">Venkatesh Rao thinks we are asking the wrong first question about AI. The inherited frame — a powerful computer, a synthetic mind, HAL or Skynet — was assembled from mid-twentieth-century computing and science fiction, and jumping straight to ethics and replacement inside that frame is what he calls premature ontogenic closure: deciding what AI is before looking at what actually emerged. His alternative frame is two billion years old.</p>
+
+<p>Eukaryogenesis: an archaeon absorbed a bacterium, the bacterium became the mitochondrion, and DNA got enclosed in a nucleus. A composite cell, with heredity, expression and energy supply divided among parts that were once independent organisms. Rao maps AI onto that structure in three nested levels, and the mapping is the essay.</p>
+
+<div class="chart-box">
+<h4>The composite cell, Rao&rsquo;s mapping</h4>
+<svg viewBox="0 0 900 300" width="100%" role="img" aria-label="Diagram of a cell: nucleus labelled model and weights, proteins labelled tools and software, mitochondria labelled humans supplying liveness">
+<ellipse cx="450" cy="150" rx="420" ry="135" fill="#fff" stroke="#1a1a1a" stroke-width="2"/>
+<circle cx="450" cy="150" r="78" fill="#fdf3e3" stroke="#a31621" stroke-width="2.5"/>
+<text x="450" y="140" text-anchor="middle" font-family="Arial" font-size="17" font-weight="bold" fill="#a31621">NUCLEUS</text>
+<text x="450" y="163" text-anchor="middle" font-family="Arial" font-size="13" fill="#1a1a1a">model + weights</text>
+<text x="450" y="182" text-anchor="middle" font-family="Arial" font-size="12" fill="#6b675c">the cultural genome</text>
+<ellipse cx="170" cy="95" rx="72" ry="30" fill="#eef3fa" stroke="#2b5ea7" stroke-width="1.8"/>
+<text x="170" y="91" text-anchor="middle" font-family="Arial" font-size="12" font-weight="bold" fill="#2b5ea7">MITOCHONDRIA</text>
+<text x="170" y="109" text-anchor="middle" font-family="Arial" font-size="12" fill="#1a1a1a">humans: liveness</text>
+<ellipse cx="735" cy="215" rx="72" ry="30" fill="#eef3fa" stroke="#2b5ea7" stroke-width="1.8"/>
+<text x="735" y="211" text-anchor="middle" font-family="Arial" font-size="12" font-weight="bold" fill="#2b5ea7">MITOCHONDRIA</text>
+<text x="735" y="229" text-anchor="middle" font-family="Arial" font-size="12" fill="#1a1a1a">stakes, desire, taste</text>
+<circle cx="240" cy="225" r="13" fill="#a31621"/><circle cx="300" cy="245" r="10" fill="#a31621"/><circle cx="650" cy="80" r="12" fill="#a31621"/><circle cx="705" cy="105" r="9" fill="#a31621"/><circle cx="590" cy="240" r="10" fill="#a31621"/>
+<text x="270" y="205" text-anchor="middle" font-family="Arial" font-size="12" fill="#1a1a1a">proteins = tools &amp; software</text>
+<text x="450" y="30" text-anchor="middle" font-family="Arial" font-size="12" fill="#6b675c">cytoplasm: the personal / corporate digital environment</text>
+</svg>
+<figcaption>Weights are the genome, the model the nucleus that interprets it, conventional software the proteome doing causal work — and humans the mitochondria, supplying liveness rather than electricity.</figcaption>
+</div>
+
+<p>Heredity first. Memes, in Dawkins&rsquo;s 1976 coinage, are dispersed cultural genetic material; the internet built the planetary meme pool. Foundation-model weights, Rao argues, are the first cultural <i>genome</i> — training compresses the pool&rsquo;s statistical structure into a reusable generative inheritance. Print&rsquo;s typographical fixity was an earlier heredity upgrade; the internet sped up mutation and selection but remained only a pool.</p>
+
+<p>Expression second. The model is the nucleus, an active interpreter rather than inert DNA; the context window is transient regulatory state; prompts and memory are the regulators — the same weights express as a legal brief, a joke, a program, depending on regulation. Agent harnesses and conventional software are the proteome: tools as proteins doing causal work, compilers and databases and spreadsheets as enzymes. Hence the essay&rsquo;s best line, aimed at four decades of symbolic AI: it mistook the proteome for the genome. Explicit machinery was never useless; it was miscast. It returns as tools once learned models supply the inheritance.</p>
+
+<div class="pullquote">&ldquo;Conventional software does not become obsolete in the age of AI. It becomes the proteome.&rdquo;<span class="attr">Venkatesh Rao, Contraptions</span></div>
+
+<p>Then the composite level, and the move that gives the essay its charge. Humans are the mitochondria. We do not supply electricity; we supply <i>liveness</i> — attention, desire, stakes, valuation, embodied experience, motivation. Like mitochondria we keep local autonomy without sovereignty, and cognitive genes are already migrating from humans to the nucleus as knowledge is externalised into documents, databases and models. The real question is which capacities migrate and which stay local: embodiment, taste, accountability, legitimacy, contact with physical reality.</p>
+
+<table class="data">
+<tr><th>Migrating to the nucleus</th><th>Staying mitochondrial</th></tr>
+<tr><td>Memorised expertise, drafting, routing, first-pass analysis</td><td>Taste, accountability, embodiment, desire, the decision of what matters</td></tr>
+<tr><td>Anything whose correctness can be specified and checked</td><td>Anything whose value comes from someone having stakes in it</td></tr>
+</table>
+
+<p>Scale it up and a corporation with a private model is a cell with thousands of human mitochondria; beyond that, multicellularity — specialised research, logistics, finance and governance cells interacting through protocols, boundaries unknown. Rao stresses that symbiosis is contested entanglement, not harmony. He closes with bad science fiction as an ontology probe: replace the Matrix&rsquo;s electrical batteries with motivational ones, and the silly premise becomes the mitochondrial picture.</p>
+
+<div class="takeaway"><b>The frame to keep</b>Do not ask &ldquo;will AI replace X&rdquo; before asking what composite entity is forming. Your support agent worked as proteome around a nucleus, with humans supplying stakes and escalation. PaisaRadar is a bet on which financial-data genes migrate into models and which stay with human judgement. And this newspaper is a small cell forming around you — which makes today&rsquo;s lead story and closing argument the same sentence: the scarce input is judgement, and judgement is the mitochondrial job.</div>
+
+<div class="footer-note">Edition 97 &middot; Wednesday, 30 December 2026 &middot; X blocked an eighth straight day; no saves read or marked used. Carried by Leverage Loops, The Loggical Investor and Contraptions, each read in full. Audio briefing embedded above.</div>
+</div>
+</body>
+</html>
