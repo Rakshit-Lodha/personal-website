@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"/>
+<title>The Unread Pile — Edition 98 — Agents on Both Sides of the Phone</title>
+<style>
+  :root { --ink:#1a1a1a; --paper:#faf8f2; --red:#a31621; --rule:#d8d2c4; --muted:#6b675c; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family: Georgia, 'Times New Roman', serif; background:var(--paper); color:var(--ink); line-height:1.62; }
+  .page { max-width:1080px; margin:0 auto; padding:0 28px 60px; }
+  .masthead { text-align:center; border-bottom:4px double var(--ink); padding:34px 0 18px; }
+  .masthead .kicker { font-family:Arial,Helvetica,sans-serif; font-size:12px; letter-spacing:5px; text-transform:uppercase; color:var(--muted); }
+  .masthead h1 { font-size:64px; font-weight:900; letter-spacing:-1px; margin:8px 0 4px; }
+  .masthead .tagline { font-style:italic; color:var(--muted); font-size:17px; }
+  .dateline { display:flex; justify-content:space-between; font-family:Arial,Helvetica,sans-serif; font-size:12.5px; color:var(--muted); border-bottom:1px solid var(--ink); padding:9px 2px; text-transform:uppercase; letter-spacing:1px; }
+  .honest { background:#fdf3e3; border:1px solid #e5d3a8; padding:14px 18px; margin:18px 0 6px; font-size:15px; }
+  .sec-label { font-family:Arial,Helvetica,sans-serif; font-size:11px; letter-spacing:3px; text-transform:uppercase; color:var(--red); border-bottom:2px solid var(--red); padding-bottom:6px; margin:26px 0 14px; font-weight:bold; }
+  h2.headline { font-size:34px; line-height:1.15; font-weight:800; margin:6px 0 8px; }
+  h2.headline a, h3.headline a { color:inherit; text-decoration:none; }
+  h2.headline a:hover, h3.headline a:hover { color:var(--red); }
+  h3.headline { font-size:24px; line-height:1.25; font-weight:800; margin:4px 0 6px; }
+  .byline { font-family:Arial,Helvetica,sans-serif; font-size:12px; color:var(--muted); text-transform:uppercase; letter-spacing:1px; margin-bottom:10px; }
+  p { margin-bottom:13px; font-size:16.5px; }
+  .lede { font-size:18.5px; }
+  .lede::first-letter { font-size:52px; float:left; line-height:0.85; padding:4px 8px 0 0; font-weight:900; color:var(--red); }
+  .pullquote { border-top:3px solid var(--red); border-bottom:3px solid var(--red); margin:20px 0; padding:14px 6px; font-size:23px; line-height:1.35; font-style:italic; font-weight:bold; text-align:center; color:#2b2b2b; }
+  .pullquote .attr { display:block; margin-top:8px; font-size:12px; font-style:normal; font-family:Arial,Helvetica,sans-serif; letter-spacing:2px; text-transform:uppercase; color:var(--muted); font-weight:normal; }
+  .stat-strip { display:grid; grid-template-columns:repeat(4,1fr); border:2px solid var(--ink); margin:20px 0 6px; background:#fff; }
+  .stat { padding:14px 10px; text-align:center; border-right:1px solid var(--rule); }
+  .stat:last-child { border-right:none; }
+  .stat .num { font-size:28px; font-weight:900; color:var(--red); font-family:Arial,Helvetica,sans-serif; }
+  .stat .lbl { font-size:11px; font-family:Arial,Helvetica,sans-serif; text-transform:uppercase; letter-spacing:1px; color:var(--muted); }
+  .chart-box { border:1px solid var(--rule); background:#fff; padding:16px; margin:18px 0; }
+  .chart-box h4 { font-family:Arial,Helvetica,sans-serif; font-size:12px; letter-spacing:2px; text-transform:uppercase; color:var(--muted); margin-bottom:10px; }
+  .chart-box figcaption { font-size:12.5px; color:var(--muted); margin-top:8px; font-family:Arial,Helvetica,sans-serif; }
+  .flow { display:flex; align-items:stretch; gap:0; margin:16px 0; font-family:Arial,Helvetica,sans-serif; }
+  .flow .step { flex:1; background:#fff; border:1.5px solid var(--ink); padding:12px 10px; font-size:13.5px; line-height:1.45; }
+  .flow .step b { display:block; font-size:12px; letter-spacing:1px; text-transform:uppercase; color:var(--red); margin-bottom:4px; }
+  .flow .arrow { align-self:center; font-size:22px; padding:0 6px; color:var(--red); font-weight:900; }
+  .takeaway { background:#fdf3e3; border-left:5px solid var(--red); padding:14px 18px; margin:18px 0; font-size:16px; }
+  .takeaway b { display:block; font-family:Arial,Helvetica,sans-serif; font-size:12px; letter-spacing:2px; text-transform:uppercase; color:var(--red); margin-bottom:6px; }
+  hr.sep { border:none; border-top:1px solid var(--rule); margin:28px 0 4px; }
+  table.data { width:100%; border-collapse:collapse; font-size:14.5px; }
+  table.data th { font-family:Arial,Helvetica,sans-serif; font-size:11px; letter-spacing:1px; text-transform:uppercase; text-align:left; border-bottom:2px solid var(--ink); padding:8px 6px; }
+  table.data td { border-bottom:1px solid var(--rule); padding:8px 6px; vertical-align:top; }
+  .brief { border-top:1px solid var(--rule); padding:14px 0 4px; }
+  .brief p { font-size:15.5px; }
+  .footer-note { margin-top:34px; border-top:4px double var(--ink); padding-top:14px; font-size:14px; color:var(--muted); font-style:italic; text-align:center; }
+  .bar-row { display:flex; align-items:center; gap:10px; font-family:Arial,Helvetica,sans-serif; font-size:13px; margin:6px 0; }
+  .bar-row .bl { width:230px; text-align:right; }
+  .bar-row .bv { font-weight:bold; }
+  .bar { height:16px; background:var(--red); }
+  .bar.alt { background:#2b5ea7; }
+  .bar.grey { background:#b9b2a2; }
+</style>
+</head>
+<body>
+<div class="page">
+<header class="masthead">
+<div class="kicker">Your saves, read properly &middot; plus the Substacks</div>
+<h1>The Unread Pile</h1>
+<div class="tagline">Your saves are back. The lead is a billing war where both sides now field agents, a year-in-review that quietly maps where open models stand, and a 25-video lesson in shipping documentation — plus Naval, an NPS claim worth checking, a billionaire who lost it, and the internet&rsquo;s court.</div>
+</header>
+<div class="dateline"><span>Edition 98</span><span>Thursday, 31 December 2026</span><span>Bengaluru</span></div>
+
+<div class="honest"><b>The honest note — a breakthrough.</b> The direct Likes page still returns HTTP 403 and the old Bookmarks address says the page does not exist, but X&rsquo;s <b>History</b> route loaded both lists this morning, signed in as you, read-only. That ends eight straight days of no saves. Today&rsquo;s paper covers the newest saves that could be read properly, plus three Substack-pool pieces read in full. Carried over, deliberately not covered and not marked used: Deedy Das&rsquo;s 57-minute robotics video (no transcript available), Shane Parrish&rsquo;s linked article on avoiding stupidity (the article itself would not load), and several other saved videos and long posts that need a fuller read than this morning allowed. They stay new for tomorrow.</div>
+
+<div class="sec-label">From the Substacks &middot; The Lead</div>
+<h2 class="headline"><a href="https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/">Agents on Both Sides of the Phone</a></h2>
+<div class="byline">Latent Space &middot; Dhruv Parthasarathy, co-founder and CTO of Commure &middot; 30 December 2026 &middot; read in full</div>
+
+<p class="lede">Commure&rsquo;s AI agents now write and send about 70% of insurance appeals for the practices it serves, and handle roughly 90% of the portal-checking work of finding out what an insurer decided. The catch, in Dhruv Parthasarathy&rsquo;s telling, is that the voice answering the phone at the insurer may now be an agent too. American healthcare billing has become an agent-versus-agent contest — and the side without agents simply stops recovering money it is owed.</p>
+
+<p>Commure did not start in billing. Almost ten years ago the team built Athelas, an FDA-cleared home blood-count device for chemotherapy patients whose counts can fall dangerously between lab visits. To make remote monitoring worth a doctor&rsquo;s while, they offered to bill for it — and discovered there was no reliable way for a doctor to get paid for work already done. So they built billing for their own device, then for the whole practice, then charting, intake and an electronic health record. Athelas merged with Commure, incubated by General Catalyst, in October 2023.</p>
+
+<div class="stat-strip">
+<div class="stat"><span class="num">70%</span><span class="lbl">of insurance appeals written and sent by Commure agents</span></div>
+<div class="stat"><span class="num">15&ndash;20%</span><span class="lbl">of claims rejected first time, even at well-run practices</span></div>
+<div class="stat"><span class="num">60% &rarr; 42%</span><span class="lbl">independent doctors, 2012 to 2024</span></div>
+<div class="stat"><span class="num">$20 &rarr; $15</span><span class="lbl">contracted rate vs quietly paid rate, if nobody checks</span></div>
+</div>
+
+<p>The mechanism is worth stating plainly, because it generalises far beyond healthcare. The person receiving the service is not the person paying. Before a visit, the practice must verify coverage, plan participation and prior authorisation — UnitedHealthcare alone has thousands of policy variations. After the visit, the insurer may reject 15 to 20 of every 100 claims, pay three of five billed services, or pay $15 against a contracted $20 and leave the practice to notice. Parthasarathy calls denial &ldquo;asymmetric warfare&rdquo;: it costs the insurer almost nothing to issue, and the practice a great deal of staff time to fight. Some insurers ban bots outright in contract and can cancel a practice caught using one to call.</p>
+
+<div class="chart-box">
+<h4>Where the money leaks</h4>
+<div class="flow">
+<div class="step"><b>1 &middot; Verify</b>Coverage, plan, prior authorisation — thousands of variants</div><div class="arrow">&rarr;</div>
+<div class="step"><b>2 &middot; Document</b>Note becomes billing codes; complexity changes the price</div><div class="arrow">&rarr;</div>
+<div class="step"><b>3 &middot; Claim</b>80&ndash;90% paid first try; the rest rejected or short-paid</div><div class="arrow">&rarr;</div>
+<div class="step"><b>4 &middot; Appeal</b>Agents write 70% — against the insurer&rsquo;s agents</div>
+</div>
+<figcaption>Commure&rsquo;s platform runs from first phone call to final payment. The argument: value sits in getting step 3 right first time, not in automating step 4 phone calls to people with no power to pay.</figcaption>
+</div>
+
+<p>Two strategic claims stand out. First, the AI scribe window has closed: scribes were a perfect startup problem — clear spec, expensive minutes saved — but EHR vendors now ship their own, so a standalone scribe cannot hold. Second, anyone building on top of Epic, the dominant hospital record system, is on a path to competing with it; about half the market still runs on something else, and Commure wants that half. General Catalyst even bought Summa Health in Ohio — not as a lab, Parthasarathy insists, since critical care is too high-stakes for experiments, but as putting its own money behind the thesis, much as Anthropic uses its own models to write code.</p>
+
+<p>For engineering, his vector analogy is the keeper: AI makes each person&rsquo;s vector longer, which is wonderful until the team has travelled far in the wrong direction. Commure now spends more time on product and technical design before building, prototypes in a day, and keeps forward deployed engineers — a role he expects to persist, as it did for Palantir with big data, because every new technology needs someone sitting with the customer working out where it helps. The discipline is turning one hospital&rsquo;s bespoke fix into a feature other hospitals can use, so the company does not decay into a consultancy.</p>
+
+<div class="pullquote">&ldquo;You can run in a direction, which might be the totally wrong direction, way faster and way more aggressively. So the cost of bad decisions has also gone way, way up.&rdquo;<span class="attr">Dhruv Parthasarathy, Commure</span></div>
+
+<div class="takeaway"><b>Why this matters to you</b>Your ET Money support agent cut tickets from 19,000 to 9,000 a month — the same shape as Commure&rsquo;s billing agents: automate the asymmetric, repetitive fight, keep humans for judgement. The transferable lesson is his ordering: get the claim right first time beats automating the follow-up. In product terms, prevention in the workflow beats a better appeals process. And his vector warning is the management version of yesterday&rsquo;s lead: when execution gets cheap, direction and verification are the whole job.</div>
+
+<div class="sec-label">From the Substacks</div>
+<h2 class="headline"><a href="https://www.interconnects.ai/p/2026-interconnects-year-in-review">A Flat Year That Wasn&rsquo;t</a></h2>
+<div class="byline">Interconnects &middot; Nathan Lambert &middot; 29 December 2026 &middot; read in full</div>
+
+<p class="lede">Nathan Lambert&rsquo;s year in review is, on the surface, a stagnation story: 73 posts, down from 80; 3.8 million page views, up only 300,000; seven months from knowing he would leave Ai2 to launching Trillium Labs in October. Read properly, it is a map of where influence in AI actually sits — and a quiet forecast for 2027.</p>
+
+<p>Lambert is explicit that the numbers mislead twice over. Substack changed its tooling and deflated email-open measurement, so the view count understates reach. And not all readers are equal: his stated aim is to bend the trajectory of AI, so being read by the right people matters more than casual traffic. His public writing became his leading contribution this year precisely while the headline metrics looked flat. Independent voices in AI, he notes, keep thinning — which raises the value of a trusted, less biased technical voice on open models, the role he now feels responsible for holding.</p>
+
+<div class="chart-box">
+<h4>What readers actually read — top posts of 2026 (page views)</h4>
+<div class="bar-row"><span class="bl">Notes from inside China&rsquo;s AI labs</span><span class="bar" style="width:88%"></span><span class="bv">87.8K</span></div>
+<div class="bar-row"><span class="bl">Opus 4.6, Codex 5.3, post-benchmark era</span><span class="bar" style="width:83%"></span><span class="bv">82.8K</span></div>
+<div class="bar-row"><span class="bl">GLM-5.2, step change for open agents</span><span class="bar" style="width:72%"></span><span class="bv">72.3K</span></div>
+<div class="bar-row"><span class="bl">Claude Code Hits Different</span><span class="bar" style="width:67%"></span><span class="bv">67.4K</span></div>
+<div class="bar-row"><span class="bl">Anthropic&rsquo;s guardrails vs open science</span><span class="bar alt" style="width:57%"></span><span class="bv">57.2K</span></div>
+<div class="bar-row"><span class="bl">Balance of power in open models</span><span class="bar grey" style="width:56%"></span><span class="bv">55.5K</span></div>
+<figcaption>Of 73 posts: 9 model releases, 10 open-model roundups, 9 podcasts/talks, 45 general analysis. China, agents and open-model power dominate attention.</figcaption>
+</div>
+
+<p>The intellectual content is in what changed his mind. He doubts the Chinese labs less now, putting more weight on top talent wherever it sits. He has come around on recursive self-improvement mattering mainly through reducing model size and price. And he flags the trap of his own position: repetition in the same circles makes changing your mind harder. For 2027 he is ramping up time with policymakers — &ldquo;an entirely new language&rdquo; — and writing on control of AI power in the political sense and who will lead open models. That pairs directly with the guardrails fight covered here on 29 December: the argument is moving from benchmarks to law.</p>
+
+<div class="takeaway"><b>The frame to keep</b>Judge a body of work by who it moves, not how many it reaches — and expect 2027&rsquo;s AI argument to be about power and policy as much as capability. For PaisaRadar, the same metric discipline applies: a small number of the right readers beats a large number of casual ones.</div>
+
+<div class="sec-label">From the Substacks</div>
+<h2 class="headline"><a href="https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/">Twenty-Five Videos, Ten Launches, One Lesson</a></h2>
+<div class="byline">Simon Willison&rsquo;s Newsletter / weblog &middot; Simon Willison &middot; 29 December 2026 &middot; read in full</div>
+
+<p class="lede">From 1 to 25 December, Simon Willison published a short daily video of features added to the Datasette ecosystem in 2026 — 22 recorded by him, 3 by Alex Garcia. His retrospective is a practical masterclass in documentation, demo-making and using coding agents as video editors, with an honest account of the mistake at its centre.</p>
+
+<p>Two goals: fill a documentation gap (most of the year&rsquo;s work existed only as README updates and release notes) and build his own video habit. Both worked — he can now produce a usable edited video in as little as half an hour for five minutes of content. The mistake: ten major features launched inside the calendar, using the videos as artificial deadlines, so the big launches drowned each other out — exactly the error of OpenAI&rsquo;s 12 days of Christmas in 2024, which he had criticised. Total output was 2 hours 16 minutes of video and 20,164 views, median 647 per video; the most-watched was shot-scraper, a tool to help agents make videos of their work, at 1,625.</p>
+
+<div class="chart-box">
+<h4>The single-take method</h4>
+<div class="flow">
+<div class="step"><b>Record</b>One take, 15&ndash;20 min; leave silence where you fluff, redo in place</div><div class="arrow">&rarr;</div>
+<div class="step"><b>Delete</b>Editing is removing repeats, not assembling clips</div><div class="arrow">&rarr;</div>
+<div class="step"><b>Transcribe</b>MacWhisper subtitles; agents fix spellings</div><div class="arrow">&rarr;</div>
+<div class="step"><b>Publish</b>Annotated transcript page: your spoken words, lightly edited</div>
+</div>
+<figcaption>Later videos were edited entirely by GPT-6.3 Astra and Claude Opus 5.6 using ffmpeg, waveform images and contact sheets — comparable to his hand-editing. One crashed Descript session was recovered by Claude digging in the cache.</figcaption>
+</div>
+
+<p>The subtlest point is about prose. Each video got an annotated transcript page assembled by Claude from subtitles and frames, eventually extracted into a reusable skill. Because the words on the page are a lightly edited version of what he said aloud, the flow mostly avoids sloppy AI-generated prose. Edit speech; do not generate text. For anyone publishing with agents — including this newspaper — that is a genuinely useful production principle.</p>
+
+<div class="takeaway"><b>Steal this</b>Spread launches out; stack them and they cannibalise each other. Record demos in one take and edit by deletion. And when an agent writes for you, anchor it in words a human actually said or wrote, then edit — the voice survives.</div>
+
+<div class="sec-label">From your saves &middot; X, via History</div>
+<h2 class="headline"><a href="https://x.com/awilkinson/status/2136994379936256395">From Billionaire, To Broke</a></h2>
+<div class="byline">Andrew Wilkinson &middot; X article, about 11,000 words &middot; 27 December 2026 &middot; read in full on X</div>
+
+<p class="lede">Andrew Wilkinson&rsquo;s long X article recounts being a billionaire on paper through Tiny and WeCommerce, then watching the 2022 crash wipe out most of his net worth. It walks Tiny&rsquo;s history, the acquisitions, going public, the SPAC-era WeCommerce period, debt, layoffs and his personal finances — and lands on leverage, concentration, identity and rebuilding.</p>
+
+<p>Why you saved it is not hard to guess: it is the anti-survivorship document. Paper wealth in a concentrated, illiquid, levered structure is not wealth; it is a mark. The same discipline runs through your stock book — position sizing, heat caps, no leverage — and Wilkinson is the worked example of what happens when the structure, not the business judgement, decides the outcome. Read it as a governance document about oneself.</p>
+
+<h2 class="headline"><a href="https://x.com/dhanesh500/status/2137460891004387374">The Government Gives You ₹1 Lakh a Year?</a></h2>
+<div class="byline">Dhanesh Gianani (@dhanesh500) &middot; 28 December 2026</div>
+
+<p class="lede">A viral-style claim: every year the Indian government gives you ₹1 lakh, and most people never claim it. The substance is NPS — ₹50,000 of extra deduction under 80CCD(1B) plus employer NPS under 80CCD(2) — compounded for 30 years at about 10% into roughly ₹1.8 crore, versus about ₹3.49 lakh taken as cash.</p>
+
+<div class="chart-box">
+<h4>Checking the maths</h4>
+<div class="bar-row"><span class="bl">₹1 lakh/yr, 30 yrs, 10%, start-of-year</span><span class="bar" style="width:100%"></span><span class="bv">₹1.81 cr</span></div>
+<div class="bar-row"><span class="bl">Same, end-of-year contributions</span><span class="bar alt" style="width:91%"></span><span class="bv">₹1.64 cr</span></div>
+<div class="bar-row"><span class="bl">Actual tax saved on ₹50K at 30% + cess</span><span class="bar grey" style="width:9%"></span><span class="bv">~₹15,600/yr</span></div>
+<figcaption>The compounding arithmetic checks out. The framing does not: the government does not give you ₹1 lakh; you contribute it, lock it away until 60, and save tax on part of it.</figcaption>
+</div>
+
+<p>Three corrections matter before anyone acts on this. First, the ₹1 lakh is your own money contributed, not a grant; the state&rsquo;s contribution is the tax saving, roughly ₹15,600 a year on the ₹50,000 slice at the top slab. Second, NPS money is locked until 60 with partial-withdrawal rules, and the annuity portion is taxed — it is a retirement instrument, not a free compounding machine. Third, employer NPS under 80CCD(2) only exists if your employer offers it as part of your CTC structure. The underlying habit — claim every deduction you are entitled to, invest the saving — is sound. The headline is marketing.</p>
+
+<h2 class="headline"><a href="https://x.com/jayypatel18/status/2137620958685037013">The Internet&rsquo;s Court</a></h2>
+<div class="byline">Jay Patel (@jayypatel18) &middot; 29 December 2026 &middot; <a href="https://sowhosright.com">sowhosright.com</a></div>
+
+<p class="lede">&ldquo;I built sowhosright.com — paste any two people&rsquo;s tweets/articles and AI tells you who&rsquo;s right, with receipts.&rdquo; The live site presents itself as &ldquo;Who&rsquo;s Right — the internet&rsquo;s court&rdquo;, claims 4.15 million verdicts, and runs a case of the day. It is a neat consumer-AI shape: adjudication as entertainment, receipts as the trust mechanism. The open question is the one from yesterday&rsquo;s lead — a verdict is only as good as the verification behind it, and &ldquo;with receipts&rdquo; is exactly the promise that has to be kept.</p>
+
+<h2 class="headline"><a href="https://x.com/naval/status/2137619868417749233">Three Things, In That Order</a></h2>
+<div class="byline">Naval Ravikant (@naval) &middot; 29 December 2026, quoting his June 2025 post</div>
+
+<div class="pullquote">&ldquo;Stay healthy, get wealthy, and make a lot of friends. Those are the three things that matter in life, in that order.&rdquo;<span class="attr">Naval Ravikant</span></div>
+
+<p>Posted as a reply to Kunal Shah, and you bookmarked it on the eve of your birthday week. The ordering is the argument: health is the constraint everything else runs on, wealth is freedom rather than score, and friends are the compounding asset people under-invest in while optimising the first two. A fitting New Year&rsquo;s Eve save.</p>
+
+<h2 class="headline"><a href="https://x.com/durov/status/2137718846972621100">TinyASR Tops the Chart</a></h2>
+<div class="byline">Pavel Durov (@durov) &middot; 29 December 2026</div>
+
+<p class="lede">Durov announced Telegram&rsquo;s TinyASR as the number-one model on Hugging Face across all categories, positioned as the best on-device speech-to-text model, with a leaderboard screenshot as evidence; a follow-up noted it is free under Apache 2.0. On-device speech is the privacy-preserving end of the voice stack — the opposite pole from cloud voice agents — and a messaging company shipping it as open weights is a distribution play as much as a model release.</p>
+
+<h2 class="headline"><a href="https://x.com/JeffDean/status/2138070510382821494">Jeff Dean Has a New Home Page</a></h2>
+<div class="byline">Jeff Dean (@JeffDean) &middot; 30 December 2026 &middot; <a href="https://jeffdean.info">jeffdean.info</a></div>
+
+<p class="lede">Jeff Dean&rsquo;s old Google-hosted home page disappeared when he left in August; he has built a more comprehensive one at jeffdean.info. A small, human artefact of a big transition — and a reminder that even the most decorated career in computing eventually needs its own URL. You, of all people, with a personal site that now carries this newspaper, will appreciate the genre.</p>
+
+<div class="sec-label">Synthesis</div>
+<h2 class="headline">Direction, Verification, and the Right Readers</h2>
+<p>Three threads run through today. Commure shows agents fighting agents over money that is already owed, where the win is getting it right first time. Lambert shows a flat year that was actually influence compounding among the right readers. Willison shows production discipline: spread the launches, edit by deletion, anchor generated text in human words. Underneath all three is the same scarce input as yesterday — judgement about direction, and verification that the output matches it. Your saves agree: Wilkinson on what leverage does to paper wealth, an NPS claim that survives arithmetic but not framing, and Naval&rsquo;s ordering of health, wealth and friends. Happy New Year&rsquo;s Eve.</p>
+
+<div class="footer-note">Edition 98 &middot; Thursday, 31 December 2026 &middot; X saves read via History after eight blocked days; video and unreadable-article saves carried over unmarked. Substacks: Latent Space, Interconnects and Simon Willison, each read in full. Audio briefing embedded above.</div>
+</div>
+</body>
+</html>
